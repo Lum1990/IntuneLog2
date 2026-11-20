@@ -21,7 +21,7 @@
 |OS|Datorn Namn|Skapad|Hyper-V namn|Kontrollpunkter|HyperV Switch|Host-dator|
 |:---|:---|:---|:---|:---|:---|:---|
 |Windows 10 Enterprise|MIWI-W11-01|20-11-2026 12:29:17|W11-Klient01|Ren installation - (20/11/2026 - 13:19:42)|Default Switch|Hemma-PC|
-|Windows 10 Enterprise|MIWI-W11-02|20-11-2026 |W11-Klient02|-|Default Switch|Skol-PC|
+|Windows 10 Enterprise|MIWI-W11-02|20-11-2026 |W11-Klient02|Ren Installation- (11/20/2026 - 2:20:39 PM)|Default Switch|Skol-PC|
 
 
 # Frågor skolans Intune och mitt eget konto
@@ -119,6 +119,12 @@ Säkerhetsinställningar i HyperV: <br>
 Bilder av TPM, SecureBoot och hostname för W11-Klient01: <br>
 <img width="476" height="508" alt="image" src="https://github.com/user-attachments/assets/2baba7d7-dde7-4aaf-9714-73a81d87df2d" />
 
+<br>
+
+W11-Klient02: <br>
+<img width="639" height="701" alt="image" src="https://github.com/user-attachments/assets/2369d6a9-19b3-4abe-a6af-da6bf24ab2b3" />
+
+
 
 
 </details>
@@ -141,7 +147,7 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 **Switch**: Default<br>
 **Lagring**: 80 GB<br>
 **TPM och Secure Boot**: True<br>
-**Checkpoint:**
+**Checkpoint:** Ren Installation- (11/20/2026 - 2:20:39 PM)
 
 # Gruppstruktur Labbmiljö
 
