@@ -134,8 +134,8 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 **TPM och Secure Boot**: True<br>
 **Checkpoint:** Ren installation - (20/11/2026 - 13:19:42).<br>
 
-#### W11-Klient01
-**Datorns namn i Hyper-V:** W11-klient01<br>
+#### W11-Klient02
+**Datorns namn i Hyper-V:** W11-klient02<br>
 **OS**: Windows 10 Enterprise Evaluation<br>
 **RAM**: 4096 MB Dynamic Memory<br>
 **Switch**: Default<br>
@@ -151,5 +151,9 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 |MIWI-SG-DEV-Pilot|Assigned||
 |MIWI-SG-DEV-Windows|Dynamic|Gruppen håller datorer som börjar med Prefix: MIWI(Kan ändras till andra prefixes) viktigt för att inte blanda ihop enheter på skolans Tenant|
 |MIWI-SG-DEV-Autopilot|Dynamic|Gruppen håller datorer som importerats med Autopilot enrolment.|
-|MIWI-SG-USR-Micke|Dynamic|Gruppen håller min användare som finns i Tenant: Folkuniversitet.|
+|MIWI-SG-USR-Micke|Dynamic|Gruppen håller min användare som finns i Tenant: Folkuniversitet.| <br>
+
+<br>
+
+Prefix: MIWI används för bland annat att separera grupper från varandra och att "rules" i dynamiska grupper lägger till rätt användare och enheter.
 
