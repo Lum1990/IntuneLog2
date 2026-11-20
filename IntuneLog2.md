@@ -122,7 +122,8 @@ Säkerhetsinställningar i HyperV: <br>
 <br>
 
 ### W11-Klient02: <br>
-<img width="1858" height="401" alt="image" src="https://github.com/user-attachments/assets/d595efde-bb3e-459e-94b0-e5a4cc7d7d49" />
+<img width="657" height="706" alt="image" src="https://github.com/user-attachments/assets/dafb7605-2336-4a63-b2ef-14da8d5f3069" />
+
 
 
 <br>
@@ -134,9 +135,9 @@ Säkerhetsinställningar i HyperV: <br>
 
 ### Bilder på MIWI-W11-01 och MIWI-W11-02 i Entra ID och Intune:<br>
 
-<img width="1580" height="175" alt="image" src="https://github.com/user-attachments/assets/b283f965-b703-476a-8ace-422ed68979b4" /> <br>
 <br>
-
+<img width="1858" height="401" alt="image" src="https://github.com/user-attachments/assets/d595efde-bb3e-459e-94b0-e5a4cc7d7d49" />
+<br>
 <img width="2137" height="420" alt="image" src="https://github.com/user-attachments/assets/93b78d12-61e8-47c3-a7bc-9a5dc7d00c3e" />
 <br>
 
@@ -151,6 +152,8 @@ Säkerhetsinställningar i HyperV: <br>
 
 
 </details>
+
+---
 
 ### HyperV klientdatorer
 
