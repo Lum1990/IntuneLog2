@@ -128,10 +128,11 @@ Säkerhetsinställningar i HyperV: <br>
 
 <br>
 
-### Skärmbild av dsregcmd /status för WIWI-W11-01:<br>
+### Skärmbild av dsregcmd /status för WIWI-W11-01 / 02:<br>
 <img width="686" height="357" alt="image" src="https://github.com/user-attachments/assets/e5ed839d-90ee-49bd-8091-86d7f9ecc613" />
 
 <br>
+<img width="831" height="244" alt="image" src="https://github.com/user-attachments/assets/335c7093-590d-49a9-aeab-6162b7d7c5a8" />
 
 ### Bilder på MIWI-W11-01 och MIWI-W11-02 i Entra ID och Intune:<br>
 
