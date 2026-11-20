@@ -20,8 +20,8 @@
 #### Datorer
 |OS|Datorn Namn|Skapad|Hyper-V namn|Kontrollpunkter|HyperV Switch|Host-dator|
 |:---|:---|:---|:---|:---|:---|:---|
-|Windows 10 Enterprise|MIWI-W11|11-20-2026 12:29:17|W11-Klient01|-|Default Switch|Hemma-PC|
-|Windows 10 Enterprise|MIWI-W11|11-20-2026 |W11-Klient02|-|Default Switch|Skol-PC|
+|Windows 10 Enterprise|MIWI-W11-01|20-11-2026 12:29:17|W11-Klient01|Ren installation - (20/11/2026 - 13:19:42)|Default Switch|Hemma-PC|
+|Windows 10 Enterprise|MIWI-W11-02|20-11-2026 |W11-Klient02|-|Default Switch|Skol-PC|
 
 
 # Frågor skolans Intune och mitt eget konto
@@ -107,11 +107,49 @@ Kan skapa och ta bort grupper i Intune
 
 <br>
 
-# W11-Klient01 skapad 11-20-2026
+# W11-Klient01 / 02 skapad 11-20-2026
 <details>
 <summary>Bilder</summary>
 Säkerhetsinställningar i HyperV: <br>
+(Samma inställningar gäller W11-Klient01 / 02 <br>
 <img width="727" height="686" alt="image" src="https://github.com/user-attachments/assets/5a6ef62f-6144-4719-a307-71ac74800a66" />
+
+<br>
+
+Bilder av TPM, SecureBoot och hostname för W11-Klient01: <br>
+<img width="476" height="508" alt="image" src="https://github.com/user-attachments/assets/2baba7d7-dde7-4aaf-9714-73a81d87df2d" />
+
 
 
 </details>
+
+Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgifter både på hemma datorn och skoldatorn. Båda datorerna har samma inställningar. <br>
+
+#### W11-Klient01
+**Datorns namn i Hyper-V:** W11-klient01<br>
+**OS**: Windows 10 Enterprise Evaluation<br>
+**RAM**: 4096 MB Dynamic Memory<br>
+**Switch**: Default<br>
+**Lagring**: 80 GB<br>
+**TPM och Secure Boot**: True<br>
+**Checkpoint:** Ren installation - (20/11/2026 - 13:19:42).<br>
+
+#### W11-Klient01
+**Datorns namn i Hyper-V:** W11-klient01<br>
+**OS**: Windows 10 Enterprise Evaluation<br>
+**RAM**: 4096 MB Dynamic Memory<br>
+**Switch**: Default<br>
+**Lagring**: 80 GB<br>
+**TPM och Secure Boot**: True<br>
+**Checkpoint:**
+
+# Gruppstruktur Labbmiljö
+
+|Namn|Medlemskap|Syfte|
+|:---|:---|:---|
+|MIWI-SG-USR-Pilot|Assigned|AssignedGruppen används för uppdateringar och appar som ska testat på några få enheter innan det rullas ut till alla|
+|MIWI-SG-DEV-Pilot|Assigned||
+|MIWI-SG-DEV-Windows|Dynamic|Gruppen håller datorer som börjar med Prefix: MIWI(Kan ändras till andra prefixes) viktigt för att inte blanda ihop enheter på skolans Tenant|
+|MIWI-SG-DEV-Autopilot|Dynamic|Gruppen håller datorer som importerats med Autopilot enrolment.|
+|MIWI-SG-USR-Micke|Dynamic|Gruppen håller min användare som finns i Tenant: Folkuniversitet.|
+
