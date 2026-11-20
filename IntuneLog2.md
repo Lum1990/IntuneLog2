@@ -116,18 +116,43 @@ Säkerhetsinställningar i HyperV: <br>
 
 <br>
 
-Bilder av TPM, SecureBoot och hostname för W11-Klient01: <br>
+### Bilder av TPM, SecureBoot och hostname för W11-Klient01: <br>
 <img width="476" height="508" alt="image" src="https://github.com/user-attachments/assets/2baba7d7-dde7-4aaf-9714-73a81d87df2d" />
 
 <br>
 
-W11-Klient02: <br>
-<img width="639" height="701" alt="image" src="https://github.com/user-attachments/assets/2369d6a9-19b3-4abe-a6af-da6bf24ab2b3" />
+### W11-Klient02: <br>
+<img width="1858" height="401" alt="image" src="https://github.com/user-attachments/assets/d595efde-bb3e-459e-94b0-e5a4cc7d7d49" />
+
+
+<br>
+
+### Skärmbild av dsregcmd /status för WIWI-W11-01:<br>
+<img width="686" height="357" alt="image" src="https://github.com/user-attachments/assets/e5ed839d-90ee-49bd-8091-86d7f9ecc613" />
+
+<br>
+
+### Bilder på MIWI-W11-01 och MIWI-W11-02 i Entra ID och Intune:<br>
+
+<img width="1580" height="175" alt="image" src="https://github.com/user-attachments/assets/b283f965-b703-476a-8ace-422ed68979b4" /> <br>
+<br>
+
+<img width="2137" height="420" alt="image" src="https://github.com/user-attachments/assets/93b78d12-61e8-47c3-a7bc-9a5dc7d00c3e" />
+<br>
+
+### Klientdatorer i MIWI-SG-DEV-Windows<br>
+
+<img width="1776" height="414" alt="image" src="https://github.com/user-attachments/assets/b2af7230-32f6-4ae1-bdf0-8b36b95c4b8a" />
+
+
+
 
 
 
 
 </details>
+
+### HyperV klientdatorer
 
 Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgifter både på hemma datorn och skoldatorn. Båda datorerna har samma inställningar. <br>
 
