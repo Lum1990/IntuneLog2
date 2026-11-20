@@ -18,10 +18,11 @@
 |Mikal Wikström|Miwi|09-11-2026|
 
 #### Datorer
-|OS|Datorn Namn|Skapad|Hyper-V namn|Kontrollpunkter|
-|:---|:---|:---|:---|:---|
-|Windows 10 Enterprise Evaluation|MIWI-W11|06-11-2026|W11-Klient01|Ren installation - (06/11/2026 - 13:40:45)<br>Entra joined - (09/11/2026 - 08:27:20)|
-|Windows 10 Enterpirse Evaluation|MIWI-4852|06-11-2026|W11-Autopilot||
+|OS|Datorn Namn|Skapad|Hyper-V namn|Kontrollpunkter|HyperV Switch|Host-dator|
+|:---|:---|:---|:---|:---|:---|:---|
+|Windows 10 Enterprise|MIWI-W11|11-20-2026 12:29:17|W11-Klient01|-|Default Switch|Hemma-PC|
+|Windows 10 Enterprise|MIWI-W11|11-20-2026 |W11-Klient02|-|Default Switch|Skol-PC|
+
 
 # Frågor skolans Intune och mitt eget konto
 
@@ -105,3 +106,12 @@ Kan skapa och ta bort grupper i Intune
 **Skärmdump från My Permissions, behörighet saknas.**<br>
 
 <br>
+
+# W11-Klient01 skapad 11-20-2026
+<details>
+<summary>Bilder</summary>
+Säkerhetsinställningar i HyperV: <br>
+<img width="727" height="686" alt="image" src="https://github.com/user-attachments/assets/5a6ef62f-6144-4719-a307-71ac74800a66" />
+
+
+</details>
