@@ -20,8 +20,9 @@
 #### Datorer
 |OS|Datorn Namn|Skapad|Hyper-V namn|Kontrollpunkter|HyperV Switch|Host-dator|
 |:---|:---|:---|:---|:---|:---|:---|
-|Windows 10 Enterprise|MIWI-W11-01|20-11-2026 12:29:17|W11-Klient01|Ren installation - (20/11/2026 - 13:19:42)|Default Switch|Hemma-PC|
+|Windows 10 Enterprise|MIWI-W11-01|20-11-2026|W11-Klient01|Ren installation - (20/11/2026 - 13:19:42)|Default Switch|Hemma-PC|
 |Windows 10 Enterprise|MIWI-W11-02|20-11-2026 |W11-Klient02|Ren Installation- (11/20/2026 - 2:20:39 PM)|Default Switch|Skol-PC|
+|Windows 10 Enterprise||21-11-2026|W11-Autopilot02|Ren installation - (21/11/2026 - 11:00:06)|Default Switch|Hemma-PC|
 
 
 # Frågor skolans Intune och mitt eget konto
@@ -178,6 +179,8 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 **TPM och Secure Boot**: True<br>
 **Checkpoint:** Ren Installation- (11/20/2026 - 2:20:39 PM)
 
+
+
 # Gruppstruktur Labbmiljö
 
 |Namn|Medlemskap|Syfte|
@@ -190,5 +193,22 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 
 <br>
 
-Prefix: MIWI används för bland annat att separera grupper från varandra och att "rules" i dynamiska grupper lägger till rätt användare och enheter.
+### Reflektioner Kursmoment 1&2
+
+**Prefix:** MIWI används för bland annat att separera grupper från varandra och att "rules" i dynamiska grupper lägger till rätt användare och enheter. <br>
+**Lokal administratör** känns som något som borde undvikas om det inte finns ett behov, en lokal administratör har större frihet att installera program och ändra inställningar som i sin tur kan innebära en säkerhetsrisk.<br>
+Att ändra så att användare inte blir lokal administratör efter Entra join kan vara att bra: <br>
+<img width="733" height="265" alt="image" src="https://github.com/user-attachments/assets/0885eabc-4292-478e-a2dd-8a097231c743" /> <br>
+**Problem**<br>
+Den här gången stötte jag inte på några problem, men senaste gången jag gjorde detta fick jag problem med att byta användare efter att jag hade gjort Entra join med W11-Klient01, så här löste jag det:<br>
+Efter att datorn kopplats till Intune och användare skulle loggas in fick jag problem med att byta användare. Labbadmin visades alltid vid inloggings skärmen och fanns inget alternativ att byta.<br>
+**Lösning:** **Windowstangent + R**, sök efter **secpol.msc** Gå till **Local Policies** -> **Security options** välj **Interactive logon: Don´t display last signed-in** och ändra från Disabled till Enabled. Nu visas inte senast inloggade användare efter utloggning.<br>
+**Rekommendation:** Ändra tillbaka till Disabled efter du bytt användare, annars måste användranamn skrivas in varje gång vid inlogg.<br>
+Att manuellt installera en dator är inte så farligt men om man ska börja göra det med en lokal admin på hundratals datorer kanske det är värt att tänka ut något som kan automatisera mer av installationen.
+
+# W11-Autopilot01 /02 Skapad 12-11-2026
+
+
+
+
 
