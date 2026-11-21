@@ -22,7 +22,7 @@
 |:---|:---|:---|:---|:---|:---|:---|
 |Windows 10 Enterprise|MIWI-W11-01|20-11-2026|W11-Klient01|Ren installation - (20/11/2026 - 13:19:42)|Default Switch|Hemma-PC|
 |Windows 10 Enterprise|MIWI-W11-02|20-11-2026 |W11-Klient02|Ren Installation- (11/20/2026 - 2:20:39 PM)|Default Switch|Skol-PC|
-|Windows 10 Enterprise||21-11-2026|W11-Autopilot02|Ren installation - (21/11/2026 - 11:00:06)|Default Switch|Hemma-PC|
+|Windows 10 Enterprise|MIWI-6509|21-11-2026|W11-Autopilot01|Ren installation - (21/11/2026 - 11:00:06)<br>Autopilot klar - (21/11/2026 - 13:12:49)|Default Switch|Hemma-PC|
 
 
 # Frågor skolans Intune och mitt eget konto
@@ -207,6 +207,95 @@ Efter att datorn kopplats till Intune och användare skulle loggas in fick jag p
 Att manuellt installera en dator är inte så farligt men om man ska börja göra det med en lokal admin på hundratals datorer kanske det är värt att tänka ut något som kan automatisera mer av installationen.
 
 # W11-Autopilot01 /02 Skapad 12-11-2026
+
+<details>
+<summary>Bilder</summary>
+
+  ### Bild med W11-Autopilot01 hash
+<img width="1158" height="39" alt="image" src="https://github.com/user-attachments/assets/ffb4950d-4c20-4ad9-b53f-09a5fa33c7ea" />
+
+<br> 
+
+### Bild på W11-Autopilot01 i gruppen MIWI-SG-DEV-Autopilot
+<img width="1043" height="421" alt="image" src="https://github.com/user-attachments/assets/342c31a9-603f-4da3-a2d4-87dc229e688a" />
+<br>
+
+### Bild på Autopilot profil:
+<img width="744" height="876" alt="image" src="https://github.com/user-attachments/assets/ab00aea1-bd48-4712-ae00-b28dbc92d664" />
+<br>
+
+### Bild under enrollment
+<img width="1477" height="348" alt="image" src="https://github.com/user-attachments/assets/bc6dd2fc-7744-496c-8574-288f424f5248" />
+
+
+
+
+
+</details>
+
+---
+
+Har skapad datorn W11-Autopilot01 i HyperV den har samma inställningar som tidigare datorer: <br>
+#### W11-Autopilot2
+**Datorns namn i Hyper-V:** W11-Autopilot2<br>
+**OS**: Windows 10 Enterprise Evaluation<br>
+**RAM**: 4096 MB Dynamic Memory<br>
+**Switch**: Default<br>
+**Lagring**: 80 GB<br>
+**TPM och Secure Boot**: True<br>
+**Checkpoint:** Ren installation - (21/11/2026 - 11:00:06)
+
+#### Kommandot för att hämta hårdvaru-hash: 
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
+
+
+New-Item -Type Directory -Path C:\HWID
+
+
+Install-Script -Name Get-WindowsAutopilotInfo -Force
+
+
+& "$env:ProgramFiles\WindowsPowerShell\Scripts\Get-WindowsAutopilotInfo.ps1" -OutputFile C:\HWID\Autopilot01HWID.csv
+```
+
+### Vad händer under enrollment
+Under Enrolment Status Page såg jag ingen skillnad, ända stället där jag kunde se något var under **Windows Autopilot deployments (preview)**, där visades en lite ikon som sa: **In Process**.<br>
+Allt som allt tog det 3 minuter och 44 sekunder.
+
+
+### Autopilot konfigurationer
+#### Windows Autopilot deployment profile
+Har skapad profilen **MIWI_Autopilot** men inställningarna:<br>
+
+| **Inställningar** | **Värde** |
+|:---|:---|
+| **Deployment mode** | User-Driven |
+| **Join to Microsoft Entra ID as** | Microsoft Entra joined |
+| **Microsoft Software License Terms** | Hide |
+| **Privacy settings** | Hide |
+| **Hide change account options** | Hide |
+| **User account type** | Standard |
+| **Allow pre-provisioned deployment** | No |
+| **Language (Region)** | Operating system default |
+| **Automatically configure keyboard** | No |
+| **Apply device name template** | Yes, med mallen MIWI-%RAND:4% |
+
+#### Enrollment Status Page
+| **Inställningar** | **Värde** |
+|:---|:---|
+| **Show app and profile configuration progress** | Yes |
+| **Show an error when installation takes longer than specified number of minutes** | 60 |
+| **Show custom message when time limit or error occurs** | Yes |
+| **Custom message** | Kontakta din lärare. |
+| **Turn on log collection and diagnostics page for end users** | Yes |
+| **Only show page to devices provisioned by out-of-box experience (OOBE)** | Yes |
+| **Install Windows updates (might restart the device)** | No |
+| **Block device use until all apps and profiles are installed** | Yes |
+| **Allow users to reset device if installation error occurs** | Yes |
+| **Allow users to use device if installation error occurs** | Yes |
+| **Block device use until required apps are installed if they are assigned to the user/device** | All |
+
 
 
 
