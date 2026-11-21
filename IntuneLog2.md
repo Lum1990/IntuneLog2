@@ -81,7 +81,8 @@ Kan skapa och ta bort grupper i Intune
 
 # Behörigheter Microsoft Intune
 
-<img width="788" height="280" alt="image" src="https://github.com/user-attachments/assets/6921a8dd-d8ca-4a49-a1c6-1bb91cf78238" />
+<img width="801" height="288" alt="image" src="https://github.com/user-attachments/assets/5be59516-faeb-422c-b792-2f7182771fdd" />
+
 <br>
 
 **Skärmdump av assigned roles.**
@@ -92,7 +93,8 @@ Kan skapa och ta bort grupper i Intune
 - [x] Microsoft Entra ID P1
 - [x] Microsoft 365 Apps for Enterprise
 - [ ] Microsoft Defender for Endpoint
-<img width="1127" height="261" alt="image" src="https://github.com/user-attachments/assets/d4a8020b-79d2-4899-8710-cd8fdce6f04a" />
+<img width="1135" height="269" alt="image" src="https://github.com/user-attachments/assets/d75c1a6f-17d0-4821-ac8b-923d11328b37" />
+
 
 <br>
 
@@ -100,7 +102,8 @@ Kan skapa och ta bort grupper i Intune
  
 <br>
 
-<img width="754" height="268" alt="image" src="https://github.com/user-attachments/assets/bbf2e96d-98d1-490a-90e1-000f7ba60aef" />
+<img width="763" height="278" alt="image" src="https://github.com/user-attachments/assets/e70bb951-a2dd-4232-b23f-d7450aa8bdf6" />
+
 
 <be>
 
@@ -108,7 +111,7 @@ Kan skapa och ta bort grupper i Intune
 
 <br>
 
-# W11-Klient01 / 02 skapad 11-20-2026
+# W11-Klient01 / 02 skapad 20-11-2026
 <details>
 <summary>Bilder</summary>
 Säkerhetsinställningar i HyperV: <br>
@@ -227,6 +230,14 @@ Att manuellt installera en dator är inte så farligt men om man ska börja gör
 ### Bild under enrollment
 <img width="1477" height="348" alt="image" src="https://github.com/user-attachments/assets/bc6dd2fc-7744-496c-8574-288f424f5248" />
 
+### Baskonfiguration
+<img width="878" height="644" alt="image" src="https://github.com/user-attachments/assets/a4763faf-55b7-466d-b73c-fe4c2fa27a87" />
+
+### Bild från MDM-diagnostikrapport
+<img width="944" height="139" alt="image" src="https://github.com/user-attachments/assets/aaa6d0d4-0fa4-49d4-969a-f923d7463ec2" />
+
+
+
 
 
 
@@ -265,8 +276,8 @@ Allt som allt tog det 3 minuter och 44 sekunder.
 
 
 ### Autopilot konfigurationer
-#### Windows Autopilot deployment profile
-Har skapad profilen **MIWI_Autopilot** men inställningarna:<br>
+### Windows Autopilot deployment profile
+Har skapad profilen **MIWI_Autopilot** med inställningarna:<br>
 
 | **Inställningar** | **Värde** |
 |:---|:---|
@@ -280,8 +291,9 @@ Har skapad profilen **MIWI_Autopilot** men inställningarna:<br>
 | **Language (Region)** | Operating system default |
 | **Automatically configure keyboard** | No |
 | **Apply device name template** | Yes, med mallen MIWI-%RAND:4% |
+---
 
-#### Enrollment Status Page
+### Enrollment Status Page
 | **Inställningar** | **Värde** |
 |:---|:---|
 | **Show app and profile configuration progress** | Yes |
@@ -295,7 +307,27 @@ Har skapad profilen **MIWI_Autopilot** men inställningarna:<br>
 | **Allow users to reset device if installation error occurs** | Yes |
 | **Allow users to use device if installation error occurs** | Yes |
 | **Block device use until required apps are installed if they are assigned to the user/device** | All |
+---
 
+### MIWI-Baskonfigurations profil
+
+|Inställning|Värde|
+|:---|:---|
+|**Namn**|MIWI-Baskonfiguraiton|
+|**Tilldelad grupp**|MIWI-SG-DEV-Windows|
+| **Scope tags** | Default |
+| **Interactive Logon Machine Inactivity Limit** | 900 |
+| **Interactive Logon Message Text For Users Attempting To Log On** | Den här datorn hanteras med Intune i kursen Virtualisering och säkerhet i Intune. |
+| **Interactive Logon Message Title For Users Attempting To Log On** | Labbdator för MIWI |
+| **Page Visibility List** | hide:gaming-gamebar;gaming-gamemode |
+
+### MIWI-Konflikt
+
+Har skapat en konflikt mellan två policys i Intune, MIWI-Konflik och kopplat den till MIWI-SG-DEV-Windows precis som MIWI-Baskonfiguration. Dom gör samma sak skriver ut en titel,<br>
+Min tanke var att efter som det är två policys som gör samma sak, skriver ut en titel vid inloggning, trodde jag att efter datorerna gjort en Sync med Intune att inloggningsskärmen skulle visa ett av dessa alternativ slumpartat. Men så verkar det inte vara, har loggat in flera gånger och  får samma titel varje gång trots synkronisering. <br>
+Jag gissar att efter som det har uppståt en konflik mellan dessa policys går inte ändringen igenom och det senaste som fungerade är det som fortfarande körs. När jag gjorde min första baskonfiguration skrev jag fel titeltexten, BIJA istället för MIWI, när jag gjorde min MIWI-Konflikt policy upptäkte jag denna felskrivning i MIWI-Baskonfiguration
+och ändrade BIJA till MIWI när jag loggade in nästa gång efter en Sync stod det fortfarande BIJA på inloggnings titel trots uppdatering av policy och Sync med Intune.<br>
+Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den är i konflikt med en annan policy som gör precis samma sak, finns ingen orsak till att ha två som gör samma.
 
 
 
