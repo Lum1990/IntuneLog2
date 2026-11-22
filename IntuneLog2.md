@@ -2,7 +2,8 @@
 
 <details>
 <summary>Senast uppdaterad</summary>
-20-11-2026 - Börjar om med uppgifterna, Intunes update rings sluta fungera och jag lyckades inte fixa det. Ändringar för uppdateringar mellan Pilot datorer och Klientdatorer fungerade, men Intune visade att datorerna inte fanns i Intune sammtidigt som Intune sa att det var konflikt mellan datorerna.
+20-11-2026 - Börjar om med uppgifterna, Intunes update rings sluta fungera och jag lyckades inte fixa det. Ändringar för uppdateringar mellan Pilot datorer och Klientdatorer fungerade, men Intune visade att datorerna inte fanns i Intune sammtidigt som Intune sa att det var konflikt mellan datorerna.<br>
+21-11-2026 - Skapat Autpilot profil och lagt till nya datorer, skapad baskonfiguration.
 
 </details>
 
@@ -330,7 +331,8 @@ för att kolla om våra ändringar gått igenom, efter som att jag är latt orka
 krypterad så det gick inte. När jag väl skulle starta W11-Klient01 fick jag felmeddelandet att min hårddisk var korrupt. Som tur var det inte så utan bara att HyperV hade tagit min **.avhdx"** fil istället för sin vanliga hårddisk så det gick att lösa enkelt.<br>
 När det väl var löst skulle jag logga in igen på W11-Klient01 men den sa att användaren inte var gilltig, dubbel kolla att användarnamnet var rätt och det var det. Hoppade in på labbadmin för att kontroller att jag datorn fortfarnde var kopplad till Intune vilket den inte var så jag fick koppla upp den igen, efter det fungera allt som vanligt.<br>
 I slutändan tjänade jag nog inten tid på detta ändå. :) <br>
-Men det verkar iallafall som att hårdisken blir krypterad när man använder autopilot(är det skolans inställningar?), och jag vet inte varför W11-Klient01 tappade kontakten med Intune när jag kopplade loss hårddisken, men det verkar inte som det var någon större fara.
+Men det verkar iallafall som att hårdisken blir krypterad när man använder autopilot(är det skolans inställningar?), och jag vet inte varför W11-Klient01 tappade kontakten med Intune när jag kopplade loss hårddisken, men det verkar inte som det var någon större fara.<br>
+Jag skapade en till Autopilot dator och la till den efter jag hade skapat vår Baskonfiguration, när jag starta den nya datorn fick jag samma Titel text som de övriga datorerna.
 
 
 ### MIWI-Konflikt
@@ -340,6 +342,23 @@ Min tanke var att efter som det är två policys som gör samma sak, skriver ut 
 **Min gissning:** Intune känner av att det är en konflikt mellan två policys och tillåter inte ändringen att gå igenom. 
 Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den är i konflikt med en annan policy som gör precis samma sak, finns ingen orsak till att ha två som gör samma.
 
+# Update rings
+
+<details>
+<summary>Bilder</summary> 
+  
+### Update ring inställningar MIWI-Ring-Pilot
+<img width="823" height="996" alt="image" src="https://github.com/user-attachments/assets/99c8cae3-c254-4aa2-9896-05414e2a3340" />
+
+### Updatering inställningar MIWI-Ring-Produktion
+<img width="843" height="1134" alt="image" src="https://github.com/user-attachments/assets/8e8ed7a6-844d-4747-b623-017c19639c37" />
+
+### Configuration update på båda datorer
+<img width="2088" height="892" alt="image" src="https://github.com/user-attachments/assets/7fd35f2a-351e-47fe-9c2e-56be1d54b8d1" />
+
+
+
+</details>
 
 
 
