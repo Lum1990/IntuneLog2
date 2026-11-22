@@ -2,8 +2,10 @@
 
 <details>
 <summary>Senast uppdaterad</summary>
+21-11-2026 - Skapat Autpilot profil och lagt till nya datorer, skapad baskonfiguration. 
+  
 20-11-2026 - Börjar om med uppgifterna, Intunes update rings sluta fungera och jag lyckades inte fixa det. Ändringar för uppdateringar mellan Pilot datorer och Klientdatorer fungerade, men Intune visade att datorerna inte fanns i Intune sammtidigt som Intune sa att det var konflikt mellan datorerna.<br>
-21-11-2026 - Skapat Autpilot profil och lagt till nya datorer, skapad baskonfiguration.
+
 
 </details>
 
@@ -24,6 +26,7 @@
 |Windows 10 Enterprise|MIWI-W11-01|20-11-2026|W11-Klient01|Ren installation - (20/11/2026 - 13:19:42)|Default Switch|Hemma-PC|
 |Windows 10 Enterprise|MIWI-W11-02|20-11-2026 |W11-Klient02|Ren Installation- (11/20/2026 - 2:20:39 PM)|Default Switch|Skol-PC|
 |Windows 10 Enterprise|MIWI-6509|21-11-2026|W11-Autopilot01|Ren installation - (21/11/2026 - 11:00:06)<br>Autopilot klar - (21/11/2026 - 13:12:49)|Default Switch|Hemma-PC|
+|Windows 10 Enterprise|MIWI-6|2-11-2026|W11-Autopilot02|-|Default Switch|Hemma-PC|
 
 
 # Frågor skolans Intune och mitt eget konto
