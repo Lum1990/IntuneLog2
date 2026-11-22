@@ -359,10 +359,26 @@ Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den ä
 ### Configuration update på båda datorer
 <img width="2088" height="892" alt="image" src="https://github.com/user-attachments/assets/7fd35f2a-351e-47fe-9c2e-56be1d54b8d1" />
 
-
-
 </details>
 
+### Uträkning för update rings
+
+|Update ring|Quality update deferral|Feature update deferral|Update release|Deadline for feature updates|Deadline for quality updates|Grace period|
+|:---|:---|:---|:---|:---|:---|:---|
+|Pilot|0|0|8 December|2|2|1|
+|Produktion|7|0|8 December|7|3|2|
+
+#### MIWI-Ring-Pilot
+Datorer som tillhör MIWI-Ring-Pilot får både Quality och Feature updates samma dag som Microsoft släpper dem alltså 8 December, sista uppdateringsdag för dessa datorer är 10 december. Potentiellt sista dag för omstart är 11 December beroende på när uppdatering sker.
+<br>
+#### MIWI-Ring-Produktion
+Datorer som tillhör denna update ring får quality updates 7 dagar efter Microsoft släpper dem, alltså 15 december, sista dag för att uppdatera dessa uppdateringar är 18 December, och sista potentiella dag för omstar 20 December.<br>
+Feature updates når dessa datorer samma dag som Microsoft släpper dem 8 December, sista dag för att updatera Feature update är 15 December med potentiellt sista omstart den 17 December.
+<br>
+#### Updatering vid avstängd dator
+Det beror på om datorn är i Sleep mode eller Hibernate. Är dator i Hibernate mode, alltså avstängd, då sker inga uppdateringar, men om datorn har ACPI Time eller Alarm Device (TAD) kan den antingen ställa ett "larm" för att starta datorn en viss tidpunkt "Alarm Device TAD" eller använda ACPI Time för att fördröja att datorn går i Hibernate om det finns en uppdatering tillägnlig.<br>
+Är datorn i sleep mode, tex Sleep mode (S1 or S0 Low Power Idle or Modern Standby), tar den fortfarnde emot uppdateringar.<br>
+Källa: https://learn.microsoft.com/en-us/windows/deployment/update/update-policies#device-activity-policies
 
 
 
