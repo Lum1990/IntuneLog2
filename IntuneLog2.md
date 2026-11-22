@@ -321,12 +321,23 @@ Har skapad profilen **MIWI_Autopilot** med inställningarna:<br>
 | **Interactive Logon Message Title For Users Attempting To Log On** | Labbdator för MIWI |
 | **Page Visibility List** | hide:gaming-gamebar;gaming-gamemode |
 
+#### Upptäckter och problem(Som jag skapade på helt egenhand!)
+I **Övning 1** från **LT4** skulle vi använda kommandot:<br>
+```powershell
+reg query HKLM\SOFTWARE\Microsoft\PolicyManager\current\device\LocalPoliciesSecurityOptions
+```
+för att kolla om våra ändringar gått igenom, efter som att jag är latt orkade jag inte skriva in allt detta så jag tänkte: Jag stänger av mina två VMs, öppnar hårddisken och lägger till ett texdokument med kommandot istället. Det gick bra på W11-Klient01 men när jag skulle gör det på W11-Autopilot upptäkte jag att hårddisken var
+krypterad så det gick inte. När jag väl skulle starta W11-Klient01 fick jag felmeddelandet att min hårddisk var korrupt. Som tur var det inte så utan bara att HyperV hade tagit min **.avhdx"** fil istället för sin vanliga hårddisk så det gick att lösa enkelt.<br>
+När det väl var löst skulle jag logga in igen på W11-Klient01 men den sa att användaren inte var gilltig, dubbel kolla att användarnamnet var rätt och det var det. Hoppade in på labbadmin för att kontroller att jag datorn fortfarnde var kopplad till Intune vilket den inte var så jag fick koppla upp den igen, efter det fungera allt som vanligt.<br>
+I slutändan tjänade jag nog inten tid på detta ändå. :) <br>
+Men det verkar iallafall som att hårdisken blir krypterad när man använder autopilot(är det skolans inställningar?), och jag vet inte varför W11-Klient01 tappade kontakten med Intune när jag kopplade loss hårddisken, men det verkar inte som det var någon större fara.
+
+
 ### MIWI-Konflikt
 
 Har skapat en konflikt mellan två policys i Intune, MIWI-Konflik och kopplat den till MIWI-SG-DEV-Windows precis som MIWI-Baskonfiguration. Dom gör samma sak skriver ut en titel,<br>
 Min tanke var att efter som det är två policys som gör samma sak, skriver ut en titel vid inloggning, trodde jag att efter datorerna gjort en Sync med Intune att inloggningsskärmen skulle visa ett av dessa alternativ slumpartat. Men så verkar det inte vara, har loggat in flera gånger och  får samma titel varje gång trots synkronisering. <br>
-Jag gissar att efter som det har uppståt en konflik mellan dessa policys går inte ändringen igenom och det senaste som fungerade är det som fortfarande körs. När jag gjorde min första baskonfiguration skrev jag fel titeltexten, BIJA istället för MIWI, när jag gjorde min MIWI-Konflikt policy upptäkte jag denna felskrivning i MIWI-Baskonfiguration
-och ändrade BIJA till MIWI när jag loggade in nästa gång efter en Sync stod det fortfarande BIJA på inloggnings titel trots uppdatering av policy och Sync med Intune.<br>
+**Min gissning:** Intune känner av att det är en konflikt mellan två policys och tillåter inte ändringen att gå igenom. 
 Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den är i konflikt med en annan policy som gör precis samma sak, finns ingen orsak till att ha två som gör samma.
 
 
