@@ -359,6 +359,10 @@ Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den ä
 ### Configuration update på båda datorer
 <img width="2088" height="892" alt="image" src="https://github.com/user-attachments/assets/7fd35f2a-351e-47fe-9c2e-56be1d54b8d1" />
 
+### Windows Feature Update Report
+<img width="2206" height="836" alt="image" src="https://github.com/user-attachments/assets/1a8155ed-ae65-415f-8f2b-e92acaf40594" />
+
+
 </details>
 
 ### Uträkning för update rings
