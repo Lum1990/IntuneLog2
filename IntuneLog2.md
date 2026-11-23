@@ -388,11 +388,22 @@ Källa: https://learn.microsoft.com/en-us/windows/deployment/update/update-polic
 
 # Update ring Fjällbo Bygg AB
 
-|Grupp|Quality update deferraly|Deadline for qualit|Feature update deferral|Deadline for feature|Grace|
-|:---|:---|:---|:---|:---|:---|
-|Kontor01|2|2|7|7|3|
-|Kontor02|5|2|15|7|3|
-|ByggPC|5|2|15|7|3|
+|Grupp|Datorer antal|Quality update deferraly|Deadline for qualit|Feature update deferral|Deadline for feature|Grace|
+|:---|:---|:---|:---|:---|:---|:--|
+|Pilot|10|0|1|0|1|1|
+|Kontor01|35|3|2|7|7|3|
+|Kontor02|35|5|2|7|7|3|
+|ByggPC|30|5|2|7|7|3|
+|Ritmaskiner|10|7|2|9|7|3|
+
+### Update ring kontor
+Jag har delat upp kontorsdatorerna i 3 grupper, Kontor01, Kontor02 och Pilot. När updateringar kommer får pilotgruppen den först för att testa och se om det uppstår några problem. Uppdateringar för Kontor01 och Kontor02 rullas ut något senare med några dagars mellanrum för att minska risken att alla datorer slås ut om uppdateringen medför sig något allvarligt fel.
+### Uppdatering datorer för byggarbetsplatser
+Dessa datorer har fått en egen grupp utifall ändringar måste göras för dessa datorer som inte ska påverka kontorsdatorerna, då dessa är utan för kontoret och inte är lika skyddade som datorerna på kontoret.
+### Ritmaskiner
+Dessa har fått en fördröjd uppdatering jämfört med övriga datorer då de är viktiga för verksamheten. Att ge dem uppdateringar sist minskar risken för att buggar har gått oupptäckta.
+### Senast uppdaterings datum
+Om uppdateringen rullas ut 8 December ska alla datorer vara uppdaterade senast 
 
 
 
