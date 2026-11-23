@@ -403,7 +403,9 @@ Dessa datorer har fått en egen grupp utifall ändringar måste göras för dess
 ### Ritmaskiner
 Dessa har fått en fördröjd uppdatering jämfört med övriga datorer då de är viktiga för verksamheten. Att ge dem uppdateringar sist minskar risken för att buggar har gått oupptäckta.
 ### Senast uppdaterings datum
-Om uppdateringen rullas ut 8 December ska alla datorer vara uppdaterade senast 
+Om uppdateringen rullas ut 8 December ska alla datorer vara uppdaterade senast 24 December och vara omstartade senast den 27 December.
+### Datorer på arbetsplats
+Fjällbo Bygg AB får ta fram en plan för att datorer ute på jobb måste startas en gång i veckan eller använda
 
 
 
