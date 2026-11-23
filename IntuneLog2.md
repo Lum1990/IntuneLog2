@@ -84,12 +84,12 @@ Kan skapa och ta bort grupper i Intune
 <br>
 
 # Behörigheter Microsoft Intune
-
+**Skärmdump av assigned roles.**
 <img width="801" height="288" alt="image" src="https://github.com/user-attachments/assets/5be59516-faeb-422c-b792-2f7182771fdd" />
 
 <br>
 
-**Skärmdump av assigned roles.**
+
 
 <br>
 
@@ -97,21 +97,23 @@ Kan skapa och ta bort grupper i Intune
 - [x] Microsoft Entra ID P1
 - [x] Microsoft 365 Apps for Enterprise
 - [ ] Microsoft Defender for Endpoint
+
+**Skärmdum från Licenses i Azure, Defender for Endpoint saknas i listan under Microsoft 365 A5.**
 <img width="1135" height="269" alt="image" src="https://github.com/user-attachments/assets/d75c1a6f-17d0-4821-ac8b-923d11328b37" />
 
 
 <br>
 
-**Skärmdum från Licenses i Azure, Defender for Endpoint saknas i listan under Microsoft 365 A5.**
  
 <br>
 
+**Skärmdump från My Permissions, behörighet saknas.**<br>
 <img width="763" height="278" alt="image" src="https://github.com/user-attachments/assets/e70bb951-a2dd-4232-b23f-d7450aa8bdf6" />
 
 
 <be>
 
-**Skärmdump från My Permissions, behörighet saknas.**<br>
+
 
 <br>
 
@@ -251,8 +253,8 @@ Att manuellt installera en dator är inte så farligt men om man ska börja gör
 ---
 
 Har skapad datorn W11-Autopilot01 i HyperV den har samma inställningar som tidigare datorer: <br>
-#### W11-Autopilot2
-**Datorns namn i Hyper-V:** W11-Autopilot2<br>
+#### W11-Autopilot1
+**Datorns namn i Hyper-V:** W11-Autopilot01<br>
 **OS**: Windows 10 Enterprise Evaluation<br>
 **RAM**: 4096 MB Dynamic Memory<br>
 **Switch**: Default<br>
