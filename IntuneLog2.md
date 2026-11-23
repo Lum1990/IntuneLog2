@@ -2,6 +2,8 @@
 
 <details>
 <summary>Senast uppdaterad</summary>
+22-11-2026 - Lagt till update rings
+  
 21-11-2026 - Skapat Autpilot profil och lagt till nya datorer, skapad baskonfiguration. 
   
 20-11-2026 - Börjar om med uppgifterna, Intunes update rings sluta fungera och jag lyckades inte fixa det. Ändringar för uppdateringar mellan Pilot datorer och Klientdatorer fungerade, men Intune visade att datorerna inte fanns i Intune sammtidigt som Intune sa att det var konflikt mellan datorerna.<br>
@@ -401,11 +403,17 @@ Jag har delat upp kontorsdatorerna i 3 grupper, Kontor01, Kontor02 och Pilot. N�
 ### Uppdatering datorer för byggarbetsplatser
 Dessa datorer har fått en egen grupp utifall ändringar måste göras för dessa datorer som inte ska påverka kontorsdatorerna, då dessa är utan för kontoret och inte är lika skyddade som datorerna på kontoret.
 ### Ritmaskiner
-Dessa har fått en fördröjd uppdatering jämfört med övriga datorer då de är viktiga för verksamheten. Att ge dem uppdateringar sist minskar risken för att buggar har gått oupptäckta.
+Dessa har fått en fördröjd uppdatering jämfört med övriga datorer då de är viktiga för verksamheten. Att ge dem uppdateringar sist minskar risken för att buggar har gått oupptäckta. Dessa bör få lite längre **Active** tid också,  1 extra timme före arbetstid och 1 timme extra efter arbetstid.
 ### Senast uppdaterings datum
 Om uppdateringen rullas ut 8 December ska alla datorer vara uppdaterade senast 24 December och vara omstartade senast den 27 December.
 ### Datorer på arbetsplats
-Fjällbo Bygg AB får ta fram en plan för att datorer ute på jobb måste startas en gång i veckan.
+Fjällbo Bygg AB bör ta fram en plan för att datorer som används på byggarbetsplatser måste startas en gång i veckan och låta datorn uppdateras om det finns nya uppdateringar.(Förutsatt att internet finns.)
+### Feature Update Deployment
+Jag hade skapat tre Feature Update Deployments för Fjällbo Bygg AB, en till Pilotgruppen, en till Kontor01 och en till övriga grubber. Detta för att stegvis kunna rulla ut uppdateringar. Datorerna kan sättas till 25H2 och sedan kan Pilotgruppen testa 26H2 för att senare rulla ut uppdateringarna stegvis.
+### Vid påverkan av verksamhet pga. uppdateringar
+Beroende på när felet upptäcks finns det olika åtgärder. Upptäcker Pilotgruppen felet finns det möjlighet att **Pausa** uppdateringar för övringa datorer i 35 dagar.<br>
+**Paus** fungerar inte om en dator redan installerat uppdateringen. Har en uppdatering installerats och datorn startats om finns möjligheten i Intune att välja **Uninstall**
+detta tar bort den senaste uppdateringen.
 
 
 
