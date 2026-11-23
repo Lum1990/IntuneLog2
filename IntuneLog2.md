@@ -386,5 +386,15 @@ Det beror på om datorn är i Sleep mode eller Hibernate. Är dator i Hibernate 
 Är datorn i sleep mode, tex Sleep mode (S1 or S0 Low Power Idle or Modern Standby), tar den fortfarnde emot uppdateringar.<br>
 Källa: https://learn.microsoft.com/en-us/windows/deployment/update/update-policies#device-activity-policies
 
+# Update ring Fjällbo Bygg AB
+
+|Grupp|Quality update deferraly|Deadline for qualit|Feature update deferral|Deadline for feature|Grace|
+|:---|:---|:---|:---|:---|:---|
+|Kontor01|2|2|7|7|3|
+|Kontor02|5|2|15|7|3|
+|ByggPC|5|2|15|7|3|
+
+
+
 
 
