@@ -420,6 +420,11 @@ detta tar bort den senaste uppdateringen.
 
 # App distrubering
 
+**Requierd:** Dessa appar installeras automatisk så länge datorn är enrolled <br>
+**Available for enrolled devices:** Det är valfritt för användaren att installera apparna som finns i **Company Portal**<br>
+**Problem:** Jag missade att **Whiteboard**, **To Do** och **Power Toys** inte skulle ha grupper tillagda i Requierd alternativet, så dom installerades automatiskt. Jag ändrade det och då fick jag lov att avinstallera apparna manuellt för att de skulle försvinna. Det tog lite tid innan ändringen i Intune slog igenom, efter jag starta om ena datorn insatllerades apparna igen.<br>
+
+
 
 <details>
 <summary>Bilder</summary>
