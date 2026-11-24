@@ -420,25 +420,13 @@ detta tar bort den senaste uppdateringen.
 
 # App distrubering
 
-**Requierd:** Dessa appar installeras automatisk så länge datorn är enrolled <br>
-**Available for enrolled devices:** Det är valfritt för användaren att installera apparna som finns i **Company Portal**<br>
-**Problem:** Jag missade att **Whiteboard**, **To Do** och **Power Toys** inte skulle ha grupper tillagda i Requierd alternativet, så dom installerades automatiskt. Jag ändrade det och då fick jag lov att avinstallera apparna manuellt för att de skulle försvinna. Det tog lite tid innan ändringen i Intune slog igenom, efter jag starta om ena datorn insatllerades apparna igen.<br>
-
-
-
 <details>
 <summary>Bilder</summary>
 
-  ### MIWI-W11 och MIWI-6509 har fått installationen
-<img width="796" height="427" alt="image" src="https://github.com/user-attachments/assets/de88a20f-f860-4072-9277-b4399c7ecb2c" />
-
-### MIWI-W11 Har installation
-<img width="688" height="137" alt="image" src="https://github.com/user-attachments/assets/2d2890be-674b-48dd-9c88-eda6c9e65ea9" />
 
 ### Från mitt account i Word på MIWI-Autopilot01
-<img width="843" height="696" alt="image" src="https://github.com/user-attachments/assets/a0a4f5ec-d134-47b3-8ea4-4bc271e52147" />
+<img width="966" height="684" alt="image" src="https://github.com/user-attachments/assets/992bff7f-11cb-42e0-9404-4ef205b05754" />
 <br>
-Hittade inte File > Settings detta var det bästa jag kunde hitta.
 
 ### Bild från Company Portal 
 <img width="982" height="777" alt="image" src="https://github.com/user-attachments/assets/6f65a074-9bd3-479d-bf27-bbbb41fce6a9" />
@@ -448,17 +436,58 @@ Hittade inte File > Settings detta var det bästa jag kunde hitta.
 <br>
 <img width="1223" height="425" alt="image" src="https://github.com/user-attachments/assets/c5d3b9e9-f4d7-463e-9c8a-2ee467a7fef9" />
 
-
-
-
+### Company Portal efter Uninstall
+<img width="956" height="689" alt="image" src="https://github.com/user-attachments/assets/82eab3bc-0745-4de9-aaa6-c0871ace9f01" />
 
 
 </details>
+
+
 
 Har laddat ner Microsofts paketeringsverktyg och laddat up 7-Zip 24.09 och 7-Zip 25.01 mot Intune. <br>
 Skapat App profilerna **MIWI-7-Zip_24.09** och **MIWI-7-Zip_25.01**. <br>
 MIWI-W11 och MIWI-6509 är fått installationen.<br
 7-Zip 25.01 har blivit installerat på MIWI-W11 men det verkar vara en fördröjning på Intune för att kunna se det.<br>
+Har lagt till våra **Required** och **Available for enrolled devices** appar, det fungerar utan problem. **Uninstall** Fungerar också.
+
+**Requierd:** Dessa appar installeras automatisk så länge datorn är enrolled <br>
+**Available for enrolled devices:** Det är valfritt för användaren att installera apparna som finns i **Company Portal**<br>
+**Problem:** Jag missade att **Whiteboard**, **To Do** och **Power Toys** inte skulle ha grupper tillagda i Requierd alternativet, så dom installerades automatiskt. Jag ändrade det och då fick jag lov att avinstallera apparna manuellt för att de skulle försvinna. Det tog lite tid innan ändringen i Intune slog igenom, efter jag starta om ena datorn insatllerades apparna igen.<br>
+Senare i uppgiften såg jag att vi skulle avinstallera ett program ockås, men nu vet jag till nästa gång.
+**Verklig situation:** Jag hade varit noga med att få till en bra gruppstruktur så att rätt användare får tillgång till rätt appar. Det förenklar arbetet för IT-personalen och dom slipper installera specefika appar på varje dator, effektivare att låta nödvändiga appar installeras automatiskt och sedan skapa en Company Portal med appar som de anställda får välja fritt bland.
+
+# LT 7
+
+<details>
+<summary>Bilder</summary>
+  ### MIWI-W11 och MIWI-6509 har fått 7-Zip 24.09
+<img width="796" height="427" alt="image" src="https://github.com/user-attachments/assets/de88a20f-f860-4072-9277-b4399c7ecb2c" />
+
+### MIWI-W11 har 7-Zip 25.
+<img width="688" height="137" alt="image" src="https://github.com/user-attachments/assets/2d2890be-674b-48dd-9c88-eda6c9e65ea9" />
+
+
+</details>
+
+**Install command:** msiexec /i "7z2501-x64.msi" /qn <br>
+**Uninstall command:** msiexec /x "{23170F69-40C1-2702-2501-000001000000}" /qn <br>
+
+**Rules format:** Manually configure detection rules<br>
+**Detection rules:** MSI {23170F69-40C1-2702-2501-000001000000}<br>
+Vi har valt att manuellt välja vad våra detection rule ska leta efter, den kollar efter vår apps MSI-kod (för 7-Zip 25.01 {23170F69-40C1-2702-2501-000001000000}). <br>
+Detta är en unik kod för 7-Zip 25.01. <br>
+**Exempel:** Intune upptäcker en ny dator i en Grupp och denna Grupp är tilldelad en app som är Required, Intune Management Extension hämtar installationsinstruktionerna från Intune, använder Detection Rule och kollar om tex. {23170F69-40C1-2702-2501-000001000000} finns installerad, gör den inte det installerar Intune Management Extension appen. 
+
+### AppWorkload.log
+
+"C:\ProgramData\Microsoft\IntuneManagementExtension\Logs\AppWorkload.log:163:<![LOG[[Win32App] Checked ProductCode {23170F69-40C1-2702-2501-000001000000}, Found
+it. sideCarProductCodeDetectionMetadata.ProductVersionOperator is 0 applicationDetected: True]LOG]!><time="14:31:15.2996180" date="11-24-2026"
+component="AppWorkload" context="" type="1" thread="4" file="">"
+
+
+
+
+
 
 
 
