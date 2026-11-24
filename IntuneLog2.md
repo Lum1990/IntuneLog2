@@ -2,6 +2,8 @@
 
 <details>
 <summary>Senast uppdaterad</summary>
+23-11-2026 - Har gjort en update ring pan för företager Fjällbo Bygg AB
+  
 22-11-2026 - Lagt till update rings
   
 21-11-2026 - Skapat Autpilot profil och lagt till nya datorer, skapad baskonfiguration. 
@@ -414,6 +416,29 @@ Jag hade skapat tre Feature Update Deployments för Fjällbo Bygg AB, en till Pi
 Beroende på när felet upptäcks finns det olika åtgärder. Upptäcker Pilotgruppen felet finns det möjlighet att **Pausa** uppdateringar för övringa datorer i 35 dagar.<br>
 **Paus** fungerar inte om en dator redan installerat uppdateringen. Har en uppdatering installerats och datorn startats om finns möjligheten i Intune att välja **Uninstall**
 detta tar bort den senaste uppdateringen.
+
+
+# App distrubering
+
+
+<details>
+<summary>Bilder</summary>
+
+  ### MIWI-W11 och MIWI-6509 har fått installationen
+<img width="796" height="427" alt="image" src="https://github.com/user-attachments/assets/de88a20f-f860-4072-9277-b4399c7ecb2c" />
+
+### MIWI-W11 Har installation
+<img width="688" height="137" alt="image" src="https://github.com/user-attachments/assets/2d2890be-674b-48dd-9c88-eda6c9e65ea9" />
+
+
+</details>
+
+Har laddat ner Microsofts paketeringsverktyg och laddat up 7-Zip 24.09 och 7-Zip 25.01 mot Intune. <br>
+Skapat App profilerna **MIWI-7-Zip_24.09** och **MIWI-7-Zip_25.01**. <br>
+MIWI-W11 och MIWI-6509 är fått installationen.<br
+7-Zip 25.01 har blivit installerat på MIWI-W11 men det verkar vara en fördröjning på Intune för att kunna se det.<br>
+
+
 
 
 
