@@ -430,6 +430,23 @@ detta tar bort den senaste uppdateringen.
 ### MIWI-W11 Har installation
 <img width="688" height="137" alt="image" src="https://github.com/user-attachments/assets/2d2890be-674b-48dd-9c88-eda6c9e65ea9" />
 
+### Från mitt account i Word på MIWI-Autopilot01
+<img width="843" height="696" alt="image" src="https://github.com/user-attachments/assets/a0a4f5ec-d134-47b3-8ea4-4bc271e52147" />
+<br>
+Hittade inte File > Settings detta var det bästa jag kunde hitta.
+
+### Bild från Company Portal 
+<img width="982" height="777" alt="image" src="https://github.com/user-attachments/assets/6f65a074-9bd3-479d-bf27-bbbb41fce6a9" />
+
+### Bild installationsstatus
+<img width="1013" height="383" alt="image" src="https://github.com/user-attachments/assets/5b0ae8d6-3d2e-4425-b4b1-03f00a6f0c18" />
+<br>
+<img width="1223" height="425" alt="image" src="https://github.com/user-attachments/assets/c5d3b9e9-f4d7-463e-9c8a-2ee467a7fef9" />
+
+
+
+
+
 
 </details>
 
