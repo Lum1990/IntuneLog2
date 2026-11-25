@@ -505,6 +505,10 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 ### Updaterad Excel
 <img width="2505" height="299" alt="image" src="https://github.com/user-attachments/assets/e8981f1f-ebe0-4f92-8827-d7e02b1dbd5e" />
 
+### Virus and threat protection
+<img width="801" height="627" alt="image" src="https://github.com/user-attachments/assets/ba8f917e-69ac-47b8-ba16-e117960f6649" />
+
+
 
 
 </details>
@@ -514,10 +518,10 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 
 |Åtgärd|Vad hände på datorn|Vad hände i Intune|Tid|
 |:---|:---|:---|:---|
-|**Sync**|-|-|-|
-|**Restart**|-|-|-|
-|**Collect diagnostics**|-|-|-|
-|**Quick scan**|-|-|-|
+|**Sync**|Datorn uppdaterad sin senaste Sync tid|Får upp en panel som heter sync status, men den fryser vid ca 40%|Datorn uppdaterade sin senaste sync på några sekunder. Intune låser sig|
+|**Restart**|Får en upp ett fönster som säger att en Administrator har begärt en reboot|Device action status uppdateras med **Action: Restart**<br> **Request Status: Completed** |Tog några sekunder|
+|**Collect diagnostics**|Såg inte att något händer med datorn, fick lov att starta om den för att diagnosen skulle gå igenom|Fick en fil jag kunnde ladda ner från **Device diagnostics.** Verkar innehålla samma information som Intune Management Extension och mer där till|Ca 1 minut|
+|**Quick scan**|Jag har inte tillgång till denna meny, saknar rättigheter|Uppdatering i **Device action status** att **Quick scan** är klar|Ca 1 minut|
 |**Autopilot Reset**|-|-|-|
 
 
