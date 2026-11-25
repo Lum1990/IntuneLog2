@@ -508,6 +508,10 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 ### Virus and threat protection
 <img width="811" height="635" alt="image" src="https://github.com/user-attachments/assets/3afcabf6-d589-48b7-9b5b-fbb47be3a300" />
 
+### Autopilot Complete
+<img width="1038" height="129" alt="image" src="https://github.com/user-attachments/assets/23969bd1-8201-4f69-9fd9-7c3e59113aae" />
+
+
 
 
 
