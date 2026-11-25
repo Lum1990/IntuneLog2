@@ -503,7 +503,8 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 <img width="2468" height="386" alt="image" src="https://github.com/user-attachments/assets/41d364e8-d844-4581-8afd-1fe883c5145d" />
 
 ### Updaterad Excel
-<img width="1615" height="415" alt="image" src="https://github.com/user-attachments/assets/7f6cb701-67a0-49d6-8b62-5ef97d81c946" />
+<img width="2505" height="299" alt="image" src="https://github.com/user-attachments/assets/e8981f1f-ebe0-4f92-8827-d7e02b1dbd5e" />
+
 
 
 </details>
