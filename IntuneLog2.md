@@ -509,7 +509,16 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 
 </details>
 
+# Enhetsåtgärder i praktiken
 
+
+|Åtgärd|Vad hände på datorn|Vad hände i Intune|Tid|
+|:---|:---|:---|:---|
+|**Sync**|-|-|-|
+|**Restart**|-|-|-|
+|**Collect diagnostics**|-|-|-|
+|**Quick scan**|-|-|-|
+|**Autopilot Reset**|-|-|-|
 
 
 
