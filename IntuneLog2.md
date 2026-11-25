@@ -493,6 +493,20 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 <img width="2365" height="440" alt="image" src="https://github.com/user-attachments/assets/958e7248-1755-42e2-996f-bfdff84ce3fd" /> <br>
 <img width="615" height="458" alt="image" src="https://github.com/user-attachments/assets/d6efa152-5721-416f-b1e7-8c609cbdf1d8" />
 
+# Inventering
+
+<details>
+<summary>Bilder</summary>
+  
+### Inventeringslista från Excel
+
+<img width="2468" height="386" alt="image" src="https://github.com/user-attachments/assets/41d364e8-d844-4581-8afd-1fe883c5145d" />
+
+### Updaterad Excel
+<img width="1615" height="415" alt="image" src="https://github.com/user-attachments/assets/7f6cb701-67a0-49d6-8b62-5ef97d81c946" />
+
+
+</details>
 
 
 
