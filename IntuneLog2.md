@@ -484,6 +484,16 @@ Detta är en unik kod för 7-Zip 25.01. <br>
 it. sideCarProductCodeDetectionMetadata.ProductVersionOperator is 0 applicationDetected: True]LOG]!><time="14:31:15.2996180" date="11-24-2026"
 component="AppWorkload" context="" type="1" thread="4" file="">"
 
+### Supersedence
+Vår Supersedence är satt till att uppdatera 7-Zip 24.09 till  7-Zip 25.01 och avinstallera 7-Zip 24.09.
+
+### Bryt identifiering med flit
+Jag lycaks inte med detta, har uppdaterat Detection Rules men ingen händer, har väntat i timmar på att Intune ska uppdatera men det gör det inte.<br>
+Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på nästa lektionstillfälle.
+<img width="2365" height="440" alt="image" src="https://github.com/user-attachments/assets/958e7248-1755-42e2-996f-bfdff84ce3fd" /> <br>
+<img width="615" height="458" alt="image" src="https://github.com/user-attachments/assets/d6efa152-5721-416f-b1e7-8c609cbdf1d8" />
+
+
 
 
 
