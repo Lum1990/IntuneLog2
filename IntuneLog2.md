@@ -506,7 +506,8 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 <img width="2505" height="299" alt="image" src="https://github.com/user-attachments/assets/e8981f1f-ebe0-4f92-8827-d7e02b1dbd5e" />
 
 ### Virus and threat protection
-<img width="801" height="627" alt="image" src="https://github.com/user-attachments/assets/ba8f917e-69ac-47b8-ba16-e117960f6649" />
+<img width="811" height="635" alt="image" src="https://github.com/user-attachments/assets/3afcabf6-d589-48b7-9b5b-fbb47be3a300" />
+
 
 
 
@@ -514,7 +515,15 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 </details>
 
 # Enhetsåtgärder i praktiken
+### Collect diagnostics
+Hade lite problem med att får det att fungera, fastnade på **pending** efter några omstarter av datorn gick det igenom.
 
+### Quick scan
+Hitta det under **Secure** och sedan valde jag **Run quick malware scan** hittade inte det som fanns i beskrivningen.
+
+### Autopilot reset
+Tog några förök innan **reset** fungerade, fick några **device action status:** failed, fick även lov att göra en rollbak på **MIWI-Autopilot01** innan jag fick det att fungera.<br>
+Orsak okänd, fick bara informatione: **Failed.**
 
 |Åtgärd|Vad hände på datorn|Vad hände i Intune|Tid|
 |:---|:---|:---|:---|
@@ -522,7 +531,7 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 |**Restart**|Får en upp ett fönster som säger att en Administrator har begärt en reboot|Device action status uppdateras med **Action: Restart**<br> **Request Status: Completed** |Tog några sekunder|
 |**Collect diagnostics**|Såg inte att något händer med datorn, fick lov att starta om den för att diagnosen skulle gå igenom|Fick en fil jag kunnde ladda ner från **Device diagnostics.** Verkar innehålla samma information som Intune Management Extension och mer där till|Ca 1 minut|
 |**Quick scan**|Jag har inte tillgång till denna meny, saknar rättigheter|Uppdatering i **Device action status** att **Quick scan** är klar|Ca 1 minut|
-|**Autopilot Reset**|-|-|-|
+|**Autopilot Reset**|Fick ett medelande att jag är påväg att loggas ut. Fick OOBE fick även lov att lägga till Pin kod. Word och Company Portal är redan installerat, inga tidigare sparede filer finns kvar.|**Device action status: Autopilot reset Active.** Efter några försök gick det igenom|1 timme ca|
 
 
 
