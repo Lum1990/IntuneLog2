@@ -545,7 +545,7 @@ Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 |**Restart**|Får en upp ett fönster som säger att en Administrator har begärt en reboot|Device action status uppdateras med **Action: Restart**<br> **Request Status: Completed** |Tog några sekunder|
 |**Collect diagnostics**|Såg inte att något händer med datorn, fick lov att starta om den för att diagnosen skulle gå igenom|Fick en fil jag kunnde ladda ner från **Device diagnostics.** Verkar innehålla samma information som Intune Management Extension och mer där till|Ca 1 minut|
 |**Quick scan**|Jag har inte tillgång till denna meny, saknar rättigheter|Uppdatering i **Device action status** att **Quick scan** är klar|Ca 1 minut|
-|**Autopilot Reset**|Fick ett medelande att jag är påväg att loggas ut. Fick OOBE fick även lov att lägga till Pin kod. Word och Company Portal är redan installerat, inga tidigare sparede filer finns kvar.|**Device action status: Autopilot reset Active.** Efter några försök gick det igenom|1 timme ca|
+|**Autopilot Reset**|Fick ett medelande att jag är påväg att loggas ut. Startar med OOBE, fick även lov att lägga till Pin kod. Word och Company Portal är redan installerat, inga tidigare sparede filer finns kvar.|**Device action status: Autopilot reset Active.** Efter några försök gick det igenom|1 timme ca|
 
 
 
