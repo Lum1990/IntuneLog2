@@ -2,6 +2,10 @@
 
 <details>
 <summary>Senast uppdaterad</summary>
+26-11-2026 - Liten notis anmgående Autopilot reset
+  
+25-11-2026 - Gjort klar det mesta i LT 7 övning 1-2
+  
 23-11-2026 - Har gjort en update ring pan för företager Fjällbo Bygg AB
   
 22-11-2026 - Lagt till update rings
@@ -528,6 +532,12 @@ Hitta det under **Secure** och sedan valde jag **Run quick malware scan** hittad
 ### Autopilot reset
 Tog några förök innan **reset** fungerade, fick några **device action status:** failed, fick även lov att göra en rollbak på **MIWI-Autopilot01** innan jag fick det att fungera.<br>
 Orsak okänd, fick bara informatione: **Failed.**
+
+### Upptäckter
+Efter att en **Autopilot reset** gått igenom får datorn ett nytt namn, min fick **MIWI-1013**, men information finns fortfarande kvar i Intune om den.<br>
+Gissar på att Intune ser datorns ID och inte datorns namn.<br>
+<img width="1822" height="737" alt="image" src="https://github.com/user-attachments/assets/34831254-f718-4cd9-8223-06c7991c321f" />
+
 
 |Åtgärd|Vad hände på datorn|Vad hände i Intune|Tid|
 |:---|:---|:---|:---|
