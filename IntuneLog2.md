@@ -24,6 +24,8 @@
 
   ---
 
+# Kursmoment 1
+
 |Namn|Prefix|Datum|
 |:---|:---|:---|
 |Mikal Wikström|Miwi|09-11-2026|
@@ -33,11 +35,12 @@
 |:---|:---|:---|:---|:---|:---|:---|
 |Windows 10 Enterprise|MIWI-W11-01|20-11-2026|W11-Klient01|Ren installation - (20/11/2026 - 13:19:42)|Default Switch|Hemma-PC|
 |Windows 10 Enterprise|MIWI-W11-02|20-11-2026 |W11-Klient02|Ren Installation- (11/20/2026 - 2:20:39 PM)|Default Switch|Skol-PC|
-|Windows 10 Enterprise|MIWI-6509|21-11-2026|W11-Autopilot01|Ren installation - (21/11/2026 - 11:00:06)<br>Autopilot klar - (21/11/2026 - 13:12:49)|Default Switch|Hemma-PC|
+|Windows 10 Enterprise|~~MIWI-6509~~|21-11-2026|W11-Autopilot01|Ren installation - (21/11/2026 - 11:00:06)<br>Autopilot klar - (21/11/2026 - 13:12:49)|Default Switch|Hemma-PC|
 |Windows 10 Enterprise|MIWI-9919|22-11-2026|W11-Autopilot02|-|Default Switch|Skol-PC|
+|Windows 10 Enterprise|MIWI-1013|25-11-2026|W11-Autopilot01|-|Default Switch|Hemma-PC|
 
 
-# Frågor skolans Intune och mitt eget konto
+## Frågor skolans Intune och mitt eget konto
 
 <details>
 <summary>Svar</summary>
@@ -91,7 +94,7 @@ Kan skapa och ta bort grupper i Intune
 
 <br>
 
-# Behörigheter Microsoft Intune
+## Behörigheter Microsoft Intune
 **Skärmdump av assigned roles.**
 <img width="801" height="288" alt="image" src="https://github.com/user-attachments/assets/5be59516-faeb-422c-b792-2f7182771fdd" />
 
@@ -125,7 +128,7 @@ Kan skapa och ta bort grupper i Intune
 
 <br>
 
-# W11-Klient01 / 02 skapad 20-11-2026
+## W11-Klient01 / 02 skapad 20-11-2026
 <details>
 <summary>Bilder</summary>
 Säkerhetsinställningar i HyperV: <br>
@@ -198,7 +201,7 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 
 
 
-# Gruppstruktur Labbmiljö
+## Gruppstruktur Labbmiljö
 
 |Namn|Medlemskap|Syfte|
 |:---|:---|:---|
@@ -210,7 +213,7 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 
 <br>
 
-### Reflektioner Kursmoment 1&2
+### Reflektioner Kursmoment 1
 
 **Prefix:** MIWI används för bland annat att separera grupper från varandra och att "rules" i dynamiska grupper lägger till rätt användare och enheter. <br>
 **Lokal administratör** känns som något som borde undvikas om det inte finns ett behov, en lokal administratör har större frihet att installera program och ändra inställningar som i sin tur kan innebära en säkerhetsrisk.<br>
@@ -223,7 +226,9 @@ Efter att datorn kopplats till Intune och användare skulle loggas in fick jag p
 **Rekommendation:** Ändra tillbaka till Disabled efter du bytt användare, annars måste användranamn skrivas in varje gång vid inlogg.<br>
 Att manuellt installera en dator är inte så farligt men om man ska börja göra det med en lokal admin på hundratals datorer kanske det är värt att tänka ut något som kan automatisera mer av installationen.
 
-# W11-Autopilot01 /02 Skapad 12-11-2026
+# Kursmoment 2
+
+## W11-Autopilot01 /02 Skapad 12-11-2026
 
 <details>
 <summary>Bilder</summary>
@@ -258,7 +263,6 @@ Att manuellt installera en dator är inte så farligt men om man ska börja gör
 
 </details>
 
----
 
 Har skapad datorn W11-Autopilot01 i HyperV den har samma inställningar som tidigare datorer: <br>
 #### W11-Autopilot1
@@ -355,7 +359,8 @@ Min tanke var att efter som det är två policys som gör samma sak, skriver ut 
 **Min gissning:** Intune känner av att det är en konflikt mellan två policys och tillåter inte ändringen att gå igenom. 
 Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den är i konflikt med en annan policy som gör precis samma sak, finns ingen orsak till att ha två som gör samma.
 
-# Update rings
+# Kursmoment 3
+## Update rings
 
 <details>
 <summary>Bilder</summary> 
@@ -421,8 +426,9 @@ Beroende på när felet upptäcks finns det olika åtgärder. Upptäcker Pilotgr
 **Paus** fungerar inte om en dator redan installerat uppdateringen. Har en uppdatering installerats och datorn startats om finns möjligheten i Intune att välja **Uninstall**
 detta tar bort den senaste uppdateringen.
 
+# Kursmoment 4
 
-# App distrubering
+## App distrubering
 
 <details>
 <summary>Bilder</summary>
@@ -497,7 +503,7 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 <img width="2365" height="440" alt="image" src="https://github.com/user-attachments/assets/958e7248-1755-42e2-996f-bfdff84ce3fd" /> <br>
 <img width="615" height="458" alt="image" src="https://github.com/user-attachments/assets/d6efa152-5721-416f-b1e7-8c609cbdf1d8" />
 
-# Inventering
+## Inventering
 
 <details>
 <summary>Bilder</summary>
@@ -522,7 +528,7 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 
 </details>
 
-# Enhetsåtgärder i praktiken
+## Enhetsåtgärder i praktiken
 ### Collect diagnostics
 Hade lite problem med att får det att fungera, fastnade på **pending** efter några omstarter av datorn gick det igenom.
 
@@ -546,6 +552,10 @@ Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 |**Collect diagnostics**|Såg inte att något händer med datorn, fick lov att starta om den för att diagnosen skulle gå igenom|Fick en fil jag kunnde ladda ner från **Device diagnostics.** Verkar innehålla samma information som Intune Management Extension och mer där till|Ca 1 minut|
 |**Quick scan**|Jag har inte tillgång till denna meny, saknar rättigheter|Uppdatering i **Device action status** att **Quick scan** är klar|Ca 1 minut|
 |**Autopilot Reset**|Fick ett medelande att jag är påväg att loggas ut. Startar med OOBE, fick även lov att lägga till Pin kod. Word och Company Portal är redan installerat, inga tidigare sparede filer finns kvar.|**Device action status: Autopilot reset Active.** Efter några försök gick det igenom|1 timme ca|
+
+# Kursmoment 5
+
+
 
 
 
