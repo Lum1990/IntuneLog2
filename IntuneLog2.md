@@ -588,6 +588,28 @@ Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 
 # Kursmoment 5
 
+## Helpdeskanvändare
+
+<details>
+<summary>Bilder</summary>
+
+</details>
+
+### Användare
+
+|Namn|Prefix|E-post|Grupp|
+|:---|:---|:---|:---|
+|Mikael Wikström|MIWI|miwi-helpdesk@fuedu.onmicrosoft.com|MIWI-SG-ADM-Helpdesk|
+
+### Scope Tag
+
+|Scope Tag|Taggs|
+|:---|:---|
+|MIWI|MIWI-7-Zip_25.01 - MIWI-Baskonfiguration|
+
+
+
+
 
 
 
