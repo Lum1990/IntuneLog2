@@ -19,10 +19,43 @@
 
 ## Innehållsförteckning
 
-- [Behörigheter Microsoft Intune](#behörigheter-microsoft-intune)
-- [Frågor skolans Intune och mitt eget konto](#frågor-skolans-intune-och-mitt-eget-konto)
+- [Kursmoment 1](#kursmoment-1)
+  - [Datorer](#datorer)
+  - [Frågor skolans Intune och mitt eget konto](#frågor-skolans-intune-och-mitt-eget-konto)
+  - [Behörigheter Microsoft Intune](#behörigheter-microsoft-intune)
+  - [HyperV klientdatorer](#hyperv-klientdatorer)
+  - [Gruppstruktur Labbmiljö](#gruppstruktur-labbmiljö)
+  - [Reflektioner](#reflektioner-kursmoment-1)
 
-  ---
+- [Kursmoment 2](#kursmoment-2)
+  - [Hårdvaru-hash](#kommandot-för-att-hämta-hårdvaru-hash)
+  - [Vad händer under enrollment](#vad-händer-under-enrollment)
+  - [Windows Autopilot deployment profile](#windows-autopilot-deployment-profile)
+  - [Enrollment Status Page](#enrollment-status-page)
+  - [Baskonfiguration](#miwi-baskonfigurations-profil)
+  - [Policykonflikter](#miwi-konflikt)
+
+- [Kursmoment 3](#kursmoment-3)
+  - [Update rings](#update-rings)
+  - [Uträkning för update rings](#uträkning-för-update-rings)
+  - [Update ring Fjällbo Bygg AB](#update-ring-fjällbo-bygg-ab)
+  - [Feature Update Deployment](#feature-update-deployment)
+
+- [Kursmoment 4](#kursmoment-4)
+  - [Appdistribution](#app-distrubering)
+  - [LT 7](#lt-7)
+    - [AppWorkload.log](#appworkloadlog)
+    - [Supersedence](#supersedence)
+    - [Bryt identifiering med flit](#bryt-identifiering-med-flit)
+  - [Inventering](#inventering)
+  - [Enhetsåtgärder i praktiken](#enhetsåtgärder-i-praktiken)
+    - [Collect diagnostics](#collect-diagnostics)
+    - [Quick scan](#quick-scan)
+    - [Autopilot reset](#autopilot-reset)
+
+- [Kursmoment 5](#kursmoment-5)
+
+---
 
 # Kursmoment 1
 
