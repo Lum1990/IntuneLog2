@@ -580,7 +580,7 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 
 </details>
 
-## Enhetsåtgärder i praktiken
+### Enhetsåtgärder i praktiken
 ### Collect diagnostics
 Hade lite problem med att får det att fungera, fastnade på **pending** efter några omstarter av datorn gick det igenom.
 
