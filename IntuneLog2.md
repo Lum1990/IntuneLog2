@@ -578,24 +578,14 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 <img width="2365" height="440" alt="image" src="https://github.com/user-attachments/assets/958e7248-1755-42e2-996f-bfdff84ce3fd" /> <br>
 <img width="615" height="458" alt="image" src="https://github.com/user-attachments/assets/d6efa152-5721-416f-b1e7-8c609cbdf1d8" />
 
-### Inventering
 
 <details>
 <summary>Bilder</summary>
   
 ### Inventeringslista från Excel
 
-<img width="2468" height="386" alt="image" src="https://github.com/user-attachments/assets/41d364e8-d844-4581-8afd-1fe883c5145d" />
-
-### Updaterad Excel
-<img width="2505" height="299" alt="image" src="https://github.com/user-attachments/assets/e8981f1f-ebe0-4f92-8827-d7e02b1dbd5e" />
-
 ### Virus and threat protection
 <img width="811" height="635" alt="image" src="https://github.com/user-attachments/assets/3afcabf6-d589-48b7-9b5b-fbb47be3a300" />
-
-### Autopilot Complete
-<img width="1038" height="129" alt="image" src="https://github.com/user-attachments/assets/23969bd1-8201-4f69-9fd9-7c3e59113aae" />
-
 
 </details>
 
@@ -621,6 +611,22 @@ Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 
 ## LT 8
 
+<details>
+<summary>Bilder LT 8</summary>
+  
+### Inventeringslista från Excel
+
+<img width="2468" height="386" alt="image" src="https://github.com/user-attachments/assets/41d364e8-d844-4581-8afd-1fe883c5145d" />
+
+### Updaterad Excel
+<img width="2505" height="299" alt="image" src="https://github.com/user-attachments/assets/e8981f1f-ebe0-4f92-8827-d7e02b1dbd5e" />
+
+### Autopilot Complete
+<img width="1038" height="129" alt="image" src="https://github.com/user-attachments/assets/23969bd1-8201-4f69-9fd9-7c3e59113aae" />
+
+
+</details>
+
 |Åtgärd|Vad hände på datorn|Vad hände i Intune|Tid|
 |:---|:---|:---|:---|
 |**Sync**|Datorn uppdaterad sin senaste Sync tid|Får upp en panel som heter sync status, men den fryser vid ca 40%|Datorn uppdaterade sin senaste sync på några sekunder. Intune låser sig|
@@ -628,6 +634,25 @@ Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 |**Collect diagnostics**|Såg inte att något händer med datorn, fick lov att starta om den för att diagnosen skulle gå igenom|Fick en fil jag kunnde ladda ner från **Device diagnostics.** Verkar innehålla samma information som Intune Management Extension och mer där till|Ca 1 minut|
 |**Quick scan**|Jag har inte tillgång till denna meny, saknar rättigheter|Uppdatering i **Device action status** att **Quick scan** är klar|Ca 1 minut|
 |**Autopilot Reset**|Fick ett medelande att jag är påväg att loggas ut. Startar med OOBE, fick även lov att lägga till Pin kod. Word och Company Portal är redan installerat, inga tidigare sparede filer finns kvar.|**Device action status: Autopilot reset Active.** Efter några försök gick det igenom|1 timme ca|
+
+<br>
+
+### Enhetsåtgärder i praktiken
+
+### Collect diagnostics
+Hade lite problem med att får det att fungera, fastnade på **pending** efter några omstarter av datorn gick det igenom.
+
+### Quick scan
+Hitta det under **Secure** och sedan valde jag **Run quick malware scan** hittade inte det som fanns i beskrivningen.
+
+### Autopilot reset
+Tog några förök innan **reset** fungerade, fick några **device action status:** failed, fick även lov att göra en rollbak på **MIWI-Autopilot01** innan jag fick det att fungera.<br>
+Orsak okänd, fick bara informatione: **Failed.**
+
+### Upptäckter
+Efter att en **Autopilot reset** gått igenom får datorn ett nytt namn, min fick **MIWI-1013**, men information finns fortfarande kvar i Intune om den.<br>
+Gissar på att Intune ser datorns ID och inte datorns namn.<br>
+<img width="1822" height="737" alt="image" src="https://github.com/user-attachments/assets/34831254-f718-4cd9-8223-06c7991c321f" />
 
 <br>
 
