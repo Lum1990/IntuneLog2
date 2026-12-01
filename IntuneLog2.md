@@ -39,30 +39,30 @@
 
 - [Kursmoment 1](#kursmoment-1)
   - [LT 1](#lt-1)
-    - [Övning 1 - Portalerna och din roll](#övning-1---portalerna-och-din-roll)
+    - **[Övning 1 - Portalerna och din roll](#övning-1---portalerna-och-din-roll)**
     - [Frågor skolans Intune och mitt eget konto](#frågor-skolans-intune-och-mitt-eget-konto)
-    - [Övning 2 - Virtuell Windows 11-klient i Hyper-V](#övning-2---virtuell-windows-11-klient-i-hyper-v)
+    - **[Övning 2 - Virtuell Windows 11-klient i Hyper-V](#övning-2---virtuell-windows-11-klient-i-hyper-v)**
   - [LT 2](#lt-2)
-    - [Övning 1 - Gruppstruktur för labbmiljön](#övning-1---gruppstruktur-för-labbmiljön)
+    - **[Övning 1 - Gruppstruktur för labbmiljön](#övning-1---gruppstruktur-för-labbmiljön)**
     - [Gruppstruktur Labbmiljö](#gruppstruktur-labbmiljö)
-    - [Övning 2 - Entra join och automatisk registrering](#övning-2-entra-join-och-automatisk-registrering)
+    - **[Övning 2 - Entra join och automatisk registrering](#övning-2-entra-join-och-automatisk-registrering)**
     - [Reflektioner Kursmoment 1](#reflektioner-kursmoment-1)
 
 - [Kursmoment 2](#kursmoment-2)
   - [LT 3](#lt-3)
-    - [Övning 1 - Import av hårdvaru-hash](#övning-1---import-av-hårdvaru-hash)
-    - [Övning 2 - Autopilot från början till slut](#övning-2---autopilot-från-början-till-slut)
+    - **[Övning 1 - Import av hårdvaru-hash](#övning-1---import-av-hårdvaru-hash)**
+    - **[Övning 2 - Autopilot från början till slut](#övning-2---autopilot-från-början-till-slut)**
     - [Enrollment Status Page](#enrollment-status-page)
     - [Vad händer under enrollment](#vad-händer-under-enrollment)
   - [LT 4](#lt-4)
-    - [Övning 1 - Baskonfiguration](#övning-1---baskonfiguration)
-    - [Övning 2 - Felsökning av profiler](#övning-2---felsökning-av-profiler)
+    - **[Övning 1 - Baskonfiguration](#övning-1---baskonfiguration)**
+    - **[Övning 2 - Felsökning av profiler](#övning-2---felsökning-av-profiler)**
 
 - [Kursmoment 3](#kursmoment-3)
   - [LT 5](#lt-5)
-    - [Övning 1 - Update rings för pilot och produktion](#övning-1---update-rings-för-pilot-och-produktion)
+    - **[Övning 1 - Update rings för pilot och produktion](#övning-1---update-rings-för-pilot-och-produktion)**
     - [Uträkning för update rings](#uträkning-för-update-rings)
-    - [Övning 2 - Funktionsuppdatering och uppdateringsplan](#övning-2---funktionsuppdatering-och-uppdateringsplan)
+    - **[Övning 2 - Funktionsuppdatering och uppdateringsplan](#övning-2---funktionsuppdatering-och-uppdateringsplan)**
     - [Update ring kontor](#update-ring-kontor)
     - [Uppdatering datorer för byggarbetsplatser](#uppdatering-datorer-för-byggarbetsplatser)
     - [Ritmaskiner](#ritmaskiner)
@@ -71,19 +71,19 @@
     - [Feature Update Deployment](#feature-update-deployment)
     - [Vid påverkan av verksamhet pga. uppdateringar](#vid-påverkan-av-verksamhet-pga-uppdateringar)
   - [LT 6](#lt-6)
-    - [Övning 1 - Distribution av Microsoft 365 Apps](#övning-1---distribution-av-microsoft-365-apps)
-    - [Övning 2 - Självbetjäning via Företagsportalen](#övning-2---självbetjäning-via-företagsportalen)
+    - **[Övning 1 - Distribution av Microsoft 365 Apps](#övning-1---distribution-av-microsoft-365-apps)**
+    - **[Övning 2 - Självbetjäning via Företagsportalen](#övning-2---självbetjäning-via-företagsportalen)**
 
 - [Kursmoment 4](#kursmoment-4)
   - [LT 7](#lt-7)
-    - [Övning 1 - Paketera och distribuera en Win32-app](#övning-1--paketera-och-distribuera-en-win32-app)
+    - **[Övning 1 - Paketera och distribuera en Win32-app](#övning-1--paketera-och-distribuera-en-win32-app)**
     - [AppWorkload.log](#appworkloadlog)
-    - [Övning 2 - Uppdatering med supersedence](#övning-2--uppdatering-med-supersedence)
+    - **[Övning 2 - Uppdatering med supersedence](#övning-2--uppdatering-med-supersedence)**
     - [Supersedence](#supersedence)
     - [Bryt identifiering med flit](#bryt-identifiering-med-flit)
   - [LT 8](#lt-8)
-    - [Övning 1 - Inventarielista över labbmiljön](#övning-1----inventarielista-över-labbmiljön)
-    - [Övning 2 - Enhetsåtgärder i praktiken](#övning-2---enhetsåtgärder-i-praktiken)
+    - **[Övning 1 - Inventarielista över labbmiljön](#övning-1----inventarielista-över-labbmiljön)**
+    - **[Övning 2 - Enhetsåtgärder i praktiken](#övning-2---enhetsåtgärder-i-praktiken)**
     - [Collect diagnostics](#collect-diagnostics)
     - [Quick scan](#quick-scan)
     - [Autopilot reset](#autopilot-reset)
@@ -91,7 +91,7 @@
 
 - [Kursmoment 5](#kursmoment-5)
   - [LT 9](#lt-9)
-    - [Helpdeskanvändare](#helpdeskanvändare)
+    - **[Övning 1 - Helpdeskroll med scope tags](#övning-1---helpdeskroll-med-scope-tags)**
     - [Användare](#användare)
     - [Scope Tag](#scope-tag)
 
