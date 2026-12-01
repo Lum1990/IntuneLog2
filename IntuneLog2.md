@@ -216,7 +216,7 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 
 <br>
 
-[↑ Back to top](#top)
+[↑ Back to top](#innehållsförteckning)
 
 ## LT 2
 
