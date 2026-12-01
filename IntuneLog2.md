@@ -23,13 +23,13 @@
 |Mikal Wikström|Miwi|09-11-2026|
 
 ### Datorer
-|OS|Datorn Namn|Skapad|Hyper-V namn|Kontrollpunkter|HyperV Switch|Host-dator|
-|:---|:---|:---|:---|:---|:---|:---|
-|Windows 10 Enterprise|MIWI-W11-01|20-11-2026|W11-Klient01|Ren installation - (20/11/2026 - 13:19:42)|Default Switch|Hemma-PC|
-|Windows 10 Enterprise|MIWI-W11-02|20-11-2026 |W11-Klient02|Ren Installation- (11/20/2026 - 2:20:39 PM)|Default Switch|Skol-PC|
-|Windows 10 Enterprise|~~MIWI-6509~~|21-11-2026|W11-Autopilot01|Ren installation - (21/11/2026 - 11:00:06)<br>Autopilot klar - (21/11/2026 - 13:12:49)|Default Switch|Hemma-PC|
-|Windows 10 Enterprise|MIWI-9919|22-11-2026|W11-Autopilot02|-|Default Switch|Skol-PC|
-|Windows 10 Enterprise|MIWI-1013|25-11-2026|W11-Autopilot01|-|Default Switch|Hemma-PC|
+|OS|Datorn Namn|Skapad|Hyper-V namn|Kontrollpunkter|HyperV Switch|Host-dator|Notis|
+|:---|:---|:---|:---|:---|:---|:---|:---|
+|Windows 10 Enterprise|MIWI-W11-01|20-11-2026|W11-Klient01|**Ren installation** - (20/11/2026 - 13:19:42)|Default Switch|Hemma-PC|-|
+|Windows 10 Enterprise|MIWI-W11-02|20-11-2026 |W11-Klient02|**Ren Installation** - (11/20/2026 - 2:20:39 PM)|Default Switch|Skol-PC|-|
+|Windows 10 Enterprise|~~MIWI-6509~~|21-11-2026|W11-Autopilot01|**Ren installation** - (21/11/2026 - 11:00:06)<br>**Autopilot klar** - (21/11/2026 - 13:12:49)<br> **Före Office** - (24/11/2026 - 10:47:19)<br>**Före Autopilot Reset** - (25/11/2026 - 14:42:18)|Default Switch|Hemma-PC|Har genomfört **Autopilot reset**: 25/11/2026, 16:26:09 |
+|Windows 10 Enterprise|MIWI-9919|22-11-2026|W11-Autopilot02|-|Default Switch|Skol-PC|-|
+|Windows 10 Enterprise|MIWI-1013|21-11-2026|W11-Autopilot01|**Ren installation** - (21/11/2026 - 11:00:06)<br>**Autopilot klar** - (21/11/2026 - 13:12:49)<br> **Före Office** - (24/11/2026 - 10:47:19)<br>**Före Autopilot Reset** - (25/11/2026 - 14:42:18)|Default Switch|Hemma-PC|Skapad genom **Autopilot reset** från MIWI-6509|
 
 ## Innehållsförteckning
 
