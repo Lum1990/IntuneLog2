@@ -83,7 +83,7 @@
     - [Bryt identifiering med flit](#bryt-identifiering-med-flit)
   - [LT 8](#lt-8)
     - [Övning 1 - Inventarielista över labbmiljön](#övning-1----inventarielista-över-labbmiljön)
-    - [Enhetsåtgärder i praktiken](#enhetsåtgärder-i-praktiken)
+    - [Övning 2 - Enhetsåtgärder i praktiken](#övning-2-enhetsåtgärder-i-praktiken)
     - [Collect diagnostics](#collect-diagnostics)
     - [Quick scan](#quick-scan)
     - [Autopilot reset](#autopilot-reset)
@@ -638,7 +638,7 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 
 <br>
 
-### Enhetsåtgärder i praktiken
+### Övning 2 - Enhetsåtgärder i praktiken
 
 ### Collect diagnostics
 Hade lite problem med att får det att fungera, fastnade på **pending** efter några omstarter av datorn gick det igenom.
