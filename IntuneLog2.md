@@ -96,6 +96,8 @@
 
 ## LT 1
 
+### Övning 1 - Portalerna och din roll
+
 <details>
 <summary>Bilder LT 1</summary>
 
@@ -192,7 +194,7 @@ Kan skapa och ta bort grupper i Intune
 
 <br>
 
-### HyperV klientdatorer
+ ### Övning 2 - Virtuell Windows 11-klient i Hyper-V
 
 Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgifter både på hemma datorn och skoldatorn. Båda datorerna har samma inställningar. <br>
 
@@ -219,6 +221,8 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 [↑ Back to top](#innehållsförteckning)
 
 ## LT 2
+
+### Övning 1 - Gruppstruktur för labbmiljön
 
 <details>
 <summary>Bilder LT 2</summary>
@@ -257,6 +261,8 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 |MIWI-SG-USR-Micke|Dynamic|Gruppen håller min användare som finns i Tenant: Folkuniversitet.| <br>
 
 <br>
+
+### Övning 2: Entra join och automatisk registrering
 
 ### Reflektioner Kursmoment 1
 
@@ -299,7 +305,7 @@ Att manuellt installera en dator är inte så farligt men om man ska börja gör
 
 </details>
 
-### Import av hårdvaru-hash
+### Övning 1 - Import av hårdvaru-hash
 
 Har skapad datorn W11-Autopilot01 i HyperV den har samma inställningar som tidigare datorer: <br>
 #### W11-Autopilot1
@@ -325,7 +331,7 @@ Install-Script -Name Get-WindowsAutopilotInfo -Force
 & "$env:ProgramFiles\WindowsPowerShell\Scripts\Get-WindowsAutopilotInfo.ps1" -OutputFile C:\HWID\Autopilot01HWID.csv
 ```
 
-### Autopilot från början till slut
+### Övning 2 - Autopilot från början till slut
 
 Har skapad profilen **MIWI_Autopilot** med inställningarna:<br>
 
@@ -370,15 +376,17 @@ Allt som allt tog det 3 minuter och 44 sekunder.
 
 ## LT 4
 
-### Baskonfiguration
 
 <details>
 <summary>Bilder LT 4</summary>
 
-### Baskonfiguration
+### Övning 1 - Baskonfiguration
+
 <img width="878" height="644" alt="image" src="https://github.com/user-attachments/assets/a4763faf-55b7-466d-b73c-fe4c2fa27a87" />
 <br>
+
 ### Bild från MDM-diagnostikrapport
+
 <img width="944" height="139" alt="image" src="https://github.com/user-attachments/assets/aaa6d0d4-0fa4-49d4-969a-f923d7463ec2" />
 
 </details>
@@ -406,7 +414,7 @@ Men det verkar iallafall som att hårdisken blir krypterad när man använder au
 Jag skapade en till Autopilot dator och la till den efter jag hade skapat vår Baskonfiguration, när jag starta den nya datorn fick jag samma Titel text som de övriga datorerna.
 
 
-### Felsökning av profiler
+### Övning 2 - Felsökning av profiler
 
 Har skapat en konflikt mellan två policys i Intune, MIWI-Konflik och kopplat den till MIWI-SG-DEV-Windows precis som MIWI-Baskonfiguration. Dom gör samma sak skriver ut en titel,<br>
 Min tanke var att efter som det är två policys som gör samma sak, skriver ut en titel vid inloggning, trodde jag att efter datorerna gjort en Sync med Intune att inloggningsskärmen skulle visa ett av dessa alternativ slumpartat. Men så verkar det inte vara, har loggat in flera gånger och  får samma titel varje gång trots synkronisering. <br>
@@ -421,7 +429,7 @@ Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den ä
 
 ## LT 5
 
-### Update rings
+### Övning 1 - Update rings för pilot och produktion
 
 <details>
 <summary>Bilder LT 5</summary> 
@@ -464,7 +472,7 @@ Det beror på om datorn är i Sleep mode eller Hibernate. Är dator i Hibernate 
 Är datorn i sleep mode, tex Sleep mode (S1 or S0 Low Power Idle or Modern Standby), tar den fortfarnde emot uppdateringar.<br>
 Källa: https://learn.microsoft.com/en-us/windows/deployment/update/update-policies#device-activity-policies
 
-## Update ring Fjällbo Bygg AB
+### Övning 2 - Funktionsuppdatering och uppdateringsplan
 
 |Grupp|Datorer antal|Quality update deferraly|Deadline for qualit|Feature update deferral|Deadline for feature|Grace|
 |:---|:---|:---|:---|:---|:---|:--|
@@ -497,7 +505,7 @@ detta tar bort den senaste uppdateringen.
 
 ## LT 6
 
-### Distribution av Microsoft 365 Apps
+### 6 Övning 1 - Distribution av Microsoft 365 Apps
 
 <details>
 <summary>Bilder LT 6</summary>
@@ -526,6 +534,8 @@ MIWI-W11 och MIWI-6509 är fått installationen.<br
 7-Zip 25.01 har blivit installerat på MIWI-W11 men det verkar vara en fördröjning på Intune för att kunna se det.<br>
 Har lagt till våra **Required** och **Available for enrolled devices** appar, det fungerar utan problem. **Uninstall** Fungerar också.
 
+### Övning 2 - Självbetjäning via Företagsportalen
+
 **Requierd:** Dessa appar installeras automatisk så länge datorn är enrolled <br>
 **Available for enrolled devices:** Det är valfritt för användaren att installera apparna som finns i **Company Portal**<br>
 **Problem:** Jag missade att **Whiteboard**, **To Do** och **Power Toys** inte skulle ha grupper tillagda i Requierd alternativet, så dom installerades automatiskt. Jag ändrade det och då fick jag lov att avinstallera apparna manuellt för att de skulle försvinna. Det tog lite tid innan ändringen i Intune slog igenom, efter jag starta om ena datorn insatllerades apparna igen.<br>
@@ -540,7 +550,7 @@ Senare i uppgiften såg jag att vi skulle avinstallera ett program ockås, men n
 
 ## LT 7
 
-### Paketera och distribuera en Win32-app
+### Övning 1 | Paketera och distribuera en Win32-app
 
 <details>
 <summary>Bilder</summary>
@@ -553,8 +563,18 @@ Senare i uppgiften såg jag att vi skulle avinstallera ett program ockås, men n
 
 </details>
 
+### Övning 1 | Paketera och distribuera en Win32-app
+
 **Install command:** msiexec /i "7z2501-x64.msi" /qn <br>
 **Uninstall command:** msiexec /x "{23170F69-40C1-2702-2501-000001000000}" /qn <br>
+
+### AppWorkload.log
+
+"C:\ProgramData\Microsoft\IntuneManagementExtension\Logs\AppWorkload.log:163:<![LOG[[Win32App] Checked ProductCode {23170F69-40C1-2702-2501-000001000000}, Found
+it. sideCarProductCodeDetectionMetadata.ProductVersionOperator is 0 applicationDetected: True]LOG]!><time="14:31:15.2996180" date="11-24-2026"
+component="AppWorkload" context="" type="1" thread="4" file="">"
+
+### Övning 2 | Uppdatering med supersedence
 
 **Rules format:** Manually configure detection rules<br>
 **Detection rules:** MSI {23170F69-40C1-2702-2501-000001000000}<br>
@@ -562,11 +582,6 @@ Vi har valt att manuellt välja vad våra detection rule ska leta efter, den kol
 Detta är en unik kod för 7-Zip 25.01. <br>
 **Exempel:** Intune upptäcker en ny dator i en Grupp och denna Grupp är tilldelad en app som är Required, Intune Management Extension hämtar installationsinstruktionerna från Intune, använder Detection Rule och kollar om tex. {23170F69-40C1-2702-2501-000001000000} finns installerad, gör den inte det installerar Intune Management Extension appen. 
 
-### AppWorkload.log
-
-"C:\ProgramData\Microsoft\IntuneManagementExtension\Logs\AppWorkload.log:163:<![LOG[[Win32App] Checked ProductCode {23170F69-40C1-2702-2501-000001000000}, Found
-it. sideCarProductCodeDetectionMetadata.ProductVersionOperator is 0 applicationDetected: True]LOG]!><time="14:31:15.2996180" date="11-24-2026"
-component="AppWorkload" context="" type="1" thread="4" file="">"
 
 ### Supersedence
 Vår Supersedence är satt till att uppdatera 7-Zip 24.09 till  7-Zip 25.01 och avinstallera 7-Zip 24.09.
@@ -581,9 +596,7 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 <details>
 <summary>Bilder</summary>
   
-### Inventeringslista från Excel
-
-### Virus and threat protection
+### Virus and threat protection (osäker på denna bild, får vara kvar tillsvidare)
 <img width="811" height="635" alt="image" src="https://github.com/user-attachments/assets/3afcabf6-d589-48b7-9b5b-fbb47be3a300" />
 
 </details>
