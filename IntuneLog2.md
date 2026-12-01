@@ -35,26 +35,26 @@
 
 ## Innehållsförteckning
 
+- [Datorer](#datorer)
+
 - [Kursmoment 1](#kursmoment-1)
   - [LT 1](#lt-1)
     - [Frågor skolans Intune och mitt eget konto](#frågor-skolans-intune-och-mitt-eget-konto)
-    - [Behörigheter Microsoft Intune](#behörigheter-microsoft-intune)
-    - [W11-Klient01 / 02 skapad 20-11-2026](#w11-klient01--02-skapad-20-11-2026)
     - [HyperV klientdatorer](#hyperv-klientdatorer)
-    - [Reflektioner Kursmoment 1](#reflektioner-kursmoment-1)
   - [LT 2](#lt-2)
     - [Gruppstruktur Labbmiljö](#gruppstruktur-labbmiljö)
+    - [Reflektioner Kursmoment 1](#reflektioner-kursmoment-1)
 
 - [Kursmoment 2](#kursmoment-2)
   - [LT 3](#lt-3)
     - [Import av hårdvaru-hash](#import-av-hårdvaru-hash)
     - [Vad händer under enrollment](#vad-händer-under-enrollment)
-  - [Autopilot från början till slut](#autopilot-från-början-till-slut)
+    - [Autopilot från början till slut](#autopilot-från-början-till-slut)
     - [Windows Autopilot deployment profile](#windows-autopilot-deployment-profile)
     - [Enrollment Status Page](#enrollment-status-page)
   - [LT 4](#lt-4)
-    - [Baskonfiguration](#baskonfiguration-1)
-  - [Felsökning av profiler](#felsökning-av-profiler)
+    - [Baskonfiguration](#baskonfiguration)
+    - [Felsökning av profiler](#felsökning-av-profiler)
 
 - [Kursmoment 3](#kursmoment-3)
   - [LT 5](#lt-5)
@@ -68,8 +68,8 @@
     - [Datorer på arbetsplats](#datorer-på-arbetsplats)
     - [Feature Update Deployment](#feature-update-deployment)
     - [Vid påverkan av verksamhet pga. uppdateringar](#vid-påverkan-av-verksamhet-pga-uppdateringar)
-  - [Distribution av Microsoft 365 Apps](#distribution-av-microsoft-365-apps)
   - [LT 6](#lt-6)
+    - [Distribution av Microsoft 365 Apps](#distribution-av-microsoft-365-apps)
 
 - [Kursmoment 4](#kursmoment-4)
   - [LT 7](#lt-7)
@@ -77,22 +77,21 @@
     - [AppWorkload.log](#appworkloadlog)
     - [Supersedence](#supersedence)
     - [Bryt identifiering med flit](#bryt-identifiering-med-flit)
-  - [Inventering](#inventering)
+    - [Inventering](#inventering)
   - [Enhetsåtgärder i praktiken](#enhetsåtgärder-i-praktiken)
     - [Collect diagnostics](#collect-diagnostics)
     - [Quick scan](#quick-scan)
     - [Autopilot reset](#autopilot-reset)
     - [Upptäckter](#upptäckter)
+  - [LT 8](#lt-8)
 
 - [Kursmoment 5](#kursmoment-5)
   - [LT 9](#lt-9)
-  - [Helpdeskanvändare](#helpdeskanvändare)
+    - [Helpdeskanvändare](#helpdeskanvändare)
     - [Användare](#användare)
     - [Scope Tag](#scope-tag)
 
 ---
-
-
 
 # Kursmoment 1
 
