@@ -14,8 +14,6 @@
   
 20-11-2026 - Börjar om med uppgifterna, Intunes update rings sluta fungera och jag lyckades inte fixa det. Ändringar för uppdateringar mellan Pilot datorer och Klientdatorer fungerade, men Intune visade att datorerna inte fanns i Intune sammtidigt som Intune sa att det var konflikt mellan datorerna.<br>
 
-
-
 </details>
 
 |Namn|Prefix|Datum|
@@ -96,6 +94,37 @@
 
 ## LT 1
 
+<details>
+<summary>Bilder LT 1</summary>
+
+<br>
+
+
+### Skärmdump av assigned roles
+<img width="801" height="288" alt="image" src="https://github.com/user-attachments/assets/5be59516-faeb-422c-b792-2f7182771fdd" />
+
+### Skärmdum från Licenses i Azure, Defender for Endpoint saknas i listan under Microsoft 365 A5.
+<img width="1135" height="269" alt="image" src="https://github.com/user-attachments/assets/d75c1a6f-17d0-4821-ac8b-923d11328b37" />
+
+
+<br>
+
+ 
+<br>
+
+### Skärmdump från My Permissions, behörighet saknas.
+<br>
+<img width="763" height="278" alt="image" src="https://github.com/user-attachments/assets/e70bb951-a2dd-4232-b23f-d7450aa8bdf6" />
+
+### Säkerhetsinställningar i HyperV
+(Samma inställningar gäller W11-Klient01 / 02 <br>
+
+<img width="727" height="686" alt="image" src="https://github.com/user-attachments/assets/5a6ef62f-6144-4719-a307-71ac74800a66" />
+
+<br>
+
+</details>
+
 ### Frågor skolans Intune och mitt eget konto
 
 <details>
@@ -150,36 +179,10 @@ Kan skapa och ta bort grupper i Intune
 
 <br>
 
-### Behörigheter Microsoft Intune
-**Skärmdump av assigned roles.**
-<img width="801" height="288" alt="image" src="https://github.com/user-attachments/assets/5be59516-faeb-422c-b792-2f7182771fdd" />
-
-<br>
-
-
-
-<br>
-
 - [x] Microsoft Intune Plan 1
 - [x] Microsoft Entra ID P1
 - [x] Microsoft 365 Apps for Enterprise
 - [ ] Microsoft Defender for Endpoint
-
-**Skärmdum från Licenses i Azure, Defender for Endpoint saknas i listan under Microsoft 365 A5.**
-<img width="1135" height="269" alt="image" src="https://github.com/user-attachments/assets/d75c1a6f-17d0-4821-ac8b-923d11328b37" />
-
-
-<br>
-
- 
-<br>
-
-**Skärmdump från My Permissions, behörighet saknas.**<br>
-<img width="763" height="278" alt="image" src="https://github.com/user-attachments/assets/e70bb951-a2dd-4232-b23f-d7450aa8bdf6" />
-
-
-<be>
-
 
 
 <br>
@@ -187,11 +190,7 @@ Kan skapa och ta bort grupper i Intune
 ### W11-Klient01 / 02 skapad 20-11-2026
 <details>
 <summary>Bilder</summary>
-Säkerhetsinställningar i HyperV: <br>
-(Samma inställningar gäller W11-Klient01 / 02 <br>
-<img width="727" height="686" alt="image" src="https://github.com/user-attachments/assets/5a6ef62f-6144-4719-a307-71ac74800a66" />
 
-<br>
 
 ### Bilder av TPM, SecureBoot och hostname för W11-Klient01: <br>
 <img width="476" height="508" alt="image" src="https://github.com/user-attachments/assets/2baba7d7-dde7-4aaf-9714-73a81d87df2d" />
@@ -269,6 +268,18 @@ Efter att datorn kopplats till Intune och användare skulle loggas in fick jag p
 Att manuellt installera en dator är inte så farligt men om man ska börja göra det med en lokal admin på hundratals datorer kanske det är värt att tänka ut något som kan automatisera mer av installationen.
 
 ## LT 2
+
+<details>
+<summary>Bilder LT 2</summary>
+
+### Skärmbild av dsregcmd /status för WIWI-W11-01 / 02:
+<img width="686" height="357" alt="image" src="https://github.com/user-attachments/assets/e5ed839d-90ee-49bd-8091-86d7f9ecc613" />
+
+</details>
+
+
+
+
 
 ### Gruppstruktur Labbmiljö
 
