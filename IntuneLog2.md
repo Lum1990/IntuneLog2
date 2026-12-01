@@ -273,7 +273,7 @@ Att manuellt installera en dator är inte så farligt men om man ska börja gör
 
 <br>
 
-[↑ Back to top](#top)
+[↑ Back to top](#innehållsförteckning)
 
 # Kursmoment 2
 
@@ -367,7 +367,7 @@ Har skapad profilen **MIWI_Autopilot** med inställningarna:<br>
 
 <br>
 
-[↑ Back to top](#top)
+[↑ Back to top](#innehållsförteckning)
 
 ## LT 4
 
@@ -416,7 +416,7 @@ Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den ä
 
 <br>
 
-[↑ Back to top](#top)
+[↑ Back to top](#innehållsförteckning)
 
 # Kursmoment 3
 
@@ -494,7 +494,7 @@ detta tar bort den senaste uppdateringen.
 
 <br>
 
-[↑ Back to top](#top)
+[↑ Back to top](#innehållsförteckning)
 
 ## LT 6
 
@@ -535,7 +535,7 @@ Senare i uppgiften såg jag att vi skulle avinstallera ett program ockås, men n
 
 <br>
 
-[↑ Back to top](#top)
+[↑ Back to top](#innehållsförteckning)
 
 # Kursmoment 4
 
@@ -617,7 +617,7 @@ Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 
 <br>
 
-[↑ Back to top](#top)
+[↑ Back to top](#innehållsförteckning)
 
 ## LT 8
 
@@ -631,7 +631,7 @@ Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 
 <br>
 
-[↑ Back to top](#top)
+[↑ Back to top](#innehållsförteckning)
 
 # Kursmoment 5
 
