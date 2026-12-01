@@ -15,7 +15,21 @@
 20-11-2026 - Börjar om med uppgifterna, Intunes update rings sluta fungera och jag lyckades inte fixa det. Ändringar för uppdateringar mellan Pilot datorer och Klientdatorer fungerade, men Intune visade att datorerna inte fanns i Intune sammtidigt som Intune sa att det var konflikt mellan datorerna.<br>
 
 
+
 </details>
+
+|Namn|Prefix|Datum|
+|:---|:---|:---|
+|Mikal Wikström|Miwi|09-11-2026|
+
+### Datorer
+|OS|Datorn Namn|Skapad|Hyper-V namn|Kontrollpunkter|HyperV Switch|Host-dator|
+|:---|:---|:---|:---|:---|:---|:---|
+|Windows 10 Enterprise|MIWI-W11-01|20-11-2026|W11-Klient01|Ren installation - (20/11/2026 - 13:19:42)|Default Switch|Hemma-PC|
+|Windows 10 Enterprise|MIWI-W11-02|20-11-2026 |W11-Klient02|Ren Installation- (11/20/2026 - 2:20:39 PM)|Default Switch|Skol-PC|
+|Windows 10 Enterprise|~~MIWI-6509~~|21-11-2026|W11-Autopilot01|Ren installation - (21/11/2026 - 11:00:06)<br>Autopilot klar - (21/11/2026 - 13:12:49)|Default Switch|Hemma-PC|
+|Windows 10 Enterprise|MIWI-9919|22-11-2026|W11-Autopilot02|-|Default Switch|Skol-PC|
+|Windows 10 Enterprise|MIWI-1013|25-11-2026|W11-Autopilot01|-|Default Switch|Hemma-PC|
 
 ## Innehållsförteckning
 
@@ -55,30 +69,18 @@
 
 - [Kursmoment 5](#kursmoment-5)
 
----
+
 
 # Kursmoment 1
 
-|Namn|Prefix|Datum|
-|:---|:---|:---|
-|Mikal Wikström|Miwi|09-11-2026|
+## LT 1
 
-#### Datorer
-|OS|Datorn Namn|Skapad|Hyper-V namn|Kontrollpunkter|HyperV Switch|Host-dator|
-|:---|:---|:---|:---|:---|:---|:---|
-|Windows 10 Enterprise|MIWI-W11-01|20-11-2026|W11-Klient01|Ren installation - (20/11/2026 - 13:19:42)|Default Switch|Hemma-PC|
-|Windows 10 Enterprise|MIWI-W11-02|20-11-2026 |W11-Klient02|Ren Installation- (11/20/2026 - 2:20:39 PM)|Default Switch|Skol-PC|
-|Windows 10 Enterprise|~~MIWI-6509~~|21-11-2026|W11-Autopilot01|Ren installation - (21/11/2026 - 11:00:06)<br>Autopilot klar - (21/11/2026 - 13:12:49)|Default Switch|Hemma-PC|
-|Windows 10 Enterprise|MIWI-9919|22-11-2026|W11-Autopilot02|-|Default Switch|Skol-PC|
-|Windows 10 Enterprise|MIWI-1013|25-11-2026|W11-Autopilot01|-|Default Switch|Hemma-PC|
-
-
-## Frågor skolans Intune och mitt eget konto
+### Frågor skolans Intune och mitt eget konto
 
 <details>
 <summary>Svar</summary>
 
-## Intune admin center
+### Intune admin center
  
 **Ungefär hur många Windows-enheter hanterar skolan?**
 
@@ -108,7 +110,7 @@ Roller: Hittade inga roller för MVT-25-Intunes.
 
 <img width="514" height="381" alt="image" src="https://github.com/user-attachments/assets/946fe598-6c3e-4156-adce-d276c71195a3" />
 
-## Entra ID
+### Entra ID
 
 **Vilken Usage location och vilken Department har ditt konto?**
 
@@ -127,7 +129,7 @@ Kan skapa och ta bort grupper i Intune
 
 <br>
 
-## Behörigheter Microsoft Intune
+### Behörigheter Microsoft Intune
 **Skärmdump av assigned roles.**
 <img width="801" height="288" alt="image" src="https://github.com/user-attachments/assets/5be59516-faeb-422c-b792-2f7182771fdd" />
 
@@ -161,7 +163,7 @@ Kan skapa och ta bort grupper i Intune
 
 <br>
 
-## W11-Klient01 / 02 skapad 20-11-2026
+### W11-Klient01 / 02 skapad 20-11-2026
 <details>
 <summary>Bilder</summary>
 Säkerhetsinställningar i HyperV: <br>
@@ -232,20 +234,6 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 **TPM och Secure Boot**: True<br>
 **Checkpoint:** Ren Installation- (11/20/2026 - 2:20:39 PM)
 
-
-
-## Gruppstruktur Labbmiljö
-
-|Namn|Medlemskap|Syfte|
-|:---|:---|:---|
-|MIWI-SG-USR-Pilot|Assigned|AssignedGruppen används för uppdateringar och appar som ska testat på några få enheter innan det rullas ut till alla|
-|MIWI-SG-DEV-Pilot|Assigned||
-|MIWI-SG-DEV-Windows|Dynamic|Gruppen håller datorer som börjar med Prefix: MIWI(Kan ändras till andra prefixes) viktigt för att inte blanda ihop enheter på skolans Tenant|
-|MIWI-SG-DEV-Autopilot|Dynamic|Gruppen håller datorer som importerats med Autopilot enrolment.|
-|MIWI-SG-USR-Micke|Dynamic|Gruppen håller min användare som finns i Tenant: Folkuniversitet.| <br>
-
-<br>
-
 ### Reflektioner Kursmoment 1
 
 **Prefix:** MIWI används för bland annat att separera grupper från varandra och att "rules" i dynamiska grupper lägger till rätt användare och enheter. <br>
@@ -259,9 +247,27 @@ Efter att datorn kopplats till Intune och användare skulle loggas in fick jag p
 **Rekommendation:** Ändra tillbaka till Disabled efter du bytt användare, annars måste användranamn skrivas in varje gång vid inlogg.<br>
 Att manuellt installera en dator är inte så farligt men om man ska börja göra det med en lokal admin på hundratals datorer kanske det är värt att tänka ut något som kan automatisera mer av installationen.
 
+## LT 2
+
+### Gruppstruktur Labbmiljö
+
+|Namn|Medlemskap|Syfte|
+|:---|:---|:---|
+|MIWI-SG-USR-Pilot|Assigned|AssignedGruppen används för uppdateringar och appar som ska testat på några få enheter innan det rullas ut till alla|
+|MIWI-SG-DEV-Pilot|Assigned||
+|MIWI-SG-DEV-Windows|Dynamic|Gruppen håller datorer som börjar med Prefix: MIWI(Kan ändras till andra prefixes) viktigt för att inte blanda ihop enheter på skolans Tenant|
+|MIWI-SG-DEV-Autopilot|Dynamic|Gruppen håller datorer som importerats med Autopilot enrolment.|
+|MIWI-SG-USR-Micke|Dynamic|Gruppen håller min användare som finns i Tenant: Folkuniversitet.| <br>
+
+<br>
+
+
+
 # Kursmoment 2
 
-## W11-Autopilot01 /02 Skapad 12-11-2026
+## LT 3
+
+### Import av hårdvaru-hash
 
 <details>
 <summary>Bilder</summary>
@@ -326,12 +332,14 @@ Under Enrolment Status Page såg jag ingen skillnad, ända stället där jag kun
 Allt som allt tog det 3 minuter och 44 sekunder.
 
 
-### Autopilot konfigurationer
+## Autopilot från början till slut
+
 ### Windows Autopilot deployment profile
 Har skapad profilen **MIWI_Autopilot** med inställningarna:<br>
 
 | **Inställningar** | **Värde** |
 |:---|:---|
+|**Name**|MIWI_Autopilot|
 | **Deployment mode** | User-Driven |
 | **Join to Microsoft Entra ID as** | Microsoft Entra joined |
 | **Microsoft Software License Terms** | Hide |
@@ -347,6 +355,7 @@ Har skapad profilen **MIWI_Autopilot** med inställningarna:<br>
 ### Enrollment Status Page
 | **Inställningar** | **Värde** |
 |:---|:---|
+|**Name**|MIWI-ESP|
 | **Show app and profile configuration progress** | Yes |
 | **Show an error when installation takes longer than specified number of minutes** | 60 |
 | **Show custom message when time limit or error occurs** | Yes |
@@ -360,7 +369,9 @@ Har skapad profilen **MIWI_Autopilot** med inställningarna:<br>
 | **Block device use until required apps are installed if they are assigned to the user/device** | All |
 ---
 
-### MIWI-Baskonfigurations profil
+## LT 4
+
+### Baskonfiguration
 
 |Inställning|Värde|
 |:---|:---|
@@ -385,7 +396,7 @@ Men det verkar iallafall som att hårdisken blir krypterad när man använder au
 Jag skapade en till Autopilot dator och la till den efter jag hade skapat vår Baskonfiguration, när jag starta den nya datorn fick jag samma Titel text som de övriga datorerna.
 
 
-### MIWI-Konflikt
+## Felsökning av profiler
 
 Har skapat en konflikt mellan två policys i Intune, MIWI-Konflik och kopplat den till MIWI-SG-DEV-Windows precis som MIWI-Baskonfiguration. Dom gör samma sak skriver ut en titel,<br>
 Min tanke var att efter som det är två policys som gör samma sak, skriver ut en titel vid inloggning, trodde jag att efter datorerna gjort en Sync med Intune att inloggningsskärmen skulle visa ett av dessa alternativ slumpartat. Men så verkar det inte vara, har loggat in flera gånger och  får samma titel varje gång trots synkronisering. <br>
@@ -393,7 +404,10 @@ Min tanke var att efter som det är två policys som gör samma sak, skriver ut 
 Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den är i konflikt med en annan policy som gör precis samma sak, finns ingen orsak till att ha två som gör samma.
 
 # Kursmoment 3
-## Update rings
+
+## LT 5
+
+### Update rings
 
 <details>
 <summary>Bilder</summary> 
@@ -432,7 +446,7 @@ Det beror på om datorn är i Sleep mode eller Hibernate. Är dator i Hibernate 
 Är datorn i sleep mode, tex Sleep mode (S1 or S0 Low Power Idle or Modern Standby), tar den fortfarnde emot uppdateringar.<br>
 Källa: https://learn.microsoft.com/en-us/windows/deployment/update/update-policies#device-activity-policies
 
-# Update ring Fjällbo Bygg AB
+## Update ring Fjällbo Bygg AB
 
 |Grupp|Datorer antal|Quality update deferraly|Deadline for qualit|Feature update deferral|Deadline for feature|Grace|
 |:---|:---|:---|:---|:---|:---|:--|
@@ -459,9 +473,8 @@ Beroende på när felet upptäcks finns det olika åtgärder. Upptäcker Pilotgr
 **Paus** fungerar inte om en dator redan installerat uppdateringen. Har en uppdatering installerats och datorn startats om finns möjligheten i Intune att välja **Uninstall**
 detta tar bort den senaste uppdateringen.
 
-# Kursmoment 4
 
-## App distrubering
+## Distribution av Microsoft 365 Apps
 
 <details>
 <summary>Bilder</summary>
@@ -499,7 +512,14 @@ Har lagt till våra **Required** och **Available for enrolled devices** appar, d
 Senare i uppgiften såg jag att vi skulle avinstallera ett program ockås, men nu vet jag till nästa gång.
 **Verklig situation:** Jag hade varit noga med att få till en bra gruppstruktur så att rätt användare får tillgång till rätt appar. Det förenklar arbetet för IT-personalen och dom slipper installera specefika appar på varje dator, effektivare att låta nödvändiga appar installeras automatiskt och sedan skapa en Company Portal med appar som de anställda får välja fritt bland.
 
-# LT 7
+## LT 6
+
+
+# Kursmoment 4
+
+## LT 7
+
+### Paketera och distribuera en Win32-app
 
 <details>
 <summary>Bilder</summary>
@@ -587,6 +607,8 @@ Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 |**Autopilot Reset**|Fick ett medelande att jag är påväg att loggas ut. Startar med OOBE, fick även lov att lägga till Pin kod. Word och Company Portal är redan installerat, inga tidigare sparede filer finns kvar.|**Device action status: Autopilot reset Active.** Efter några försök gick det igenom|1 timme ca|
 
 # Kursmoment 5
+
+## LT 9
 
 ## Helpdeskanvändare
 
