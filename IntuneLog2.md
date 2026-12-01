@@ -213,6 +213,8 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 **Lagring**: 80 GB<br>
 **TPM och Secure Boot**: True<br>
 **Checkpoint:** Ren Installation- (11/20/2026 - 2:20:39 PM)
+<br>
+[↑ Back to top](#top)
 
 ## LT 2
 
