@@ -668,12 +668,25 @@ Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 
 ## LT 9
 
-### Övning 1 - Helpdeskroll med scope tags
-
 <details>
 <summary>Bilder LT 9</summary>
 
 </details>
+
+### Övning 1 - Helpdeskroll med scope tags
+
+### Användarens behörigheter
+
+Användaren har tilldelats följande behörigheter, se tabell nedan, enligt uppgiften. Rollen följer principen "Least Privilege" och får inte mer behörighet än den som krävs för att utföra sitt arbete.
+
+| Kategori | Behörighet |
+| --- | --- |
+| **Managed devices** | Read |
+| **Remote tasks** | Sync devices, Reboot now, Collect diagnostics |
+| **Device compliance** policies | Read |
+| **Device configurations** | Read |
+| **Mobile apps** | Read |
+| **Organization** | Read |
 
 ### Användare
 
@@ -685,7 +698,7 @@ Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 
 |Scope Tag|Taggs|
 |:---|:---|
-|MIWI|MIWI-7-Zip_25.01 - MIWI-Baskonfiguration|
+|MIWI|MIWI-SG-DEV-Windows|
 
 
 
