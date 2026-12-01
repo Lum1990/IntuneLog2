@@ -2,6 +2,10 @@
 
 <details>
 <summary>Senast uppdaterad</summary>
+01-12-2026 - Uppdaterat rubriker och innehållsfärtäckning
+  
+30-11-2026 - Arbetat vidare med övningar
+  
 26-11-2026 - Liten notis anmgående Autopilot reset
   
 25-11-2026 - Gjort klar det mesta i LT 7 övning 1-2
@@ -413,7 +417,7 @@ Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den ä
 ### Update rings
 
 <details>
-<summary>Bilder</summary> 
+<summary>Bilder LT 5</summary> 
   
 ### Update ring inställningar MIWI-Ring-Pilot
 <img width="823" height="996" alt="image" src="https://github.com/user-attachments/assets/99c8cae3-c254-4aa2-9896-05414e2a3340" />
@@ -423,6 +427,10 @@ Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den ä
 
 ### Configuration update på båda datorer
 <img width="2088" height="892" alt="image" src="https://github.com/user-attachments/assets/7fd35f2a-351e-47fe-9c2e-56be1d54b8d1" />
+
+### Feature update ploicy
+<img width="992" height="775" alt="image" src="https://github.com/user-attachments/assets/fc4601d8-80ff-4fda-afe3-9a2ac4aecef2" />
+
 
 ### Windows Feature Update Report
 <img width="2206" height="836" alt="image" src="https://github.com/user-attachments/assets/1a8155ed-ae65-415f-8f2b-e92acaf40594" />
@@ -476,11 +484,12 @@ Beroende på när felet upptäcks finns det olika åtgärder. Upptäcker Pilotgr
 **Paus** fungerar inte om en dator redan installerat uppdateringen. Har en uppdatering installerats och datorn startats om finns möjligheten i Intune att välja **Uninstall**
 detta tar bort den senaste uppdateringen.
 
+## LT 6
 
-## Distribution av Microsoft 365 Apps
+### Distribution av Microsoft 365 Apps
 
 <details>
-<summary>Bilder</summary>
+<summary>Bilder LT 6</summary>
 
 
 ### Från mitt account i Word på MIWI-Autopilot01
@@ -514,8 +523,6 @@ Har lagt till våra **Required** och **Available for enrolled devices** appar, d
 **Problem:** Jag missade att **Whiteboard**, **To Do** och **Power Toys** inte skulle ha grupper tillagda i Requierd alternativet, så dom installerades automatiskt. Jag ändrade det och då fick jag lov att avinstallera apparna manuellt för att de skulle försvinna. Det tog lite tid innan ändringen i Intune slog igenom, efter jag starta om ena datorn insatllerades apparna igen.<br>
 Senare i uppgiften såg jag att vi skulle avinstallera ett program ockås, men nu vet jag till nästa gång.
 **Verklig situation:** Jag hade varit noga med att få till en bra gruppstruktur så att rätt användare får tillgång till rätt appar. Det förenklar arbetet för IT-personalen och dom slipper installera specefika appar på varje dator, effektivare att låta nödvändiga appar installeras automatiskt och sedan skapa en Company Portal med appar som de anställda får välja fritt bland.
-
-## LT 6
 
 
 # Kursmoment 4
@@ -559,7 +566,7 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 <img width="2365" height="440" alt="image" src="https://github.com/user-attachments/assets/958e7248-1755-42e2-996f-bfdff84ce3fd" /> <br>
 <img width="615" height="458" alt="image" src="https://github.com/user-attachments/assets/d6efa152-5721-416f-b1e7-8c609cbdf1d8" />
 
-## Inventering
+### Inventering
 
 <details>
 <summary>Bilder</summary>
@@ -576,10 +583,6 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 
 ### Autopilot Complete
 <img width="1038" height="129" alt="image" src="https://github.com/user-attachments/assets/23969bd1-8201-4f69-9fd9-7c3e59113aae" />
-
-
-
-
 
 
 </details>
@@ -600,6 +603,7 @@ Efter att en **Autopilot reset** gått igenom får datorn ett nytt namn, min fic
 Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 <img width="1822" height="737" alt="image" src="https://github.com/user-attachments/assets/34831254-f718-4cd9-8223-06c7991c321f" />
 
+## LT 8
 
 |Åtgärd|Vad hände på datorn|Vad hände i Intune|Tid|
 |:---|:---|:---|:---|
@@ -613,7 +617,7 @@ Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 
 ## LT 9
 
-## Helpdeskanvändare
+### Helpdeskanvändare
 
 <details>
 <summary>Bilder</summary>
