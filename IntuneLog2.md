@@ -380,8 +380,6 @@ Allt som allt tog det 3 minuter och 44 sekunder.
 <details>
 <summary>Bilder LT 4</summary>
 
-### Övning 1 - Baskonfiguration
-
 <img width="878" height="644" alt="image" src="https://github.com/user-attachments/assets/a4763faf-55b7-466d-b73c-fe4c2fa27a87" />
 <br>
 
@@ -390,6 +388,8 @@ Allt som allt tog det 3 minuter och 44 sekunder.
 <img width="944" height="139" alt="image" src="https://github.com/user-attachments/assets/aaa6d0d4-0fa4-49d4-969a-f923d7463ec2" />
 
 </details>
+
+### Övning 1 - Baskonfiguration
 
 |Inställning|Värde|
 |:---|:---|
@@ -505,7 +505,7 @@ detta tar bort den senaste uppdateringen.
 
 ## LT 6
 
-### 6 Övning 1 - Distribution av Microsoft 365 Apps
+### Övning 1 - Distribution av Microsoft 365 Apps
 
 <details>
 <summary>Bilder LT 6</summary>
@@ -549,8 +549,6 @@ Senare i uppgiften såg jag att vi skulle avinstallera ett program ockås, men n
 # Kursmoment 4
 
 ## LT 7
-
-### Övning 1 | Paketera och distribuera en Win32-app
 
 <details>
 <summary>Bilder</summary>
@@ -601,21 +599,6 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 
 </details>
 
-### Enhetsåtgärder i praktiken
-### Collect diagnostics
-Hade lite problem med att får det att fungera, fastnade på **pending** efter några omstarter av datorn gick det igenom.
-
-### Quick scan
-Hitta det under **Secure** och sedan valde jag **Run quick malware scan** hittade inte det som fanns i beskrivningen.
-
-### Autopilot reset
-Tog några förök innan **reset** fungerade, fick några **device action status:** failed, fick även lov att göra en rollbak på **MIWI-Autopilot01** innan jag fick det att fungera.<br>
-Orsak okänd, fick bara informatione: **Failed.**
-
-### Upptäckter
-Efter att en **Autopilot reset** gått igenom får datorn ett nytt namn, min fick **MIWI-1013**, men information finns fortfarande kvar i Intune om den.<br>
-Gissar på att Intune ser datorns ID och inte datorns namn.<br>
-<img width="1822" height="737" alt="image" src="https://github.com/user-attachments/assets/34831254-f718-4cd9-8223-06c7991c321f" />
 
 <br>
 
@@ -636,8 +619,9 @@ Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 ### Autopilot Complete
 <img width="1038" height="129" alt="image" src="https://github.com/user-attachments/assets/23969bd1-8201-4f69-9fd9-7c3e59113aae" />
 
-
 </details>
+
+### Övning 1 -  Inventarielista över labbmiljön
 
 |Åtgärd|Vad hände på datorn|Vad hände i Intune|Tid|
 |:---|:---|:---|:---|
