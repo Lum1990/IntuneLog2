@@ -668,10 +668,10 @@ Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 
 ## LT 9
 
-### Helpdeskanvändare
+### Övning 1 - Helpdeskroll med scope tags
 
 <details>
-<summary>Bilder</summary>
+<summary>Bilder LT 9</summary>
 
 </details>
 
