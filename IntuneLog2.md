@@ -106,9 +106,13 @@
 ### Skärmdum från Licenses i Azure, Defender for Endpoint saknas i listan under Microsoft 365 A5.
 <img width="1135" height="269" alt="image" src="https://github.com/user-attachments/assets/d75c1a6f-17d0-4821-ac8b-923d11328b37" />
 
+### Bilder av TPM, SecureBoot och hostname för W11-Klient01:
+<img width="476" height="508" alt="image" src="https://github.com/user-attachments/assets/2baba7d7-dde7-4aaf-9714-73a81d87df2d" />
 
 <br>
 
+### Bilder av TPM, SecureBoot och hostname för W11-Klient02: <br>
+<img width="657" height="706" alt="image" src="https://github.com/user-attachments/assets/dafb7605-2336-4a63-b2ef-14da8d5f3069" />
  
 <br>
 
@@ -187,51 +191,6 @@ Kan skapa och ta bort grupper i Intune
 
 <br>
 
-### W11-Klient01 / 02 skapad 20-11-2026
-<details>
-<summary>Bilder</summary>
-
-
-### Bilder av TPM, SecureBoot och hostname för W11-Klient01: <br>
-<img width="476" height="508" alt="image" src="https://github.com/user-attachments/assets/2baba7d7-dde7-4aaf-9714-73a81d87df2d" />
-
-<br>
-
-### W11-Klient02: <br>
-<img width="657" height="706" alt="image" src="https://github.com/user-attachments/assets/dafb7605-2336-4a63-b2ef-14da8d5f3069" />
-
-
-
-<br>
-
-### Skärmbild av dsregcmd /status för WIWI-W11-01 / 02:<br>
-<img width="686" height="357" alt="image" src="https://github.com/user-attachments/assets/e5ed839d-90ee-49bd-8091-86d7f9ecc613" />
-
-<br>
-<img width="831" height="244" alt="image" src="https://github.com/user-attachments/assets/335c7093-590d-49a9-aeab-6162b7d7c5a8" />
-
-### Bilder på MIWI-W11-01 och MIWI-W11-02 i Entra ID och Intune:<br>
-
-<br>
-<img width="1858" height="401" alt="image" src="https://github.com/user-attachments/assets/d595efde-bb3e-459e-94b0-e5a4cc7d7d49" />
-<br>
-<img width="2137" height="420" alt="image" src="https://github.com/user-attachments/assets/93b78d12-61e8-47c3-a7bc-9a5dc7d00c3e" />
-<br>
-
-### Klientdatorer i MIWI-SG-DEV-Windows<br>
-
-<img width="1776" height="414" alt="image" src="https://github.com/user-attachments/assets/b2af7230-32f6-4ae1-bdf0-8b36b95c4b8a" />
-
-
-
-
-
-
-
-</details>
-
----
-
 ### HyperV klientdatorer
 
 Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgifter både på hemma datorn och skoldatorn. Båda datorerna har samma inställningar. <br>
@@ -254,26 +213,30 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 **TPM och Secure Boot**: True<br>
 **Checkpoint:** Ren Installation- (11/20/2026 - 2:20:39 PM)
 
-### Reflektioner Kursmoment 1
-
-**Prefix:** MIWI används för bland annat att separera grupper från varandra och att "rules" i dynamiska grupper lägger till rätt användare och enheter. <br>
-**Lokal administratör** känns som något som borde undvikas om det inte finns ett behov, en lokal administratör har större frihet att installera program och ändra inställningar som i sin tur kan innebära en säkerhetsrisk.<br>
-Att ändra så att användare inte blir lokal administratör efter Entra join kan vara att bra: <br>
-<img width="733" height="265" alt="image" src="https://github.com/user-attachments/assets/0885eabc-4292-478e-a2dd-8a097231c743" /> <br>
-**Problem**<br>
-Den här gången stötte jag inte på några problem, men senaste gången jag gjorde detta fick jag problem med att byta användare efter att jag hade gjort Entra join med W11-Klient01, så här löste jag det:<br>
-Efter att datorn kopplats till Intune och användare skulle loggas in fick jag problem med att byta användare. Labbadmin visades alltid vid inloggings skärmen och fanns inget alternativ att byta.<br>
-**Lösning:** **Windowstangent + R**, sök efter **secpol.msc** Gå till **Local Policies** -> **Security options** välj **Interactive logon: Don´t display last signed-in** och ändra från Disabled till Enabled. Nu visas inte senast inloggade användare efter utloggning.<br>
-**Rekommendation:** Ändra tillbaka till Disabled efter du bytt användare, annars måste användranamn skrivas in varje gång vid inlogg.<br>
-Att manuellt installera en dator är inte så farligt men om man ska börja göra det med en lokal admin på hundratals datorer kanske det är värt att tänka ut något som kan automatisera mer av installationen.
-
 ## LT 2
 
 <details>
 <summary>Bilder LT 2</summary>
 
+
 ### Skärmbild av dsregcmd /status för WIWI-W11-01 / 02:
 <img width="686" height="357" alt="image" src="https://github.com/user-attachments/assets/e5ed839d-90ee-49bd-8091-86d7f9ecc613" />
+
+<br>
+<img width="831" height="244" alt="image" src="https://github.com/user-attachments/assets/335c7093-590d-49a9-aeab-6162b7d7c5a8" />
+
+
+### Bilder på MIWI-W11-01 och MIWI-W11-02 i Entra ID och Intune:
+
+<br>
+<img width="1858" height="401" alt="image" src="https://github.com/user-attachments/assets/d595efde-bb3e-459e-94b0-e5a4cc7d7d49" />
+<br>
+<img width="2137" height="420" alt="image" src="https://github.com/user-attachments/assets/93b78d12-61e8-47c3-a7bc-9a5dc7d00c3e" />
+<br>
+
+### Klientdatorer i MIWI-SG-DEV-Windows
+
+<img width="1776" height="414" alt="image" src="https://github.com/user-attachments/assets/b2af7230-32f6-4ae1-bdf0-8b36b95c4b8a" />
 
 </details>
 
@@ -293,47 +256,44 @@ Att manuellt installera en dator är inte så farligt men om man ska börja gör
 
 <br>
 
+### Reflektioner Kursmoment 1
 
+**Prefix:** MIWI används för bland annat att separera grupper från varandra och att "rules" i dynamiska grupper lägger till rätt användare och enheter. <br>
+**Lokal administratör** känns som något som borde undvikas om det inte finns ett behov, en lokal administratör har större frihet att installera program och ändra inställningar som i sin tur kan innebära en säkerhetsrisk.<br>
+Att ändra så att användare inte blir lokal administratör efter Entra join kan vara att bra: <br>
+<img width="733" height="265" alt="image" src="https://github.com/user-attachments/assets/0885eabc-4292-478e-a2dd-8a097231c743" /> <br>
+**Problem**<br>
+Den här gången stötte jag inte på några problem, men senaste gången jag gjorde detta fick jag problem med att byta användare efter att jag hade gjort Entra join med W11-Klient01, så här löste jag det:<br>
+Efter att datorn kopplats till Intune och användare skulle loggas in fick jag problem med att byta användare. Labbadmin visades alltid vid inloggings skärmen och fanns inget alternativ att byta.<br>
+**Lösning:** **Windowstangent + R**, sök efter **secpol.msc** Gå till **Local Policies** -> **Security options** välj **Interactive logon: Don´t display last signed-in** och ändra från Disabled till Enabled. Nu visas inte senast inloggade användare efter utloggning.<br>
+**Rekommendation:** Ändra tillbaka till Disabled efter du bytt användare, annars måste användranamn skrivas in varje gång vid inlogg.<br>
+Att manuellt installera en dator är inte så farligt men om man ska börja göra det med en lokal admin på hundratals datorer kanske det är värt att tänka ut något som kan automatisera mer av installationen.
 
 # Kursmoment 2
 
 ## LT 3
 
-### Import av hårdvaru-hash
-
 <details>
-<summary>Bilder</summary>
+<summary>Bilder LT 3</summary>
 
-  ### Bild med W11-Autopilot01 hash
+ ### Bild med W11-Autopilot01 hash
 <img width="1158" height="39" alt="image" src="https://github.com/user-attachments/assets/ffb4950d-4c20-4ad9-b53f-09a5fa33c7ea" />
-
 <br> 
 
 ### Bild på W11-Autopilot01 i gruppen MIWI-SG-DEV-Autopilot
 <img width="1043" height="421" alt="image" src="https://github.com/user-attachments/assets/342c31a9-603f-4da3-a2d4-87dc229e688a" />
 <br>
 
-### Bild på Autopilot profil:
+### Bild på Autopilot profil med namnmall:
 <img width="744" height="876" alt="image" src="https://github.com/user-attachments/assets/ab00aea1-bd48-4712-ae00-b28dbc92d664" />
 <br>
 
 ### Bild under enrollment
 <img width="1477" height="348" alt="image" src="https://github.com/user-attachments/assets/bc6dd2fc-7744-496c-8574-288f424f5248" />
 
-### Baskonfiguration
-<img width="878" height="644" alt="image" src="https://github.com/user-attachments/assets/a4763faf-55b7-466d-b73c-fe4c2fa27a87" />
-
-### Bild från MDM-diagnostikrapport
-<img width="944" height="139" alt="image" src="https://github.com/user-attachments/assets/aaa6d0d4-0fa4-49d4-969a-f923d7463ec2" />
-
-
-
-
-
-
-
 </details>
 
+### Import av hårdvaru-hash
 
 Har skapad datorn W11-Autopilot01 i HyperV den har samma inställningar som tidigare datorer: <br>
 #### W11-Autopilot1
@@ -364,7 +324,7 @@ Under Enrolment Status Page såg jag ingen skillnad, ända stället där jag kun
 Allt som allt tog det 3 minuter och 44 sekunder.
 
 
-## Autopilot från början till slut
+### Autopilot från början till slut
 
 ### Windows Autopilot deployment profile
 Har skapad profilen **MIWI_Autopilot** med inställningarna:<br>
@@ -405,6 +365,17 @@ Har skapad profilen **MIWI_Autopilot** med inställningarna:<br>
 
 ### Baskonfiguration
 
+<details>
+<summary>Bilder LT 4</summary>
+
+### Baskonfiguration
+<img width="878" height="644" alt="image" src="https://github.com/user-attachments/assets/a4763faf-55b7-466d-b73c-fe4c2fa27a87" 
+<br>
+### Bild från MDM-diagnostikrapport
+<img width="944" height="139" alt="image" src="https://github.com/user-attachments/assets/aaa6d0d4-0fa4-49d4-969a-f923d7463ec2" />
+
+</details>
+
 |Inställning|Värde|
 |:---|:---|
 |**Namn**|MIWI-Baskonfiguraiton|
@@ -428,7 +399,7 @@ Men det verkar iallafall som att hårdisken blir krypterad när man använder au
 Jag skapade en till Autopilot dator och la till den efter jag hade skapat vår Baskonfiguration, när jag starta den nya datorn fick jag samma Titel text som de övriga datorerna.
 
 
-## Felsökning av profiler
+### Felsökning av profiler
 
 Har skapat en konflikt mellan två policys i Intune, MIWI-Konflik och kopplat den till MIWI-SG-DEV-Windows precis som MIWI-Baskonfiguration. Dom gör samma sak skriver ut en titel,<br>
 Min tanke var att efter som det är två policys som gör samma sak, skriver ut en titel vid inloggning, trodde jag att efter datorerna gjort en Sync med Intune att inloggningsskärmen skulle visa ett av dessa alternativ slumpartat. Men så verkar det inte vara, har loggat in flera gånger och  får samma titel varje gång trots synkronisering. <br>
