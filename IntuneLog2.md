@@ -213,7 +213,9 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 **Lagring**: 80 GB<br>
 **TPM och Secure Boot**: True<br>
 **Checkpoint:** Ren Installation- (11/20/2026 - 2:20:39 PM)
+
 <br>
+
 [↑ Back to top](#top)
 
 ## LT 2
@@ -268,6 +270,10 @@ Efter att datorn kopplats till Intune och användare skulle loggas in fick jag p
 **Lösning:** **Windowstangent + R**, sök efter **secpol.msc** Gå till **Local Policies** -> **Security options** välj **Interactive logon: Don´t display last signed-in** och ändra från Disabled till Enabled. Nu visas inte senast inloggade användare efter utloggning.<br>
 **Rekommendation:** Ändra tillbaka till Disabled efter du bytt användare, annars måste användranamn skrivas in varje gång vid inlogg.<br>
 Att manuellt installera en dator är inte så farligt men om man ska börja göra det med en lokal admin på hundratals datorer kanske det är värt att tänka ut något som kan automatisera mer av installationen.
+
+<br>
+
+[↑ Back to top](#top)
 
 # Kursmoment 2
 
@@ -358,7 +364,10 @@ Har skapad profilen **MIWI_Autopilot** med inställningarna:<br>
 | **Allow users to reset device if installation error occurs** | Yes |
 | **Allow users to use device if installation error occurs** | Yes |
 | **Block device use until required apps are installed if they are assigned to the user/device** | All |
----
+
+<br>
+
+[↑ Back to top](#top)
 
 ## LT 4
 
@@ -404,6 +413,10 @@ Har skapat en konflikt mellan två policys i Intune, MIWI-Konflik och kopplat de
 Min tanke var att efter som det är två policys som gör samma sak, skriver ut en titel vid inloggning, trodde jag att efter datorerna gjort en Sync med Intune att inloggningsskärmen skulle visa ett av dessa alternativ slumpartat. Men så verkar det inte vara, har loggat in flera gånger och  får samma titel varje gång trots synkronisering. <br>
 **Min gissning:** Intune känner av att det är en konflikt mellan två policys och tillåter inte ändringen att gå igenom. 
 Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den är i konflikt med en annan policy som gör precis samma sak, finns ingen orsak till att ha två som gör samma.
+
+<br>
+
+[↑ Back to top](#top)
 
 # Kursmoment 3
 
@@ -479,6 +492,10 @@ Beroende på när felet upptäcks finns det olika åtgärder. Upptäcker Pilotgr
 **Paus** fungerar inte om en dator redan installerat uppdateringen. Har en uppdatering installerats och datorn startats om finns möjligheten i Intune att välja **Uninstall**
 detta tar bort den senaste uppdateringen.
 
+<br>
+
+[↑ Back to top](#top)
+
 ## LT 6
 
 ### Distribution av Microsoft 365 Apps
@@ -502,10 +519,7 @@ detta tar bort den senaste uppdateringen.
 ### Company Portal efter Uninstall
 <img width="956" height="689" alt="image" src="https://github.com/user-attachments/assets/82eab3bc-0745-4de9-aaa6-c0871ace9f01" />
 
-
 </details>
-
-
 
 Har laddat ner Microsofts paketeringsverktyg och laddat up 7-Zip 24.09 och 7-Zip 25.01 mot Intune. <br>
 Skapat App profilerna **MIWI-7-Zip_24.09** och **MIWI-7-Zip_25.01**. <br>
@@ -519,6 +533,9 @@ Har lagt till våra **Required** och **Available for enrolled devices** appar, d
 Senare i uppgiften såg jag att vi skulle avinstallera ett program ockås, men nu vet jag till nästa gång.
 **Verklig situation:** Jag hade varit noga med att få till en bra gruppstruktur så att rätt användare får tillgång till rätt appar. Det förenklar arbetet för IT-personalen och dom slipper installera specefika appar på varje dator, effektivare att låta nödvändiga appar installeras automatiskt och sedan skapa en Company Portal med appar som de anställda får välja fritt bland.
 
+<br>
+
+[↑ Back to top](#top)
 
 # Kursmoment 4
 
@@ -598,6 +615,10 @@ Efter att en **Autopilot reset** gått igenom får datorn ett nytt namn, min fic
 Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 <img width="1822" height="737" alt="image" src="https://github.com/user-attachments/assets/34831254-f718-4cd9-8223-06c7991c321f" />
 
+<br>
+
+[↑ Back to top](#top)
+
 ## LT 8
 
 |Åtgärd|Vad hände på datorn|Vad hände i Intune|Tid|
@@ -607,6 +628,10 @@ Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 |**Collect diagnostics**|Såg inte att något händer med datorn, fick lov att starta om den för att diagnosen skulle gå igenom|Fick en fil jag kunnde ladda ner från **Device diagnostics.** Verkar innehålla samma information som Intune Management Extension och mer där till|Ca 1 minut|
 |**Quick scan**|Jag har inte tillgång till denna meny, saknar rättigheter|Uppdatering i **Device action status** att **Quick scan** är klar|Ca 1 minut|
 |**Autopilot Reset**|Fick ett medelande att jag är påväg att loggas ut. Startar med OOBE, fick även lov att lägga till Pin kod. Word och Company Portal är redan installerat, inga tidigare sparede filer finns kvar.|**Device action status: Autopilot reset Active.** Efter några försök gick det igenom|1 timme ca|
+
+<br>
+
+[↑ Back to top](#top)
 
 # Kursmoment 5
 
