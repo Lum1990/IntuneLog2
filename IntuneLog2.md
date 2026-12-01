@@ -50,7 +50,6 @@
     - [Import av hårdvaru-hash](#import-av-hårdvaru-hash)
     - [Vad händer under enrollment](#vad-händer-under-enrollment)
     - [Autopilot från början till slut](#autopilot-från-början-till-slut)
-    - [Windows Autopilot deployment profile](#windows-autopilot-deployment-profile)
     - [Enrollment Status Page](#enrollment-status-page)
   - [LT 4](#lt-4)
     - [Baskonfiguration](#baskonfiguration)
@@ -174,10 +173,9 @@ Roller: Hittade inga roller för MVT-25-Intunes.
 Usage location: Sweden
 
 Department är tomt för mitt konto.
-
-
  
 </details>
+
 <br>
 
 Kan skapa och ta bort grupper i Intune
@@ -242,9 +240,6 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 <img width="1776" height="414" alt="image" src="https://github.com/user-attachments/assets/b2af7230-32f6-4ae1-bdf0-8b36b95c4b8a" />
 
 </details>
-
-
-
 
 
 ### Gruppstruktur Labbmiljö
@@ -329,7 +324,6 @@ Allt som allt tog det 3 minuter och 44 sekunder.
 
 ### Autopilot från början till slut
 
-### Windows Autopilot deployment profile
 Har skapad profilen **MIWI_Autopilot** med inställningarna:<br>
 
 | **Inställningar** | **Värde** |
