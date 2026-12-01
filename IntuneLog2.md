@@ -647,7 +647,12 @@ Hitta det under **Secure** och sedan valde jag **Run quick malware scan** hittad
 
 ### Autopilot reset
 Tog några förök innan **reset** fungerade, fick några **device action status:** failed, fick även lov att göra en rollbak på **MIWI-Autopilot01** innan jag fick det att fungera.<br>
-Orsak okänd, fick bara informatione: **Failed.**
+Orsak okänd, fick bara informatione: **Failed.** >br>
+Inga filer fanns kvar, appar tex. **Word** och **MIWI-Baskonfiguration** blev installerat igen efter omstart.<br>
+Fick en HTLM-rapport att appar avinstallerats under **resetting:** <br>
+<img width="961" height="449" alt="image" src="https://github.com/user-attachments/assets/92a0139d-6c7b-4aec-a501-e820412f9240" />
+
+  
 
 ### Upptäckter
 Efter att en **Autopilot reset** gått igenom får datorn ett nytt namn, min fick **MIWI-1013**, men information finns fortfarande kvar i Intune om den.<br>
