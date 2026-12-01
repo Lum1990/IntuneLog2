@@ -376,7 +376,7 @@ Allt som allt tog det 3 minuter och 44 sekunder.
 <summary>Bilder LT 4</summary>
 
 ### Baskonfiguration
-<img width="878" height="644" alt="image" src="https://github.com/user-attachments/assets/a4763faf-55b7-466d-b73c-fe4c2fa27a87" 
+<img width="878" height="644" alt="image" src="https://github.com/user-attachments/assets/a4763faf-55b7-466d-b73c-fe4c2fa27a87" />
 <br>
 ### Bild från MDM-diagnostikrapport
 <img width="944" height="139" alt="image" src="https://github.com/user-attachments/assets/aaa6d0d4-0fa4-49d4-969a-f923d7463ec2" />
