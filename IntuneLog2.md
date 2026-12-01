@@ -31,7 +31,7 @@
 |Windows 10 Enterprise|MIWI-W11-02|20-11-2026 |W11-Klient02|**Ren Installation** - (11/20/2026 - 2:20:39 PM)|Default Switch|Skol-PC|-|
 |Windows 10 Enterprise|~~MIWI-6509~~|21-11-2026|W11-Autopilot01|**Ren installation** - (21/11/2026 - 11:00:06)<br>**Autopilot klar** - (21/11/2026 - 13:12:49)<br> **Före Office** - (24/11/2026 - 10:47:19)<br>**Före Autopilot Reset** - (25/11/2026 - 14:42:18)|Default Switch|Hemma-PC|Har genomfört **Autopilot reset**: 25/11/2026, 16:26:09 |
 |Windows 10 Enterprise|MIWI-9919|22-11-2026|W11-Autopilot02|-|Default Switch|Skol-PC|-|
-|Windows 10 Enterprise|MIWI-1013|21-11-2026|W11-Autopilot01|**Ren installation** - (21/11/2026 - 11:00:06)<br>**Autopilot klar** - (21/11/2026 - 13:12:49)<br> **Före Office** - (24/11/2026 - 10:47:19)<br>**Före Autopilot Reset** - (25/11/2026 - 14:42:18)|Default Switch|Hemma-PC|Skapad genom **Autopilot reset** från MIWI-6509|
+|Windows 10 Enterprise|MIWI-1013|21-11-2026|W11-Autopilot01|**Ren installation** - (21/11/2026 - 11:00:06)<br>**Autopilot klar** - (21/11/2026 - 13:12:49)<br> **Före Office** - (24/11/2026 - 10:47:19)<br>**Före Autopilot Reset** - (25/11/2026 - 14:42:18)|Default Switch|Hemma-PC|Nytt datornamn efter **Autopilot reset** av MIWI-6509|
 
 ## Innehållsförteckning
 
@@ -325,11 +325,6 @@ Install-Script -Name Get-WindowsAutopilotInfo -Force
 & "$env:ProgramFiles\WindowsPowerShell\Scripts\Get-WindowsAutopilotInfo.ps1" -OutputFile C:\HWID\Autopilot01HWID.csv
 ```
 
-### Vad händer under enrollment
-Under Enrolment Status Page såg jag ingen skillnad, ända stället där jag kunde se något var under **Windows Autopilot deployments (preview)**, där visades en lite ikon som sa: **In Process**.<br>
-Allt som allt tog det 3 minuter och 44 sekunder.
-
-
 ### Autopilot från början till slut
 
 Har skapad profilen **MIWI_Autopilot** med inställningarna:<br>
@@ -366,6 +361,10 @@ Har skapad profilen **MIWI_Autopilot** med inställningarna:<br>
 | **Block device use until required apps are installed if they are assigned to the user/device** | All |
 
 <br>
+
+### Vad händer under enrollment
+Under Enrolment Status Page såg jag ingen skillnad, ända stället där jag kunde se något var under **Windows Autopilot deployments (preview)**, där visades en lite ikon som sa: **In Process**. Se bilder.<br>
+Allt som allt tog det 3 minuter och 44 sekunder.
 
 [↑ Back to top](#innehållsförteckning)
 
