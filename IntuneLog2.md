@@ -807,7 +807,21 @@ Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** 
 **Android** har **Screen capture and Google Assistant** det saknar **iOS**.<br>
 **Android** använder lite andra namn tex: **Biometrics** medans **iOS** använder **Touch ID** eller **Face ID.**
 
+### Övning 2 - Test av dataskydd och selektiv rensning
 
+### Testprotokoll
+
+| Test | Förväntat | Resultat |
+|:---|:---|:---|
+| **PIN krävs när Edge öppnas med skolkontot** | Ja | - |
+| **Kopiera text från Edge till en privat app** | Blockeras | |
+| **Klistra in text från en privat app i Edge** | Tillåts | |
+| **Skärmbild i Edge med skolkontot** | Blockeras | |
+| **Skärmbild i Edge med privat konto** | Tillåts | |
+| **Arbetskontot finns kvar efter selektiv rensning** | Nej | |
+| **Privata data finns kvar efter selektiv rensning** | Ja | |
+
+**Problem:** Microsoft Edge** startar inte
 
 
 
