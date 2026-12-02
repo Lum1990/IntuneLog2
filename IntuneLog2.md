@@ -32,7 +32,8 @@
 |Windows 10 Enterprise|~~MIWI-6509~~|21-11-2026|W11-Autopilot01|**Ren installation** - (21/11/2026 - 11:00:06)<br>**Autopilot klar** - (21/11/2026 - 13:12:49)<br> **Före Office** - (24/11/2026 - 10:47:19)<br>**Före Autopilot Reset** - (25/11/2026 - 14:42:18)|Default Switch|Hemma-PC|Har genomfört **Autopilot reset**: 25/11/2026, 16:26:09 |
 |Windows 10 Enterprise|MIWI-9919|22-11-2026|W11-Autopilot02|-|Default Switch|Skol-PC|-|
 |Windows 10 Enterprise|MIWI-1013|21-11-2026|W11-Autopilot01|**Ren installation** - (21/11/2026 - 11:00:06)<br>**Autopilot klar** - (21/11/2026 - 13:12:49)<br> **Före Office** - (24/11/2026 - 10:47:19)<br>**Före Autopilot Reset** - (25/11/2026 - 14:42:18)|Default Switch|Hemma-PC|Nytt datornamn efter **Autopilot reset** av MIWI-6509|
-|Andriod 14|MIWI-Android|02-12-2026|MIWI-Android|-|-|Hemma-PC|-|
+|Andriod 14|MIWI-Android|02-12-2026|~~MIWI-Android~~|-|-|Hemma-PC|Mirosoft Edge fungera inte med denna, testar att göra en ny|
+|Andriod 17|MIWI-Android|02-12-2026|MIWI-Pixel-10|-|-|Hemma-PC|-|
 
 
 ## Innehållsförteckning
@@ -785,7 +786,7 @@ Min gissning var fel, är en grace period på 30 dagar efter den gått ut: **"Wh
 ### Övning 2 - Android med arbetsprofil
 
 ### Val av enhet för övning
-Använder emulator Pixel 7 men OS Android 14.<br>
+Använder emulator ~~Pixel 7~~ Pixel 10 med ~~Android 14~~ OS Android 17.<br>
 **Ownership:** Personal<br>
 **Discoverd apps** Tomt(Iallafall direkt efter att mobilen blivit enrolled)
 
@@ -821,7 +822,7 @@ Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** 
 | **Arbetskontot finns kvar efter selektiv rensning** | Nej | |
 | **Privata data finns kvar efter selektiv rensning** | Ja | |
 
-**Problem:** Microsoft Edge** startar inte
+**Problem:**Microsoft Edge** startar inte, försökt installera om, **Microsoft Edge Beta,** inget fungerar, göer en ny telefon.
 
 
 
