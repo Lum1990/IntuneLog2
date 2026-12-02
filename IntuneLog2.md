@@ -824,7 +824,7 @@ Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** 
 
 **Problem:**Microsoft Edge** startar inte, försökt installera om, **Microsoft Edge Beta,** inget fungerar, göer en ny telefon.<br>
 Jag lyckas inte få **Microsoft Edge** att fungera det startar inte, samma med **Outlook**. Har gjort samma tester med **Teams** istället.<br>
-**App selective wipe** tar mycket lång tid, vet inte om det är för att jag kör med emulator.
+**App selective wipe** tar mycket lång tid, vet inte om det är för att jag kör med emulator. Sitter fortfarande fast i **pending**, gör ett nytt förösk imorgon med en riktigt mobiltelefon.
 
 
 
