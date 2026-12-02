@@ -796,6 +796,17 @@ Upptäckte det genom att jag inte fick något krav på **Pin** i Company Portal.
 Screenshots är blockerade av admin står det: **"Disabled by your admin"**. (se Bilder LT 10)<br>
 Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** sida till **To Do List.** 
 
+# Kursmoment 5
+
+## LT 11
+
+### Övning 1 - App protection policies
+
+### Skillnader mellan Android och iOS
+
+**Android** har **Screen capture and Google Assistant** det saknar **iOS**.<br>
+**Android** använder lite andra namn tex: **Biometrics** medans **iOS** använder **Touch ID** eller **Face ID.**
+
 
 
 
