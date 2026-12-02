@@ -671,13 +671,18 @@ Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 <details>
 <summary>Bilder LT 9</summary>
 
+### Skärmbild av rolltilldelningen
+<img width="836" height="755" alt="image" src="https://github.com/user-attachments/assets/73a0ab83-f98b-48c2-8ad0-ebb7896774dd" />
+
+
 </details>
 
 ### Övning 1 - Helpdeskroll med scope tags
 
 ### Användarens behörigheter
 
-Användaren har tilldelats följande behörigheter, se tabell nedan, enligt uppgiften. Rollen följer principen "Least Privilege" och får inte mer behörighet än den som krävs för att utföra sitt arbete.
+Användaren har tilldelats följande behörigheter, se tabell nedan, enligt uppgiften. Rollen följer principen "Least Privilege" och får inte mer behörighet än den som krävs för att utföra sitt arbete.<br>
+Jag har valt behörigheter efter uppgiftens krav.
 
 | Kategori | Behörighet |
 | --- | --- |
@@ -699,6 +704,26 @@ Användaren har tilldelats följande behörigheter, se tabell nedan, enligt uppg
 |Scope Tag|Taggs|
 |:---|:---|
 |MIWI|MIWI-SG-DEV-Windows|
+
+### Övning 2 - Verifiering av behörigheter
+
+### Behörighetsmatris
+
+| Test | Förväntat | Resultat |
+|:---|:---|:---|
+| **Se BIJA-W11 och Autopilot-datorn** | Ja | Ja |
+| **Se någon annans dator** | Nej | Nej |
+| **Synka BIJA-W11** | Ja | Ja |
+| **Starta om Autopilot-datorn** | Ja | Ja |
+| **Collect diagnostics på BIJA-W11** | Ja | Ja |
+| **Wipe eller Retire** | Nej | Nej |
+| **Se BIJA-Baskonfiguration** | Ja | Ja |
+| **Ändra BIJA-Baskonfiguration** | Nej | Nej |
+| **Se en profil utan taggen BIJA** | Nej | Nej |
+| **Skapa en ny profil** | Nej | Nej |
+| **Se BIJA 7-Zip 25.01** | Ja | Nej / Ja |
+
+**Problem:** Jag hade ställt in **Relate** istället för **Read** för **Mobile Apps**, fick lov att loga in och ut för att ändringen skulle gå igenom.
 
 
 
