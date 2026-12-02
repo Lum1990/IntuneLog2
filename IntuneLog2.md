@@ -674,6 +674,11 @@ Gissar på att Intune ser datorns ID och inte datorns namn.<br>
 ### Skärmbild av rolltilldelningen
 <img width="836" height="755" alt="image" src="https://github.com/user-attachments/assets/73a0ab83-f98b-48c2-8ad0-ebb7896774dd" />
 
+<br>
+
+### Skärmbild på MIWI-Helpdesk My permissions
+<img width="798" height="717" alt="image" src="https://github.com/user-attachments/assets/be4c3c72-b857-4e97-b549-a9b0d9b2e7b7" />
+
 
 </details>
 
@@ -722,9 +727,17 @@ Jag har valt behörigheter efter uppgiftens krav.
 | **Se en profil utan taggen BIJA** | Nej | Nej |
 | **Skapa en ny profil** | Nej | Nej |
 | **Se BIJA 7-Zip 25.01** | Ja | Nej / Ja |
+|**Set device name**|-|Nej|
 
-**Problem:** Jag hade ställt in **Relate** istället för **Read** för **Mobile Apps**, fick lov att loga in och ut för att ändringen skulle gå igenom.
+Kan trycka på **Create** för att göra en ny **Configuration** profil, men får inte slutföra. Kan inte skapa nya.
+**Problem:** Jag hade ställt in **Relate** istället för **Read** för **Mobile Apps**, fick lov att loga in och ut för att ändringen skulle gå igenom.<br>
+Har ändrat **Set device name** till **Yes** men kan fortfarande inte ändra. Efter att ha ändrat **Managed devices** och lagt till **Update** kan jag byta namn på datorn.
 
+[↑ Back to top](#innehållsförteckning)
+
+## LT 10
+
+### Övning 1: Förberedelser för mobila plattformar
 
 
 
