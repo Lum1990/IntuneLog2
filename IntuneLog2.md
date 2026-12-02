@@ -754,6 +754,18 @@ Har ändrat **Set device name** till **Yes** men kan fortfarande inte ändra. Ef
 ### Skolans certificat verkar vara utgånget
 <img width="621" height="221" alt="image" src="https://github.com/user-attachments/assets/b046b2d5-6e41-4c6f-9233-581ae78ec9d4" />
 
+### Arbetsprofil på min Pixel 7
+<img width="455" height="985" alt="image" src="https://github.com/user-attachments/assets/f80cadce-f94b-46a7-8c2d-afca30707394" />
+
+### Bild på min Pixel 7 i Intune
+<img width="1453" height="825" alt="image" src="https://github.com/user-attachments/assets/c08e7476-ca22-457c-add8-fbbd11600797" />
+
+### Försök att ta screenshot
+<img width="512" height="1028" alt="image" src="https://github.com/user-attachments/assets/fc515b4e-ae41-4078-96a1-f5563cfc6601" />
+
+
+
+
 </details>
 
 ### Övning 1: Förberedelser för mobila plattformar
@@ -771,6 +783,19 @@ Google play och Apple MDM är kopplade till skolans Tenant med två olika e-post
 Min gissning var fel, är en grace period på 30 dagar efter den gått ut: **"When the certificate expires, there's a 30-day grace period to renew it."**
 
 ### Övning 2 - Android med arbetsprofil
+
+### Val av enhet för övning
+Använder emulator Pixel 7 men OS Android 14.<br>
+**Ownership:** Personal<br>
+**Discoverd apps** Tomt(Iallafall direkt efter att mobilen blivit enrolled)
+
+<br>
+
+**Problem:** Fick error för min configuration. Jag råkade ställa in **Password** inställningarna för **Android 11 and earlier** ändra det till senare versioner och då gick det.<br>
+Upptäckte det genom att jag inte fick något krav på **Pin** i Company Portal.<br>
+Screenshots är blockerade av admin står det: **"Disabled by your admin"**. (se Bilder LT 10)<br>
+Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** sida till **To Do List.** 
+
 
 
 
