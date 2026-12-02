@@ -37,7 +37,7 @@
 
 ## Innehållsförteckning
 
-- [Datorer](#datorer)
+- [Enheter](#enheter)
 
 - [Kursmoment 1](#kursmoment-1)
   - [LT 1](#lt-1)
@@ -94,11 +94,17 @@
 - [Kursmoment 5](#kursmoment-5)
   - [LT 9](#lt-9)
     - **[Övning 1 - Helpdeskroll med scope tags](#övning-1---helpdeskroll-med-scope-tags)**
+    - [Användarens behörigheter](#användarens-behörigheter)
     - [Användare](#användare)
     - [Scope Tag](#scope-tag)
+    - **[Övning 2 - Verifiering av behörigheter](#övning-2---verifiering-av-behörigheter)**
+    - [Behörighetsmatris](#behörighetsmatris)
+  - [LT 10](#lt-10)
+    - **[Övning 1 - Förberedelser för mobila plattformar](#övning-1-förberedelser-för-mobila-plattformar)**
+    - [Krav för Android i Intune](#krav-för-android-i-intune)
+    - **[Övning 2 - Android med arbetsprofil](#övning-2---android-med-arbetsprofil)**
 
 ---
-
 # Kursmoment 1
 
 ## LT 1
@@ -740,7 +746,7 @@ Har ändrat **Set device name** till **Yes** men kan fortfarande inte ändra. Ef
 ## LT 10
 
 <details>
-<summary>Bilder LT 9</summary>
+<summary>Bilder LT 10</summary>
 
 ### Skärmbild av min registreringsbegränsning och dess prioritet
 <img width="1340" height="795" alt="image" src="https://github.com/user-attachments/assets/29887cf8-4141-47c6-b713-d4cde4bde0ad" />
