@@ -24,14 +24,16 @@
 |:---|:---|:---|
 |Mikal Wikström|Miwi|09-11-2026|
 
-### Datorer
-|OS|Datorn Namn|Skapad|Hyper-V namn|Kontrollpunkter|HyperV Switch|Host-dator|Notis|
+### Enheter
+|OS|Enhets Namn|Skapad|Hypervisor namn|Kontrollpunkter|HyperV Switch|Host-dator|Notis|
 |:---|:---|:---|:---|:---|:---|:---|:---|
 |Windows 10 Enterprise|MIWI-W11-01|20-11-2026|W11-Klient01|**Ren installation** - (20/11/2026 - 13:19:42)|Default Switch|Hemma-PC|-|
 |Windows 10 Enterprise|MIWI-W11-02|20-11-2026 |W11-Klient02|**Ren Installation** - (11/20/2026 - 2:20:39 PM)|Default Switch|Skol-PC|-|
 |Windows 10 Enterprise|~~MIWI-6509~~|21-11-2026|W11-Autopilot01|**Ren installation** - (21/11/2026 - 11:00:06)<br>**Autopilot klar** - (21/11/2026 - 13:12:49)<br> **Före Office** - (24/11/2026 - 10:47:19)<br>**Före Autopilot Reset** - (25/11/2026 - 14:42:18)|Default Switch|Hemma-PC|Har genomfört **Autopilot reset**: 25/11/2026, 16:26:09 |
 |Windows 10 Enterprise|MIWI-9919|22-11-2026|W11-Autopilot02|-|Default Switch|Skol-PC|-|
 |Windows 10 Enterprise|MIWI-1013|21-11-2026|W11-Autopilot01|**Ren installation** - (21/11/2026 - 11:00:06)<br>**Autopilot klar** - (21/11/2026 - 13:12:49)<br> **Före Office** - (24/11/2026 - 10:47:19)<br>**Före Autopilot Reset** - (25/11/2026 - 14:42:18)|Default Switch|Hemma-PC|Nytt datornamn efter **Autopilot reset** av MIWI-6509|
+|Andriod 14|MIWI-Android|02-12-2026|MIWI-Android|-|-|Hemma-PC|-|
+
 
 ## Innehållsförteckning
 
@@ -737,7 +739,27 @@ Har ändrat **Set device name** till **Yes** men kan fortfarande inte ändra. Ef
 
 ## LT 10
 
+<details>
+<summary>Bilder LT 9</summary>
+
+### Skolans certificat verkar vara utgånget
+<img width="621" height="221" alt="image" src="https://github.com/user-attachments/assets/b046b2d5-6e41-4c6f-9233-581ae78ec9d4" />
+
+</details>
+
 ### Övning 1: Förberedelser för mobila plattformar
+
+### Krav för Android i Intune
+
+Har skapad en Pixel 7 med emulator, kör OS Android 14.
+
+<br>
+
+Intune måste vara kopplad till **Google Play account**. Folkuniversitetets tenant är kopplad till Google.<br> 
+För att hantera Apple enheter krävs: **Apple MDM push certificate**, men det verkar som skolans har gått ut. (se Bilder LT10)<br>
+Google play och Apple MDM är kopplade till skolans Tenant med två olika e-post adresser.<br>
+**Gissning:** Gällande **Apple MDM push certificate** tror jag att möjligheten att hantera Apple enheter inte längre fungerar om tiden gått ut.<br>
+Min gissning var fel, är en grace period på 30 dagar efter den gått ut: **"When the certificate expires, there's a 30-day grace period to renew it."**
 
 
 
