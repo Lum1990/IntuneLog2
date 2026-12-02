@@ -760,7 +760,7 @@ Har ändrat **Set device name** till **Yes** men kan fortfarande inte ändra. Ef
 
 ### Krav för Android i Intune
 
-Har skapad en Pixel 7 med emulator, kör OS Android 14. (se Enheter)
+Har skapad en Pixel 7 med emulator, kör OS Android 14. (se [Enheter](#enheter))
 
 <br>
 
