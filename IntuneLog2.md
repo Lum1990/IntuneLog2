@@ -727,10 +727,10 @@ Jag har valt behörigheter efter uppgiftens krav.
 | **Se en profil utan taggen BIJA** | Nej | Nej |
 | **Skapa en ny profil** | Nej | Nej |
 | **Se BIJA 7-Zip 25.01** | Ja | Nej / Ja |
-|**Set device name**|-|Nej|
+|**Set device name**|-|Nej / Ja|
 
 Kan trycka på **Create** för att göra en ny **Configuration** profil, men får inte slutföra. Kan inte skapa nya.
-**Problem:** Jag hade ställt in **Relate** istället för **Read** för **Mobile Apps**, fick lov att loga in och ut för att ändringen skulle gå igenom.<br>
+**Problem:** Jag hade ställt in **Relate** istället för **Read** för **Mobile Apps**, fick lov att logga in och ut för att ändringen skulle gå igenom.<br>
 Har ändrat **Set device name** till **Yes** men kan fortfarande inte ändra. Efter att ha ändrat **Managed devices** och lagt till **Update** kan jag byta namn på datorn.
 
 [↑ Back to top](#innehållsförteckning)
