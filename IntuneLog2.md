@@ -814,15 +814,17 @@ Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** 
 
 | Test | Förväntat | Resultat |
 |:---|:---|:---|
-| **PIN krävs när Edge öppnas med skolkontot** | Ja | - |
-| **Kopiera text från Edge till en privat app** | Blockeras | |
-| **Klistra in text från en privat app i Edge** | Tillåts | |
-| **Skärmbild i Edge med skolkontot** | Blockeras | |
-| **Skärmbild i Edge med privat konto** | Tillåts | |
+| **PIN krävs när Edge öppnas med skolkontot** | Ja | Ja |
+| **Kopiera text från Edge till en privat app** | Blockeras | Blockeras |
+| **Klistra in text från en privat app i Edge** | Tillåts | Tillåts |
+| **Skärmbild i Edge med skolkontot** | Blockeras | Blockeras |
+| **Skärmbild i Edge med privat konto** | Tillåts | - |
 | **Arbetskontot finns kvar efter selektiv rensning** | Nej | |
 | **Privata data finns kvar efter selektiv rensning** | Ja | |
 
-**Problem:**Microsoft Edge** startar inte, försökt installera om, **Microsoft Edge Beta,** inget fungerar, göer en ny telefon.
+**Problem:**Microsoft Edge** startar inte, försökt installera om, **Microsoft Edge Beta,** inget fungerar, göer en ny telefon.<br>
+Jag lyckas inte få **Microsoft Edge** att fungera det startar inte, samma med **Outlook**. Har gjort samma tester med **Teams** istället.<br>
+**App selective wipe** tar mycket lång tid, vet inte om det är för att jag kör med emulator.
 
 
 
