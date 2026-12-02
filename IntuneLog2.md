@@ -742,6 +742,9 @@ Har ändrat **Set device name** till **Yes** men kan fortfarande inte ändra. Ef
 <details>
 <summary>Bilder LT 9</summary>
 
+### Skärmbild av min registreringsbegränsning och dess prioritet
+<img width="1340" height="795" alt="image" src="https://github.com/user-attachments/assets/29887cf8-4141-47c6-b713-d4cde4bde0ad" />
+
 ### Skolans certificat verkar vara utgånget
 <img width="621" height="221" alt="image" src="https://github.com/user-attachments/assets/b046b2d5-6e41-4c6f-9233-581ae78ec9d4" />
 
@@ -751,7 +754,7 @@ Har ändrat **Set device name** till **Yes** men kan fortfarande inte ändra. Ef
 
 ### Krav för Android i Intune
 
-Har skapad en Pixel 7 med emulator, kör OS Android 14.
+Har skapad en Pixel 7 med emulator, kör OS Android 14. (se Enheter)
 
 <br>
 
@@ -760,6 +763,8 @@ För att hantera Apple enheter krävs: **Apple MDM push certificate**, men det v
 Google play och Apple MDM är kopplade till skolans Tenant med två olika e-post adresser.<br>
 **Gissning:** Gällande **Apple MDM push certificate** tror jag att möjligheten att hantera Apple enheter inte längre fungerar om tiden gått ut.<br>
 Min gissning var fel, är en grace period på 30 dagar efter den gått ut: **"When the certificate expires, there's a 30-day grace period to renew it."**
+
+### Övning 2 - Android med arbetsprofil
 
 
 
