@@ -53,7 +53,7 @@
 
 - [Kursmoment 2](#kursmoment-2)
   - [LT 3](#lt-3)
-    - **[Övning 1 - Import av hårdvaru-hash](#övning-1---import-av-hårdvaru-hash)**
+    - **[Övning 1 - Import av hårdvaruhash](#övning-1---import-av-hårdvaruhash)**
     - **[Övning 2 - Autopilot från början till slut](#övning-2---autopilot-från-början-till-slut)**
     - [Enrollment Status Page](#enrollment-status-page)
     - [Vad händer under enrollment](#vad-händer-under-enrollment)
@@ -335,7 +335,7 @@ Att manuellt installera en dator är inte så farligt men om man ska börja gör
 
 </details>
 
-### Övning 1 - Import av hårdvaru-hash
+### Övning 1 - Import av hårdvaruhash
 
 Har skapat datorn W11-Autopilot01 i Hyper-V, den har samma inställningar som tidigare datorer: <br>
 #### W11-Autopilot1
