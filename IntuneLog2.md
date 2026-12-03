@@ -2,21 +2,21 @@
 
 <details>
 <summary>Senast uppdaterad</summary>
-01-12-2026 - Uppdaterat rubriker och innehållsfärtäckning
+01-12-2026 - Uppdaterat rubriker och innehållsförteckning
   
 30-11-2026 - Arbetat vidare med övningar
   
-26-11-2026 - Liten notis anmgående Autopilot reset
+26-11-2026 - Liten notis angående Autopilot reset
   
-25-11-2026 - Gjort klar det mesta i LT 7 övning 1-2
+25-11-2026 - Gjort klart det mesta i LT 7 övning 1-2
   
-23-11-2026 - Har gjort en update ring pan för företager Fjällbo Bygg AB
+23-11-2026 - Har gjort en update ring plan för företaget Fjällbo Bygg AB
   
 22-11-2026 - Lagt till update rings
   
-21-11-2026 - Skapat Autpilot profil och lagt till nya datorer, skapad baskonfiguration. 
+21-11-2026 - Skapat Autopilot-profil och lagt till nya datorer, skapat baskonfiguration. 
   
-20-11-2026 - Börjar om med uppgifterna, Intunes update rings sluta fungera och jag lyckades inte fixa det. Ändringar för uppdateringar mellan Pilot datorer och Klientdatorer fungerade, men Intune visade att datorerna inte fanns i Intune sammtidigt som Intune sa att det var konflikt mellan datorerna.<br>
+20-11-2026 - Börjar om med uppgifterna, Intunes update rings slutade fungera och jag lyckades inte fixa det. Ändringar för uppdateringar mellan pilotdatorer och klientdatorer fungerade, men Intune visade att datorerna inte fanns i Intune samtidigt som Intune sa att det var konflikt mellan datorerna.<br>
 
 </details>
 
@@ -25,15 +25,15 @@
 |Mikal Wikström|Miwi|09-11-2026|
 
 ### Enheter
-|OS|Enhets Namn|Skapad|Hypervisor namn|Kontrollpunkter|HyperV Switch|Host-dator|Notis|
+|OS|Enhetsnamn|Skapad|Hyper-Visor namn|Kontrollpunkter|Hyper-V Switch|Host-dator|Notis|
 |:---|:---|:---|:---|:---|:---|:---|:---|
 |Windows 10 Enterprise|MIWI-W11-01|20-11-2026|W11-Klient01|**Ren installation** - (20/11/2026 - 13:19:42)|Default Switch - **Före BitLocker** - (03/12/2026 - 11:53:27)|Hemma-PC|-|
 |Windows 10 Enterprise|MIWI-W11-02|20-11-2026 |W11-Klient02|**Ren Installation** - (11/20/2026 - 2:20:39 PM)|Default Switch|Skol-PC|-|
 |Windows 10 Enterprise|~~MIWI-6509~~|21-11-2026|W11-Autopilot01|**Ren installation** - (21/11/2026 - 11:00:06)<br>**Autopilot klar** - (21/11/2026 - 13:12:49)<br> **Före Office** - (24/11/2026 - 10:47:19)<br>**Före Autopilot Reset** - (25/11/2026 - 14:42:18)|Default Switch|Hemma-PC|Har genomfört **Autopilot reset**: 25/11/2026, 16:26:09 |
 |Windows 10 Enterprise|MIWI-9919|22-11-2026|W11-Autopilot02|-|Default Switch|Skol-PC|-|
 |Windows 10 Enterprise|MIWI-1013|21-11-2026|W11-Autopilot01|**Ren installation** - (21/11/2026 - 11:00:06)<br>**Autopilot klar** - (21/11/2026 - 13:12:49)<br> **Före Office** - (24/11/2026 - 10:47:19)<br>**Före Autopilot Reset** - (25/11/2026 - 14:42:18)|Default Switch|Hemma-PC|Nytt datornamn efter **Autopilot reset** av MIWI-6509|
-|Andriod 14|MIWI-Android|02-12-2026|~~MIWI-Android~~|-|-|Hemma-PC|Mirosoft Edge fungera inte med denna, testar att göra en ny|
-|Andriod 17|MIWI-Android|02-12-2026|MIWI-Pixel-10|-|-|Hemma-PC|-|
+|Android 14|MIWI-Android|02-12-2026|~~MIWI-Android~~|-|-|Hemma-PC|Microsoft Edge fungerade inte med denna, testar att göra en ny|
+|Android 17|MIWI-Android|02-12-2026|MIWI-Pixel-10|-|-|Hemma-PC|-|
 
 
 ## Innehållsförteckning
@@ -69,7 +69,7 @@
     - [Update ring kontor](#update-ring-kontor)
     - [Uppdatering datorer för byggarbetsplatser](#uppdatering-datorer-för-byggarbetsplatser)
     - [Ritmaskiner](#ritmaskiner)
-    - [Senast uppdaterings datum](#senast-uppdaterings-datum)
+    - [Senast uppdateringsdatum](#senast-uppdaterings-datum)
     - [Datorer på arbetsplats](#datorer-på-arbetsplats)
     - [Feature Update Deployment](#feature-update-deployment)
     - [Vid påverkan av verksamhet pga. uppdateringar](#vid-påverkan-av-verksamhet-pga-uppdateringar)
@@ -138,15 +138,15 @@
 ### Skärmdump av assigned roles
 <img width="801" height="288" alt="image" src="https://github.com/user-attachments/assets/5be59516-faeb-422c-b792-2f7182771fdd" />
 
-### Skärmdum från Licenses i Azure, Defender for Endpoint saknas i listan under Microsoft 365 A5.
+###Skärmdump från Licenses i Azure, Defender for Endpoint saknas i listan under Microsoft 365 A5.
 <img width="1135" height="269" alt="image" src="https://github.com/user-attachments/assets/d75c1a6f-17d0-4821-ac8b-923d11328b37" />
 
-### Bilder av TPM, SecureBoot och hostname för W11-Klient01:
+### Bilder av TPM, Secure Boot och hostname för W11-Klient01:
 <img width="476" height="508" alt="image" src="https://github.com/user-attachments/assets/2baba7d7-dde7-4aaf-9714-73a81d87df2d" />
 
 <br>
 
-### Bilder av TPM, SecureBoot och hostname för W11-Klient02: <br>
+### Bilder av TPM, Secure Boot och hostname för W11-Klient02: <br>
 <img width="657" height="706" alt="image" src="https://github.com/user-attachments/assets/dafb7605-2336-4a63-b2ef-14da8d5f3069" />
  
 <br>
@@ -155,8 +155,8 @@
 <br>
 <img width="763" height="278" alt="image" src="https://github.com/user-attachments/assets/e70bb951-a2dd-4232-b23f-d7450aa8bdf6" />
 
-### Säkerhetsinställningar i HyperV
-(Samma inställningar gäller W11-Klient01 / 02 <br>
+### Säkerhetsinställningar i Hyper-V
+(Samma inställningar gäller) W11-Klient01 / 02 <br>
 
 <img width="727" height="686" alt="image" src="https://github.com/user-attachments/assets/5a6ef62f-6144-4719-a307-71ac74800a66" />
 
@@ -173,7 +173,7 @@
  
 **Ungefär hur många Windows-enheter hanterar skolan?**
 
-66 Windows maskiner och en ensam liten Linux
+66 Windows-maskiner och en ensam liten Linux
 
 Totalt: 67 maskiner 
 
@@ -189,7 +189,7 @@ MDM authority: Microsoft Intune
 
 **Vilka plattformar finns som flikar?**
 
-Windows, Appel Mobile, macOS, Andriod, Linux.
+Windows, Apple Mobile, macOS, Android, Linux.
 
 **Hur många medlemmar har gruppen MVT-25-Intunes, och vilken roll har den fått?**
 
@@ -227,7 +227,7 @@ Kan skapa och ta bort grupper i Intune
 
  ### Övning 2 - Virtuell Windows 11-klient i Hyper-V
 
-Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgifter både på hemma datorn och skoldatorn. Båda datorerna har samma inställningar. <br>
+Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgifter både på hemmadatorn och skoldatorn. Båda datorerna har samma inställningar. <br>
 
 #### W11-Klient01
 **Datorns namn i Hyper-V:** W11-klient01<br>
@@ -285,9 +285,9 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 
 |Namn|Medlemskap|Syfte|
 |:---|:---|:---|
-|MIWI-SG-USR-Pilot|Assigned|AssignedGruppen används för uppdateringar och appar som ska testat på några få enheter innan det rullas ut till alla|
+|MIWI-SG-USR-Pilot|Assigned|Gruppen används för uppdateringar och appar som ska testas på några få enheter innan de rullas ut till alla|
 |MIWI-SG-DEV-Pilot|Assigned||
-|MIWI-SG-DEV-Windows|Dynamic|Gruppen håller datorer som börjar med Prefix: MIWI(Kan ändras till andra prefixes) viktigt för att inte blanda ihop enheter på skolans Tenant|
+|MIWI-SG-DEV-Windows|Dynamic|Gruppen håller datorer som börjar med Prefix: MIWI (Kan ändras till andra prefixes) viktigt för att inte blanda ihop enheter på skolans Tenant|
 |MIWI-SG-DEV-Autopilot|Dynamic|Gruppen håller datorer som importerats med Autopilot enrolment.|
 |MIWI-SG-USR-Micke|Dynamic|Gruppen håller min användare som finns i Tenant: Folkuniversitet.| <br>
 
@@ -297,15 +297,15 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 
 ### Reflektioner Kursmoment 1
 
-**Prefix:** MIWI används för bland annat att separera grupper från varandra och att "rules" i dynamiska grupper lägger till rätt användare och enheter. <br>
+**Prefix:** MIWI används bland annat att separera grupper från varandra och att "rules" i dynamiska grupper lägger till rätt användare och enheter. <br>
 **Lokal administratör** känns som något som borde undvikas om det inte finns ett behov, en lokal administratör har större frihet att installera program och ändra inställningar som i sin tur kan innebära en säkerhetsrisk.<br>
-Att ändra så att användare inte blir lokal administratör efter Entra join kan vara att bra: <br>
+Att ändra så att användare inte blir lokal administratör efter Entra join kan vara bra: <br>
 <img width="733" height="265" alt="image" src="https://github.com/user-attachments/assets/0885eabc-4292-478e-a2dd-8a097231c743" /> <br>
 **Problem**<br>
 Den här gången stötte jag inte på några problem, men senaste gången jag gjorde detta fick jag problem med att byta användare efter att jag hade gjort Entra join med W11-Klient01, så här löste jag det:<br>
-Efter att datorn kopplats till Intune och användare skulle loggas in fick jag problem med att byta användare. Labbadmin visades alltid vid inloggings skärmen och fanns inget alternativ att byta.<br>
-**Lösning:** **Windowstangent + R**, sök efter **secpol.msc** Gå till **Local Policies** -> **Security options** välj **Interactive logon: Don´t display last signed-in** och ändra från Disabled till Enabled. Nu visas inte senast inloggade användare efter utloggning.<br>
-**Rekommendation:** Ändra tillbaka till Disabled efter du bytt användare, annars måste användranamn skrivas in varje gång vid inlogg.<br>
+Efter att datorn kopplats till Intune och användare skulle loggas in fick jag problem med att byta användare. Labbadmin visades alltid vid inloggningsskärmen och det fanns inget alternativ att byta.<br>
+**Lösning:** **Windows-tangenten + R**, sök efter **secpol.msc** Gå till **Local Policies** -> **Security options** välj **Interactive logon: Don´t display last signed-in** och ändra från Disabled till Enabled. Nu visas inte senast inloggade användare efter utloggning.<br>
+**Rekommendation:** Ändra tillbaka till Disabled efter att du bytt användare, annars måste användarnamn skrivas in varje gång vid inloggen.<br>
 Att manuellt installera en dator är inte så farligt men om man ska börja göra det med en lokal admin på hundratals datorer kanske det är värt att tänka ut något som kan automatisera mer av installationen.
 
 <br>
@@ -338,7 +338,7 @@ Att manuellt installera en dator är inte så farligt men om man ska börja gör
 
 ### Övning 1 - Import av hårdvaru-hash
 
-Har skapad datorn W11-Autopilot01 i HyperV den har samma inställningar som tidigare datorer: <br>
+Har skapat datorn W11-Autopilot01 i Hyper-V den har samma inställningar som tidigare datorer: <br>
 #### W11-Autopilot1
 **Datorns namn i Hyper-V:** W11-Autopilot01<br>
 **OS**: Windows 10 Enterprise Evaluation<br>
@@ -364,7 +364,7 @@ Install-Script -Name Get-WindowsAutopilotInfo -Force
 
 ### Övning 2 - Autopilot från början till slut
 
-Har skapad profilen **MIWI_Autopilot** med inställningarna:<br>
+Har skapat profilen **MIWI_Autopilot** med inställningarna:<br>
 
 | **Inställningar** | **Värde** |
 |:---|:---|
@@ -400,7 +400,7 @@ Har skapad profilen **MIWI_Autopilot** med inställningarna:<br>
 <br>
 
 ### Vad händer under enrollment
-Under Enrolment Status Page såg jag ingen skillnad, ända stället där jag kunde se något var under **Windows Autopilot deployments (preview)**, där visades en lite ikon som sa: **In Process**. Se bilder.<br>
+Under Enrollment Status Page såg jag ingen skillnad, enda stället där jag kunde se något var under **Windows Autopilot deployments (preview)**, där visades en liten ikon som sa: **In Process**. Se bilder.<br>
 Allt som allt tog det 3 minuter och 44 sekunder.
 
 [↑ Back to top](#innehållsförteckning)
@@ -424,7 +424,7 @@ Allt som allt tog det 3 minuter och 44 sekunder.
 
 |Inställning|Värde|
 |:---|:---|
-|**Namn**|MIWI-Baskonfiguraiton|
+|**Namn**|MIWI-Baskonfiguration|
 |**Tilldelad grupp**|MIWI-SG-DEV-Windows|
 | **Scope tags** | Default |
 | **Interactive Logon Machine Inactivity Limit** | 900 |
@@ -432,23 +432,23 @@ Allt som allt tog det 3 minuter och 44 sekunder.
 | **Interactive Logon Message Title For Users Attempting To Log On** | Labbdator för MIWI |
 | **Page Visibility List** | hide:gaming-gamebar;gaming-gamemode |
 
-#### Upptäckter och problem(Som jag skapade på helt egenhand!)
-I **Övning 1** från **LT4** skulle vi använda kommandot:<br>
+#### Upptäckter och problem (Som jag skapade på helt egen hand!)
+I **Övning 1** från **LT 4** skulle vi använda kommandot:<br>
 ```powershell
 reg query HKLM\SOFTWARE\Microsoft\PolicyManager\current\device\LocalPoliciesSecurityOptions
 ```
-för att kolla om våra ändringar gått igenom, efter som att jag är latt orkade jag inte skriva in allt detta så jag tänkte: Jag stänger av mina två VMs, öppnar hårddisken och lägger till ett texdokument med kommandot istället. Det gick bra på W11-Klient01 men när jag skulle gör det på W11-Autopilot upptäkte jag att hårddisken var
-krypterad så det gick inte. När jag väl skulle starta W11-Klient01 fick jag felmeddelandet att min hårddisk var korrupt. Som tur var det inte så utan bara att HyperV hade tagit min **.avhdx"** fil istället för sin vanliga hårddisk så det gick att lösa enkelt.<br>
-När det väl var löst skulle jag logga in igen på W11-Klient01 men den sa att användaren inte var gilltig, dubbel kolla att användarnamnet var rätt och det var det. Hoppade in på labbadmin för att kontroller att jag datorn fortfarnde var kopplad till Intune vilket den inte var så jag fick koppla upp den igen, efter det fungera allt som vanligt.<br>
-I slutändan tjänade jag nog inten tid på detta ändå. :) <br>
-Men det verkar iallafall som att hårdisken blir krypterad när man använder autopilot(är det skolans inställningar?), och jag vet inte varför W11-Klient01 tappade kontakten med Intune när jag kopplade loss hårddisken, men det verkar inte som det var någon större fara.<br>
-Jag skapade en till Autopilot dator och la till den efter jag hade skapat vår Baskonfiguration, när jag starta den nya datorn fick jag samma Titel text som de övriga datorerna.
+för att kolla om våra ändringar gått igenom, eftersom att jag är lat orkade jag inte skriva in allt detta så jag tänkte: Jag stänger av mina två VMs, öppnar hårddisken och lägger till ett textdokument med kommandot istället. Det gick bra på W11-Klient01 men när jag skulle göra det på W11-Autopilot upptäckte jag att hårddisken var
+krypterad så det gick inte. När jag väl skulle starta W11-Klient01 fick jag felmeddelandet att min hårddisk var korrupt. Som tur var det inte så utan bara att Hyper-V hade tagit min **.avhdx"** fil istället för sin vanliga hårddisk så det gick att lösa enkelt.<br>
+När det väl var löst skulle jag logga in igen på W11-Klient01 men den sa att användaren inte var giltig, dubbelkollade att användarnamnet var rätt och det var det. Hoppade in på labbadmin för att kontrollera att datorn fortfarande var kopplad till Intune vilket den inte var så jag fick koppla upp den igen, efter det fungerade allt som vanligt.<br>
+I slutändan tjänade jag nog ingen tid på detta ändå. :) <br>
+Men det verkar iallafall som att hårddisken blir krypterad när man använder autopilot (är det skolans inställningar?), och jag vet inte varför W11-Klient01 tappade kontakten med Intune när jag kopplade loss hårddisken, men det verkar inte som det var någon större fara.<br>
+Jag skapade en till Autopilot dator och la till den efter jag hade skapat vår Baskonfiguration, när jag startade den nya datorn fick jag samma titeltext som de övriga datorerna.
 
 
 ### Övning 2 - Felsökning av profiler
 
 Har skapat en konflikt mellan två policys i Intune, MIWI-Konflik och kopplat den till MIWI-SG-DEV-Windows precis som MIWI-Baskonfiguration. Dom gör samma sak skriver ut en titel,<br>
-Min tanke var att efter som det är två policys som gör samma sak, skriver ut en titel vid inloggning, trodde jag att efter datorerna gjort en Sync med Intune att inloggningsskärmen skulle visa ett av dessa alternativ slumpartat. Men så verkar det inte vara, har loggat in flera gånger och  får samma titel varje gång trots synkronisering. <br>
+Min tanke var att eftersom det är två policys som gör samma sak, skriver ut en titel vid inloggning, trodde jag att efter datorerna gjort en Sync med Intune att inloggningsskärmen skulle visa ett av dessa alternativ slumpartat. Men så verkar det inte vara, har loggat in flera gånger och  får samma titel varje gång trots synkronisering. <br>
 **Min gissning:** Intune känner av att det är en konflikt mellan två policys och tillåter inte ändringen att gå igenom. 
 Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den är i konflikt med en annan policy som gör precis samma sak, finns ingen orsak till att ha två som gör samma.
 
@@ -468,10 +468,10 @@ Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den ä
 ### Update ring inställningar MIWI-Ring-Pilot
 <img width="823" height="996" alt="image" src="https://github.com/user-attachments/assets/99c8cae3-c254-4aa2-9896-05414e2a3340" />
 
-### Updatering inställningar MIWI-Ring-Produktion
+### Updateringsinställningar MIWI-Ring-Produktion
 <img width="843" height="1134" alt="image" src="https://github.com/user-attachments/assets/8e8ed7a6-844d-4747-b623-017c19639c37" />
 
-### Configuration update på båda datorer
+### Configuration update på båda datorerna
 <img width="2088" height="892" alt="image" src="https://github.com/user-attachments/assets/7fd35f2a-351e-47fe-9c2e-56be1d54b8d1" />
 
 ### Feature update ploicy
@@ -488,24 +488,24 @@ Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den ä
 
 |Update ring|Quality update deferral|Feature update deferral|Update release|Deadline for feature updates|Deadline for quality updates|Grace period|
 |:---|:---|:---|:---|:---|:---|:---|
-|Pilot|0|0|8 December|2|2|1|
-|Produktion|7|0|8 December|7|3|2|
+|Pilot|0|0|8 december|2|2|1|
+|Produktion|7|0|8 december|7|3|2|
 
 #### MIWI-Ring-Pilot
-Datorer som tillhör MIWI-Ring-Pilot får både Quality och Feature updates samma dag som Microsoft släpper dem alltså 8 December, sista uppdateringsdag för dessa datorer är 10 december. Potentiellt sista dag för omstart är 11 December beroende på när uppdatering sker.
+Datorer som tillhör MIWI-Ring-Pilot får både Quality och Feature updates samma dag som Microsoft släpper dem alltså 8 december, sista uppdateringsdag för dessa datorer är 10 december. Potentiellt sista dag för omstartt är 11 december beroende på när uppdatering sker.
 <br>
 #### MIWI-Ring-Produktion
-Datorer som tillhör denna update ring får quality updates 7 dagar efter Microsoft släpper dem, alltså 15 december, sista dag för att uppdatera dessa uppdateringar är 18 December, och sista potentiella dag för omstar 20 December.<br>
-Feature updates når dessa datorer samma dag som Microsoft släpper dem 8 December, sista dag för att updatera Feature update är 15 December med potentiellt sista omstart den 17 December.
+Datorer som tillhör denna update ring får quality updates 7 dagar efter Microsoft släpper dem, alltså 15 december, sista dag för att uppdatera dessa uppdateringar är 18 december, och sista potentiella dag för omstart 20 december.<br>
+Feature updates når dessa datorer samma dag som Microsoft släpper dem 8 december, sista dag för att uppdatera Feature update är 15 december med potentiell sista omstartt den 17 december.
 <br>
 #### Updatering vid avstängd dator
-Det beror på om datorn är i Sleep mode eller Hibernate. Är dator i Hibernate mode, alltså avstängd, då sker inga uppdateringar, men om datorn har ACPI Time eller Alarm Device (TAD) kan den antingen ställa ett "larm" för att starta datorn en viss tidpunkt "Alarm Device TAD" eller använda ACPI Time för att fördröja att datorn går i Hibernate om det finns en uppdatering tillägnlig.<br>
-Är datorn i sleep mode, tex Sleep mode (S1 or S0 Low Power Idle or Modern Standby), tar den fortfarnde emot uppdateringar.<br>
+Det beror på om datorn är i Sleep mode eller Hibernate. Är datorn i Hibernate mode, alltså avstängd, då sker inga uppdateringar, men om datorn har ACPI Time eller Alarm Device (TAD) kan den antingen ställa ett "larm" för att starta datorn en viss tidpunkt "Alarm Device TAD" eller använda ACPI Time för att fördröja att datorn går i Hibernate om det finns en uppdatering tillgänglig.<br>
+Är datorn i sleep mode, tex Sleep mode (S1 or S0 Low Power Idle or Modern Standby), tar den fortfarande emot uppdateringar.<br>
 Källa: https://learn.microsoft.com/en-us/windows/deployment/update/update-policies#device-activity-policies
 
 ### Övning 2 - Funktionsuppdatering och uppdateringsplan
 
-|Grupp|Datorer antal|Quality update deferraly|Deadline for qualit|Feature update deferral|Deadline for feature|Grace|
+|Grupp|Datorer antal|Quality update deferral|Deadline for quality update|Feature update deferral|Deadline for feature update|Grace|
 |:---|:---|:---|:---|:---|:---|:--|
 |Pilot|10|0|1|0|1|1|
 |Kontor01|35|3|2|7|7|3|
@@ -514,19 +514,19 @@ Källa: https://learn.microsoft.com/en-us/windows/deployment/update/update-polic
 |Ritmaskiner|10|7|2|9|7|3|
 
 ### Update ring kontor
-Jag har delat upp kontorsdatorerna i 3 grupper, Kontor01, Kontor02 och Pilot. När updateringar kommer får pilotgruppen den först för att testa och se om det uppstår några problem. Uppdateringar för Kontor01 och Kontor02 rullas ut något senare med några dagars mellanrum för att minska risken att alla datorer slås ut om uppdateringen medför sig något allvarligt fel.
-### Uppdatering datorer för byggarbetsplatser
-Dessa datorer har fått en egen grupp utifall ändringar måste göras för dessa datorer som inte ska påverka kontorsdatorerna, då dessa är utan för kontoret och inte är lika skyddade som datorerna på kontoret.
+Jag har delat upp kontorsdatorerna i 3 grupper, Kontor01, Kontor02 och Pilot. När uppdateringar kommer får pilotgruppen den först för att testa och se om det uppstår några problem. Uppdateringar för Kontor01 och Kontor02 rullas ut något senare med några dagars mellanrum för att minska risken att alla datorer slås ut om uppdateringen medför sig något allvarligt fel.
+### Uppdatering av datorer för byggarbetsplatser
+Dessa datorer har fått en egen grupp utifall ändringar måste göras för dessa datorer som inte ska påverka kontorsdatorerna, då dessa är utanför kontoret och inte är lika skyddade som datorerna på kontoret.
 ### Ritmaskiner
 Dessa har fått en fördröjd uppdatering jämfört med övriga datorer då de är viktiga för verksamheten. Att ge dem uppdateringar sist minskar risken för att buggar har gått oupptäckta. Dessa bör få lite längre **Active** tid också,  1 extra timme före arbetstid och 1 timme extra efter arbetstid.
-### Senast uppdaterings datum
-Om uppdateringen rullas ut 8 December ska alla datorer vara uppdaterade senast 24 December och vara omstartade senast den 27 December.
+### Senast uppdateringsdatum
+Om uppdateringen rullas ut 8 december ska alla datorer vara uppdaterade senast 24 december och vara omstarttade senast den 27 december.
 ### Datorer på arbetsplats
-Fjällbo Bygg AB bör ta fram en plan för att datorer som används på byggarbetsplatser måste startas en gång i veckan och låta datorn uppdateras om det finns nya uppdateringar.(Förutsatt att internet finns.)
+Fjällbo Bygg AB bör ta fram en plan för att datorer som används på byggarbetsplatser måste startas en gång i veckan och låta datorn uppdateras om det finns nya uppdateringar. (Förutsatt att internet finns.)
 ### Feature Update Deployment
-Jag hade skapat tre Feature Update Deployments för Fjällbo Bygg AB, en till Pilotgruppen, en till Kontor01 och en till övriga grubber. Detta för att stegvis kunna rulla ut uppdateringar. Datorerna kan sättas till 25H2 och sedan kan Pilotgruppen testa 26H2 för att senare rulla ut uppdateringarna stegvis.
+Jag hade skapat tre Feature Update Deployments för Fjällbo Bygg AB, en till Pilotgruppen, en till Kontor01 och en till övriga grupper. Detta för att stegvis kunna rulla ut uppdateringar. Datorerna kan sättas till 25H2 och sedan kan Pilotgruppen testa 26H2 för att senare rulla ut uppdateringarna stegvis.
 ### Vid påverkan av verksamhet pga. uppdateringar
-Beroende på när felet upptäcks finns det olika åtgärder. Upptäcker Pilotgruppen felet finns det möjlighet att **Pausa** uppdateringar för övringa datorer i 35 dagar.<br>
+Beroende på när felet upptäcks finns det olika åtgärder. Upptäcker Pilotgruppen felet finns det möjlighet att **Pausa** uppdateringar för övriga datorer i 35 dagar.<br>
 **Paus** fungerar inte om en dator redan installerat uppdateringen. Har en uppdatering installerats och datorn startats om finns möjligheten i Intune att välja **Uninstall**
 detta tar bort den senaste uppdateringen.
 
@@ -644,7 +644,7 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 
 <img width="2468" height="386" alt="image" src="https://github.com/user-attachments/assets/41d364e8-d844-4581-8afd-1fe883c5145d" />
 
-### Updaterad Excel
+### Uppdaterad Excel
 <img width="2505" height="299" alt="image" src="https://github.com/user-attachments/assets/e8981f1f-ebe0-4f92-8827-d7e02b1dbd5e" />
 
 ### Autopilot Complete
@@ -675,7 +675,7 @@ Hitta det under **Secure** och sedan valde jag **Run quick malware scan** hittad
 ### Autopilot reset
 Tog några förök innan **reset** fungerade, fick några **device action status:** failed, fick även lov att göra en rollbak på **MIWI-Autopilot01** innan jag fick det att fungera.<br>
 Orsak okänd, fick bara informatione: **Failed.** >br>
-Inga filer fanns kvar, appar tex. **Word** och **MIWI-Baskonfiguration** blev installerat igen efter omstart.<br>
+Inga filer fanns kvar, appar tex. **Word** och **MIWI-Baskonfiguration** blev installerat igen efter omstartt.<br>
 Fick en HTLM-rapport att appar avinstallerats under **resetting:** <br>
 <img width="961" height="449" alt="image" src="https://github.com/user-attachments/assets/92a0139d-6c7b-4aec-a501-e820412f9240" />
 
