@@ -27,7 +27,7 @@
 ### Enheter
 |OS|Enhets Namn|Skapad|Hypervisor namn|Kontrollpunkter|HyperV Switch|Host-dator|Notis|
 |:---|:---|:---|:---|:---|:---|:---|:---|
-|Windows 10 Enterprise|MIWI-W11-01|20-11-2026|W11-Klient01|**Ren installation** - (20/11/2026 - 13:19:42)|Default Switch|Hemma-PC|-|
+|Windows 10 Enterprise|MIWI-W11-01|20-11-2026|W11-Klient01|**Ren installation** - (20/11/2026 - 13:19:42)|Default Switch - **Före BitLocker** - (03/12/2026 - 11:53:27)|Hemma-PC|-|
 |Windows 10 Enterprise|MIWI-W11-02|20-11-2026 |W11-Klient02|**Ren Installation** - (11/20/2026 - 2:20:39 PM)|Default Switch|Skol-PC|-|
 |Windows 10 Enterprise|~~MIWI-6509~~|21-11-2026|W11-Autopilot01|**Ren installation** - (21/11/2026 - 11:00:06)<br>**Autopilot klar** - (21/11/2026 - 13:12:49)<br> **Före Office** - (24/11/2026 - 10:47:19)<br>**Före Autopilot Reset** - (25/11/2026 - 14:42:18)|Default Switch|Hemma-PC|Har genomfört **Autopilot reset**: 25/11/2026, 16:26:09 |
 |Windows 10 Enterprise|MIWI-9919|22-11-2026|W11-Autopilot02|-|Default Switch|Skol-PC|-|
@@ -764,12 +764,22 @@ Har ändrat **Set device name** till **Yes** men kan fortfarande inte ändra. Ef
 ### Försök att ta screenshot
 <img width="512" height="1028" alt="image" src="https://github.com/user-attachments/assets/fc515b4e-ae41-4078-96a1-f5563cfc6601" />
 
-
-
-
 </details>
 
 ### Övning 1: Förberedelser för mobila plattformar
+
+### Enrollment restrictions
+
+Har skapat **enrollment restriction** som följer tabbelen nedan.
+
+| Typ | Platform | Personally owned |
+|:---|:---|:---|
+| **Android Enterprise (work profile)** | Allow | Allow |
+| **Android device administrator** | Block | Block |
+
+|Namn | Platform | 
+|:---|:---|
+|MIWI-Adroid|Android|
 
 ### Krav för Android i Intune
 
@@ -797,9 +807,17 @@ Upptäckte det genom att jag inte fick något krav på **Pin** i Company Portal.
 Screenshots är blockerade av admin står det: **"Disabled by your admin"**. (se Bilder LT 10)<br>
 Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** sida till **To Do List.** 
 
-# Kursmoment 5
+# Kursmoment 6
 
 ## LT 11
+
+<details>
+<summary>Bilder LT 12</summary>
+
+### Felet jag får när jag frökser logga in, min VPN är inte problemet har testat att stänga av den
+<img width="385" height="821" alt="image" src="https://github.com/user-attachments/assets/abcc8f60-9e01-445c-b8f6-59144654b585" />
+
+</details>
 
 ### Övning 1 - App protection policies
 
@@ -822,9 +840,44 @@ Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** 
 | **Arbetskontot finns kvar efter selektiv rensning** | Nej | |
 | **Privata data finns kvar efter selektiv rensning** | Ja | |
 
-**Problem:**Microsoft Edge** startar inte, försökt installera om, **Microsoft Edge Beta,** inget fungerar, göer en ny telefon.<br>
+**Problem:** Microsoft Edge** startar inte, försökt installera om, **Microsoft Edge Beta,** inget fungerar, göer en ny telefon.<br>
 Jag lyckas inte få **Microsoft Edge** att fungera det startar inte, samma med **Outlook**. Har gjort samma tester med **Teams** istället.<br>
-**App selective wipe** tar mycket lång tid, vet inte om det är för att jag kör med emulator. Sitter fortfarande fast i **pending**, gör ett nytt förösk imorgon med en riktigt mobiltelefon.
+**App selective wipe** tar mycket lång tid, vet inte om det är för att jag kör med emulator. Sitter fortfarande fast i **pending** två timmar senare, gör ett nytt förösk imorgon med en riktigt mobiltelefon.<br>
+Nästa morgon fortfarande **pending.**
+
+### Test med personlig telefon
+
+Jag har installerat Company Portal på min personliga telefon, appen frågade inte automatiskt om att skapa en arbetsprofil, jag fick starta det på egen hand. Uppe i högra hörnet på appen fanns ett **!**, jag klicka där och kunde starta bygget arbetsprofilen.<br>
+**Problem:** när jag skulle skapa min arbetsprofil fick jag felet: Du har för många enheter registrerade. Jag trodde att dom försvann när man använde **Delete** under **All devices** men tydligen ligger dom kvar under användaren.<br>
+För att ta bort enhet för att påverka **Limit restriction** gå till **All users** -> din användare -> **Devices** och ta sedan borde en enheter som du inte använder längre.<br>
+Jag vet inte vad som är fel, jag kan inte logga in med min skolkonto i Edge, jag får fel 328.<br>
+Kan logga in med skolkonto om jag går till: **https://myaccount.microsoft.com** men jag kommer inte längre sen, kan kopiera text från denna sida när jag är inloggad med skolkonto.<br>
+**office.com** leder mig bara till en nedladdnings sida, kan inte öppna **office** via Edge verkar det som.<br>
+
+<br>
+
+Har jobbad med detta i två dagar nu och jag lyckas inte hitta en lösning. Testat 3 olika telefoner med emulator ingen startar **Edge** andra webbläsare fungerar utan problem. Min personliga telefon fungerar **Edge** på, men jag kan inte logga in med skolkonto, privata konton fungerar utan problem.<br>
+Inväntar nästa lektion.
+
+## LT 12
+
+<details>
+<summary>Bilder LT 12</summary>
+
+</details>
+
+###  Övning 1 - Efterlevnadsprincip för Windows
+
+### Configuration
+
+Har skapat:
+
+|Typ |Namn |
+|:---|:---|
+|**Notifications** |MIWI-Efterlevnad-Mejl |
+|**Compliance policy**|MIWI-Efterlevnad-Windows|
+
+
 
 
 
