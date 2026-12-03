@@ -829,6 +829,8 @@ Upptäckte det genom att jag inte fick något krav på **PIN-kod** i Company Por
 Screenshots är blockerade av admin står det: **"Disabled by your admin"**. (se Bilder LT 10)<br>
 Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** sida till **To Do List.** 
 
+[↑ Back to top](#innehållsförteckning)
+
 # Kursmoment 6
 
 ## LT 11
