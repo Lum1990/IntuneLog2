@@ -48,12 +48,12 @@
   - [LT 2](#lt-2)
     - **[Övning 1 - Gruppstruktur för labbmiljön](#övning-1---gruppstruktur-för-labbmiljön)**
     - [Gruppstruktur Labbmiljö](#gruppstruktur-labbmiljö)
-    - **[Övning 2 - Entra join och automatisk registrering](#övning-2-entra-join-och-automatisk-registrering)**
+    - **[Övning 2: Entra join och automatisk registrering](#övning-2-entra-join-och-automatisk-registrering)**
     - [Reflektioner Kursmoment 1](#reflektioner-kursmoment-1)
 
 - [Kursmoment 2](#kursmoment-2)
   - [LT 3](#lt-3)
-    - **[Övning 1 - Import av hårdvaruhash](#övning-1---import-av-hårdvaruhash)**
+    - **[Övning 1 - Import av hårdvaru-hash](#övning-1---import-av-hårdvaru-hash)**
     - **[Övning 2 - Autopilot från början till slut](#övning-2---autopilot-från-början-till-slut)**
     - [Enrollment Status Page](#enrollment-status-page)
     - [Vad händer under enrollment](#vad-händer-under-enrollment)
@@ -67,9 +67,9 @@
     - [Uträkning för update rings](#uträkning-för-update-rings)
     - **[Övning 2 - Funktionsuppdatering och uppdateringsplan](#övning-2---funktionsuppdatering-och-uppdateringsplan)**
     - [Update ring kontor](#update-ring-kontor)
-    - [Uppdatering datorer för byggarbetsplatser](#uppdatering-datorer-för-byggarbetsplatser)
+    - [Uppdatering av datorer för byggarbetsplatser](#uppdatering-av-datorer-för-byggarbetsplatser)
     - [Ritmaskiner](#ritmaskiner)
-    - [Senast uppdateringsdatum](#senast-uppdaterings-datum)
+    - [Senast uppdateringsdatum](#senast-uppdateringsdatum)
     - [Datorer på arbetsplats](#datorer-på-arbetsplats)
     - [Feature Update Deployment](#feature-update-deployment)
     - [Vid påverkan av verksamhet pga. uppdateringar](#vid-påverkan-av-verksamhet-pga-uppdateringar)
@@ -101,7 +101,7 @@
     - **[Övning 2 - Verifiering av behörigheter](#övning-2---verifiering-av-behörigheter)**
     - [Behörighetsmatris](#behörighetsmatris)
   - [LT 10](#lt-10)
-    - **[Övning 1 - Förberedelser för mobila plattformar](#övning-1-förberedelser-för-mobila-plattformar)**
+    - **[Övning 1: Förberedelser för mobila plattformar](#övning-1-förberedelser-för-mobila-plattformar)**
     - [Enrollment restrictions](#enrollment-restrictions)
     - [Krav för Android i Intune](#krav-för-android-i-intune)
     - **[Övning 2 - Android med arbetsprofil](#övning-2---android-med-arbetsprofil)**
@@ -122,7 +122,6 @@
     - [Din egen princip - Fjällbo Bygg AB](#din-egen-princip---fjällbo-bygg-ab)
 
 ---
-
 # Kursmoment 1
 
 ## LT 1
