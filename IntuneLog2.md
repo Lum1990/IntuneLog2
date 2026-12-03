@@ -102,10 +102,27 @@
     - [Behörighetsmatris](#behörighetsmatris)
   - [LT 10](#lt-10)
     - **[Övning 1 - Förberedelser för mobila plattformar](#övning-1-förberedelser-för-mobila-plattformar)**
+    - [Enrollment restrictions](#enrollment-restrictions)
     - [Krav för Android i Intune](#krav-för-android-i-intune)
     - **[Övning 2 - Android med arbetsprofil](#övning-2---android-med-arbetsprofil)**
+    - [Val av enhet för övning](#val-av-enhet-för-övning)
+
+- [Kursmoment 6](#kursmoment-6)
+  - [LT 11](#lt-11)
+    - **[Övning 1 - App protection policies](#övning-1---app-protection-policies)**
+    - [Skillnader mellan Android och iOS](#skillnader-mellan-android-och-ios)
+    - **[Övning 2 - Test av dataskydd och selektiv rensning](#övning-2---test-av-dataskydd-och-selektiv-rensning)**
+    - [Testprotokoll](#testprotokoll)
+    - [Test med personlig telefon](#test-med-personlig-telefon)
+  - [LT 12](#lt-12)
+    - **[Övning 1 - Efterlevnadsprincip för Windows](#övning-1---efterlevnadsprincip-för-windows)**
+    - [Configuration](#configuration)
+    - **[Övning 2 - Conditional Access](#övning-2---conditional-access)**
+    - [Test av efterlevnadsprincip](#test-av-efterlevnadsprincip)
+    - [Din egen princip - Fjällbo Bygg AB](#din-egen-princip---fjällbo-bygg-ab)
 
 ---
+
 # Kursmoment 1
 
 ## LT 1
@@ -812,7 +829,7 @@ Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** 
 ## LT 11
 
 <details>
-<summary>Bilder LT 12</summary>
+<summary>Bilder LT 11</summary>
 
 ### Felet jag får när jag frökser logga in, min VPN är inte problemet har testat att stänga av den
 <img width="385" height="821" alt="image" src="https://github.com/user-attachments/assets/abcc8f60-9e01-445c-b8f6-59144654b585" />
