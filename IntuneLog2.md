@@ -559,18 +559,18 @@ detta tar bort den senaste uppdateringen.
 
 </details>
 
-Har laddat ner Microsofts paketeringsverktyg och laddat up 7-Zip 24.09 och 7-Zip 25.01 mot Intune. <br>
+Har laddat ner Microsofts paketeringsverktyg och laddat upp 7-Zip 24.09 och 7-Zip 25.01 mot Intune. <br>
 Skapat App profilerna **MIWI-7-Zip_24.09** och **MIWI-7-Zip_25.01**. <br>
-MIWI-W11 och MIWI-6509 är fått installationen.<br
+MIWI-W11 och MIWI-6509 har fått installationen.<br>
 7-Zip 25.01 har blivit installerat på MIWI-W11 men det verkar vara en fördröjning på Intune för att kunna se det.<br>
-Har lagt till våra **Required** och **Available for enrolled devices** appar, det fungerar utan problem. **Uninstall** Fungerar också.
+Har lagt till våra **Required** och **Available for enrolled devices** appar, det fungerar utan problem. **Uninstall** fungerar också.
 
 ### Övning 2 - Självbetjäning via Företagsportalen
 
-**Requierd:** Dessa appar installeras automatisk så länge datorn är enrolled <br>
+**Required:** Dessa appar installeras automatiskt så länge datorn är enrolled <br>
 **Available for enrolled devices:** Det är valfritt för användaren att installera apparna som finns i **Company Portal**<br>
-**Problem:** Jag missade att **Whiteboard**, **To Do** och **Power Toys** inte skulle ha grupper tillagda i Requierd alternativet, så dom installerades automatiskt. Jag ändrade det och då fick jag lov att avinstallera apparna manuellt för att de skulle försvinna. Det tog lite tid innan ändringen i Intune slog igenom, efter jag starta om ena datorn insatllerades apparna igen.<br>
-Senare i uppgiften såg jag att vi skulle avinstallera ett program ockås, men nu vet jag till nästa gång.
+**Problem:** Jag missade att **Whiteboard**, **To Do** och **Power Toys** inte skulle ha grupper tillagda i Required alternativet, så dom installerades automatiskt. Jag ändrade det och då fick jag lov att avinstallera apparna manuellt för att de skulle försvinna. Det tog lite tid innan ändringen i Intune slog igenom, efter jag startade om ena datorn installerades apparna igen.<br>
+Senare i uppgiften såg jag att vi skulle avinstallera ett program också, men nu vet jag till nästa gång.
 **Verklig situation:** Jag hade varit noga med att få till en bra gruppstruktur så att rätt användare får tillgång till rätt appar. Det förenklar arbetet för IT-personalen och dom slipper installera specefika appar på varje dator, effektivare att låta nödvändiga appar installeras automatiskt och sedan skapa en Company Portal med appar som de anställda får välja fritt bland.
 
 <br>
@@ -607,7 +607,7 @@ component="AppWorkload" context="" type="1" thread="4" file="">"
 
 **Rules format:** Manually configure detection rules<br>
 **Detection rules:** MSI {23170F69-40C1-2702-2501-000001000000}<br>
-Vi har valt att manuellt välja vad våra detection rule ska leta efter, den kollar efter vår apps MSI-kod (för 7-Zip 25.01 {23170F69-40C1-2702-2501-000001000000}). <br>
+Vi har valt att manuellt välja vad vår detection rule ska leta efter, den kollar efter vår apps MSI-kod (för 7-Zip 25.01 {23170F69-40C1-2702-2501-000001000000}). <br>
 Detta är en unik kod för 7-Zip 25.01. <br>
 **Exempel:** Intune upptäcker en ny dator i en Grupp och denna Grupp är tilldelad en app som är Required, Intune Management Extension hämtar installationsinstruktionerna från Intune, använder Detection Rule och kollar om tex. {23170F69-40C1-2702-2501-000001000000} finns installerad, gör den inte det installerar Intune Management Extension appen. 
 
@@ -616,8 +616,8 @@ Detta är en unik kod för 7-Zip 25.01. <br>
 Vår Supersedence är satt till att uppdatera 7-Zip 24.09 till  7-Zip 25.01 och avinstallera 7-Zip 24.09.
 
 ### Bryt identifiering med flit
-Jag lycaks inte med detta, har uppdaterat Detection Rules men ingen händer, har väntat i timmar på att Intune ska uppdatera men det gör det inte.<br>
-Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på nästa lektionstillfälle.
+Jag lyckas inte med detta, har uppdaterat Detection Rules men inget händer, har väntat i timmar på att Intune ska uppdatera men det gör det inte.<br>
+Loggen visar inget, vet inte hur jag ska gå vidare. Skippar och frågar på nästa lektionstillfälle.
 <img width="2365" height="440" alt="image" src="https://github.com/user-attachments/assets/958e7248-1755-42e2-996f-bfdff84ce3fd" /> <br>
 <img width="615" height="458" alt="image" src="https://github.com/user-attachments/assets/d6efa152-5721-416f-b1e7-8c609cbdf1d8" />
 
@@ -658,25 +658,25 @@ Loggen vistar inget, vet inte hur jag ska gå vidare. Skippar och frågar på n�
 |:---|:---|:---|:---|
 |**Sync**|Datorn uppdaterad sin senaste Sync tid|Får upp en panel som heter sync status, men den fryser vid ca 40%|Datorn uppdaterade sin senaste sync på några sekunder. Intune låser sig|
 |**Restart**|Får en upp ett fönster som säger att en Administrator har begärt en reboot|Device action status uppdateras med **Action: Restart**<br> **Request Status: Completed** |Tog några sekunder|
-|**Collect diagnostics**|Såg inte att något händer med datorn, fick lov att starta om den för att diagnosen skulle gå igenom|Fick en fil jag kunnde ladda ner från **Device diagnostics.** Verkar innehålla samma information som Intune Management Extension och mer där till|Ca 1 minut|
+|**Collect diagnostics**|Såg inte att något händer med datorn, fick lov att starta om den för att diagnosen skulle gå igenom|Fick en fil jag kunde ladda ner från **Device diagnostics.** Verkar innehålla samma information som Intune Management Extension och mer därtill|Ca 1 minut|
 |**Quick scan**|Jag har inte tillgång till denna meny, saknar rättigheter|Uppdatering i **Device action status** att **Quick scan** är klar|Ca 1 minut|
-|**Autopilot Reset**|Fick ett medelande att jag är påväg att loggas ut. Startar med OOBE, fick även lov att lägga till Pin kod. Word och Company Portal är redan installerat, inga tidigare sparede filer finns kvar.|**Device action status: Autopilot reset Active.** Efter några försök gick det igenom|1 timme ca|
+|**Autopilot Reset**|Fick ett meddelande att jag är på väg att loggas ut. Startar med OOBE, fick även lov att lägga till PIN-kod. Word och Company Portal är redan installerat, inga tidigare sparade filer finns kvar.|**Device action status: Autopilot reset Active.** Efter några försök gick det igenom|1 timme ca|
 
 <br>
 
 ### Övning 2 - Enhetsåtgärder i praktiken
 
 ### Collect diagnostics
-Hade lite problem med att får det att fungera, fastnade på **pending** efter några omstarter av datorn gick det igenom.
+Hade lite problem med att få det att fungera, fastnade på **pending** efter några omstarter av datorn gick det igenom.
 
 ### Quick scan
-Hitta det under **Secure** och sedan valde jag **Run quick malware scan** hittade inte det som fanns i beskrivningen.
+Hittade det under **Secure** och sedan valde jag **Run quick malware scan** hittade inte det som fanns i beskrivningen.
 
 ### Autopilot reset
-Tog några förök innan **reset** fungerade, fick några **device action status:** failed, fick även lov att göra en rollbak på **MIWI-Autopilot01** innan jag fick det att fungera.<br>
-Orsak okänd, fick bara informatione: **Failed.** >br>
+Tog några försök innan **reset** fungerade, fick några **device action status:** failed, fick även lov att göra en rollback på **MIWI-Autopilot01** innan jag fick det att fungera.<br>
+Orsak okänd, fick bara informatione: **Failed.** <br>
 Inga filer fanns kvar, appar tex. **Word** och **MIWI-Baskonfiguration** blev installerat igen efter omstartt.<br>
-Fick en HTLM-rapport att appar avinstallerats under **resetting:** <br>
+Fick en HTML-rapport att appar avinstallerats under **resetting:** <br>
 <img width="961" height="449" alt="image" src="https://github.com/user-attachments/assets/92a0139d-6c7b-4aec-a501-e820412f9240" />
 
   
@@ -769,7 +769,7 @@ Har ändrat **Set device name** till **Yes** men kan fortfarande inte ändra. Ef
 ### Skärmbild av min registreringsbegränsning och dess prioritet
 <img width="1340" height="795" alt="image" src="https://github.com/user-attachments/assets/29887cf8-4141-47c6-b713-d4cde4bde0ad" />
 
-### Skolans certificat verkar vara utgånget
+### Skolans certifikat verkar vara utgånget
 <img width="621" height="221" alt="image" src="https://github.com/user-attachments/assets/b046b2d5-6e41-4c6f-9233-581ae78ec9d4" />
 
 ### Arbetsprofil på min Pixel 7
@@ -787,7 +787,7 @@ Har ändrat **Set device name** till **Yes** men kan fortfarande inte ändra. Ef
 
 ### Enrollment restrictions
 
-Har skapat **enrollment restriction** som följer tabbelen nedan.
+Har skapat **enrollment restriction** som följer tabellen nedan.
 
 | Typ | Platform | Personally owned |
 |:---|:---|:---|
@@ -796,31 +796,31 @@ Har skapat **enrollment restriction** som följer tabbelen nedan.
 
 |Namn | Platform | 
 |:---|:---|
-|MIWI-Adroid|Android|
+|MIWI-Android|Android|
 
 ### Krav för Android i Intune
 
-Har skapad en Pixel 7 med emulator, kör OS Android 14. (se [Enheter](#enheter))
+Har skapat en Pixel 7 med emulator, kör OS Android 14. (se [Enheter](#enheter))
 
 <br>
 
 Intune måste vara kopplad till **Google Play account**. Folkuniversitetets tenant är kopplad till Google.<br> 
-För att hantera Apple enheter krävs: **Apple MDM push certificate**, men det verkar som skolans har gått ut. (se Bilder LT10)<br>
-Google play och Apple MDM är kopplade till skolans Tenant med två olika e-post adresser.<br>
-**Gissning:** Gällande **Apple MDM push certificate** tror jag att möjligheten att hantera Apple enheter inte längre fungerar om tiden gått ut.<br>
-Min gissning var fel, är en grace period på 30 dagar efter den gått ut: **"When the certificate expires, there's a 30-day grace period to renew it."**
+För att hantera Apple-enheter krävs: **Apple MDM push certificate**, men det verkar som skolans har gått ut. (se Bilder LT10)<br>
+Google play och Apple MDM är kopplade till skolans Tenant med två olika e-postadresser.<br>
+**Gissning:** Gällande **Apple MDM push certificate** tror jag att möjligheten att hantera Apple-enheter inte längre fungerar om tiden har gått ut.<br>
+Min gissning var fel, det är en grace period på 30 dagar efter den gått ut: **"When the certificate expires, there's a 30-day grace period to renew it."**
 
 ### Övning 2 - Android med arbetsprofil
 
 ### Val av enhet för övning
 Använder emulator ~~Pixel 7~~ Pixel 10 med ~~Android 14~~ OS Android 17.<br>
 **Ownership:** Personal<br>
-**Discoverd apps** Tomt(Iallafall direkt efter att mobilen blivit enrolled)
+**Discovered apps** Tomt(Iallafall direkt efter att mobilen blivit enrolled)
 
 <br>
 
-**Problem:** Fick error för min configuration. Jag råkade ställa in **Password** inställningarna för **Android 11 and earlier** ändra det till senare versioner och då gick det.<br>
-Upptäckte det genom att jag inte fick något krav på **Pin** i Company Portal.<br>
+**Problem:** Fick error för min configuration. Jag råkade ställa in **Password** inställningarna för **Android 11 and earlier** ändrade det till senare versioner och då gick det.<br>
+Upptäckte det genom att jag inte fick något krav på **PIN-kod** i Company Portal.<br>
 Screenshots är blockerade av admin står det: **"Disabled by your admin"**. (se Bilder LT 10)<br>
 Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** sida till **To Do List.** 
 
@@ -831,7 +831,7 @@ Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** 
 <details>
 <summary>Bilder LT 11</summary>
 
-### Felet jag får när jag frökser logga in, min VPN är inte problemet har testat att stänga av den
+### Felet jag får när jag försöker logga in, min VPN är inte problemet har testat att stänga av den
 <img width="385" height="821" alt="image" src="https://github.com/user-attachments/assets/abcc8f60-9e01-445c-b8f6-59144654b585" />
 
 </details>
@@ -841,7 +841,7 @@ Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** 
 ### Skillnader mellan Android och iOS
 
 **Android** har **Screen capture and Google Assistant** det saknar **iOS**.<br>
-**Android** använder lite andra namn tex: **Biometrics** medans **iOS** använder **Touch ID** eller **Face ID.**
+**Android** använder lite andra namn tex: **Biometrics** medan **iOS** använder **Touch ID** eller **Face ID.**
 
 ### Övning 2 - Test av dataskydd och selektiv rensning
 
@@ -857,23 +857,23 @@ Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** 
 | **Arbetskontot finns kvar efter selektiv rensning** | Nej | |
 | **Privata data finns kvar efter selektiv rensning** | Ja | |
 
-**Problem:** Microsoft Edge** startar inte, försökt installera om, **Microsoft Edge Beta,** inget fungerar, göer en ny telefon.<br>
+**Problem: Microsoft Edge** startar inte, försökt installera om, **Microsoft Edge Beta,** inget fungerar, gör en ny telefon.<br>
 Jag lyckas inte få **Microsoft Edge** att fungera det startar inte, samma med **Outlook**. Har gjort samma tester med **Teams** istället.<br>
-**App selective wipe** tar mycket lång tid, vet inte om det är för att jag kör med emulator. Sitter fortfarande fast i **pending** två timmar senare, gör ett nytt förösk imorgon med en riktigt mobiltelefon.<br>
+**App selective wipe** tar mycket lång tid, vet inte om det är för att jag kör med emulator. Sitter fortfarande fast i **pending** två timmar senare, gör ett nytt försök imorgon med en riktig mobiltelefon.<br>
 Nästa morgon fortfarande **pending.**
 
 ### Test med personlig telefon
 
-Jag har installerat Company Portal på min personliga telefon, appen frågade inte automatiskt om att skapa en arbetsprofil, jag fick starta det på egen hand. Uppe i högra hörnet på appen fanns ett **!**, jag klicka där och kunde starta bygget arbetsprofilen.<br>
-**Problem:** när jag skulle skapa min arbetsprofil fick jag felet: Du har för många enheter registrerade. Jag trodde att dom försvann när man använde **Delete** under **All devices** men tydligen ligger dom kvar under användaren.<br>
-För att ta bort enhet för att påverka **Limit restriction** gå till **All users** -> din användare -> **Devices** och ta sedan borde en enheter som du inte använder längre.<br>
-Jag vet inte vad som är fel, jag kan inte logga in med min skolkonto i Edge, jag får fel 328.<br>
+Jag har installerat Company Portal på min personliga telefon, appen frågade inte automatiskt om att skapa en arbetsprofil, jag fick starta det på egen hand. Uppe i det högra hörnet på appen fanns ett **!**, jag klickade där och kunde starta bygget av arbetsprofilen.<br>
+**Problem:** när jag skulle skapa min arbetsprofil fick jag felet: Du har för många enheter registrerade. Jag trodde att de försvann när man använde **Delete** under **All devices** men tydligen ligger de kvar under användaren.<br>
+För att ta bort enhet för att påverka **Limit restriction** gå till **All users** -> din användare -> **Devices** och ta sedan bort en enhet som du inte använder längre.<br>
+Jag vet inte vad som är fel, jag kan inte logga in med mitt skolkonto i Edge, jag får fel 328.<br>
 Kan logga in med skolkonto om jag går till: **https://myaccount.microsoft.com** men jag kommer inte längre sen, kan kopiera text från denna sida när jag är inloggad med skolkonto.<br>
-**office.com** leder mig bara till en nedladdnings sida, kan inte öppna **office** via Edge verkar det som.<br>
+**office.com** leder mig bara till en nedladdningssida, kan inte öppna **office** via Edge verkar det som.<br>
 
 <br>
 
-Har jobbad med detta i två dagar nu och jag lyckas inte hitta en lösning. Testat 3 olika telefoner med emulator ingen startar **Edge** andra webbläsare fungerar utan problem. Min personliga telefon fungerar **Edge** på, men jag kan inte logga in med skolkonto, privata konton fungerar utan problem.<br>
+Har jobbat med detta i två dagar nu och jag lyckas inte hitta en lösning. Testat 3 olika telefoner med emulator ingen startar **Edge**, andra webbläsare fungerar utan problem. Min personliga telefon fungerar **Edge** på, men jag kan inte logga in med skolkonto, privata konton fungerar utan problem.<br>
 Inväntar nästa lektion.
 
 [↑ Back to top](#innehållsförteckning)
@@ -883,7 +883,7 @@ Inväntar nästa lektion.
 <details>
 <summary>Bilder LT 12</summary>
   
-### Båda datorer Compliand, inte gjort någon ändring på MIWI-Autopilot01
+### Båda datorerna Compliant, inte gjort någon ändring på MIWI-Autopilot01
 <img width="1040" height="473" alt="image" src="https://github.com/user-attachments/assets/f3e979ff-e1cc-485a-ba83-711d5023d531" />
 
 ### Dator redan krypterad
@@ -909,7 +909,7 @@ Min dator MIWI-W11 verkar redan vara krypterad.
 
 ### Test av efterlevnadsprincip
 
-**Inloggning MIWI-W11:** miwi-helpdesk@fuedu.onmicrosoft.com loggas in automatisk i Edge, får även förfrågan om jag vill **Synca med Google data**.<br>
+**Inloggning MIWI-W11:** miwi-helpdesk@fuedu.onmicrosoft.com loggas in automatiskt i Edge, får även förfrågan om jag vill **Synca med Google data**.<br>
 **Inloggning MIWI-Autopilot01:** Här fick jag krav på att gå igenom **Windows Hello for Business** och sätta en **PIN-kod**.<br>
 Miwi Helpdesk loggas in automatiskt, båda mina datorer verkar vara krypterade. Ingen inloggning misslyckades.
 
@@ -924,7 +924,7 @@ Miwi Helpdesk loggas in automatiskt, båda mina datorer verkar vara krypterade. 
 | **Grant** | |
 | **Hur du testar innan den slås på** | |
 
-**03-12-2026** Kan inte utföra uppgiften, kan inte logga in med mitt skolkonto på mobilden, varken outlook eller edge. Inväntar nästa lektion, eller svar från Miguel Vega. 
+**03-12-2026** Kan inte utföra uppgiften, kan inte logga in med mitt skolkonto på mobilen, varken outlook eller edge. Inväntar nästa lektion, eller svar från Miguel Vega. 
 
 [↑ Back to top](#innehållsförteckning)
 
