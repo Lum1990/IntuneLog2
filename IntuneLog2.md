@@ -2,9 +2,14 @@
 
 <details>
 <summary>Senast uppdaterad</summary>
-01-12-2026 - Uppdaterat rubriker och innehållsförteckning
+
+03-12-2026 - Försökt igen med övning 11-12 utan framgång. Ordnat några stavfel.
+
+02-12-2026 - Försökt att göra övning 11-12
   
-30-11-2026 - Arbetat vidare med övningar
+01-12-2026 - Uppdaterat rubriker och innehållsförteckning<br>
+  
+30-11-2026 - Arbetat vidare med övningar<br>
   
 26-11-2026 - Liten notis angående Autopilot reset
   
