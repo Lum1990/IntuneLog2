@@ -859,6 +859,8 @@ Kan logga in med skolkonto om jag går till: **https://myaccount.microsoft.com**
 Har jobbad med detta i två dagar nu och jag lyckas inte hitta en lösning. Testat 3 olika telefoner med emulator ingen startar **Edge** andra webbläsare fungerar utan problem. Min personliga telefon fungerar **Edge** på, men jag kan inte logga in med skolkonto, privata konton fungerar utan problem.<br>
 Inväntar nästa lektion.
 
+[↑ Back to top](#innehållsförteckning)
+
 ## LT 12
 
 <details>
@@ -866,6 +868,13 @@ Inväntar nästa lektion.
   
 ### MIWI-W11 Compliant
 <img width="1653" height="453" alt="image" src="https://github.com/user-attachments/assets/06905f48-a5dd-4138-9af0-4cb857612c35" />
+
+### Dator redan krypterad
+<img width="1481" height="1086" alt="image" src="https://github.com/user-attachments/assets/45f5f1ea-7f51-4c89-ac88-24548b4d114d" />
+
+### Båda datorer Compliand
+<img width="1040" height="473" alt="image" src="https://github.com/user-attachments/assets/f3e979ff-e1cc-485a-ba83-711d5023d531" />
+
 
 
 </details>
@@ -881,8 +890,30 @@ Har skapat:
 |**Notifications** |MIWI-Efterlevnad-Mejl |
 |**Compliance policy**|MIWI-Efterlevnad-Windows|
 
+Min dator MIWI-W11 verkar redan vara krypterad.
+
 ###  Övning 2 - Conditional Access
 
+### Test av efterlevnadsprincip
+
+**Inloggning MIWI-W11:** miwi-helpdesk@fuedu.onmicrosoft.com loggas in automatisk i Edge, får även förfrågan om jag vill **Synca med Google data**.<br>
+**Inloggning MIWI-Autopilot01:** Här fick jag krav på att gå igenom **Windows Hello for Business** och sätta en **PIN-kod**.<br>
+Miwi Helpdesk loggas in automatiskt, båda mina datorer verkar vara krypterade. Ingen inloggning misslyckades.
+
+### Din egen princip - Fjällbo Bygg AB
+
+| Del | Ditt val |
+|:---|:---|
+| **Namn** | |
+| **Users och undantag** | |
+| **Target resources** | |
+| **Conditions** | |
+| **Grant** | |
+| **Hur du testar innan den slås på** | |
+
+**03-12-2026** Kan inte utföra uppgiften, kan inte logga in med mitt skolkonto på mobilden, varken outlook eller edge. Inväntar nästa lektion, eller svar från Miguel Vega. 
+
+[↑ Back to top](#innehållsförteckning)
 
 
 
@@ -898,3 +929,6 @@ Har skapat:
 
 
 
+
+
+--
