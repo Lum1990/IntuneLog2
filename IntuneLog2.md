@@ -863,6 +863,10 @@ Inväntar nästa lektion.
 
 <details>
 <summary>Bilder LT 12</summary>
+  
+### MIWI-W11 Compliant
+<img width="1653" height="453" alt="image" src="https://github.com/user-attachments/assets/06905f48-a5dd-4138-9af0-4cb857612c35" />
+
 
 </details>
 
@@ -877,6 +881,7 @@ Har skapat:
 |**Notifications** |MIWI-Efterlevnad-Mejl |
 |**Compliance policy**|MIWI-Efterlevnad-Windows|
 
+###  Övning 2 - Conditional Access
 
 
 
