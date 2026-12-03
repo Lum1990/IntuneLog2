@@ -866,15 +866,11 @@ Inväntar nästa lektion.
 <details>
 <summary>Bilder LT 12</summary>
   
-### MIWI-W11 Compliant
-<img width="1653" height="453" alt="image" src="https://github.com/user-attachments/assets/06905f48-a5dd-4138-9af0-4cb857612c35" />
+### Båda datorer Compliand, inte gjort någon ändring på MIWI-Autopilot01
+<img width="1040" height="473" alt="image" src="https://github.com/user-attachments/assets/f3e979ff-e1cc-485a-ba83-711d5023d531" />
 
 ### Dator redan krypterad
 <img width="1481" height="1086" alt="image" src="https://github.com/user-attachments/assets/45f5f1ea-7f51-4c89-ac88-24548b4d114d" />
-
-### Båda datorer Compliand
-<img width="1040" height="473" alt="image" src="https://github.com/user-attachments/assets/f3e979ff-e1cc-485a-ba83-711d5023d531" />
-
 
 
 </details>
