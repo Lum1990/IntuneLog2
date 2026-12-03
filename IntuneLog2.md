@@ -39,7 +39,7 @@
 |Windows 10 Enterprise|MIWI-1013|21-11-2026|W11-Autopilot01|**Ren installation** - (21/11/2026 - 11:00:06)<br>**Autopilot klar** - (21/11/2026 - 13:12:49)<br> **Före Office** - (24/11/2026 - 10:47:19)<br>**Före Autopilot Reset** - (25/11/2026 - 14:42:18)|Default Switch|Hemma-PC|Nytt datornamn efter **Autopilot reset** av MIWI-6509|
 |Android 14|MIWI-Android|02-12-2026|~~MIWI-Android~~|-|-|Hemma-PC|Microsoft Edge fungerade inte med denna, testar att göra en ny|
 |Android 17|MIWI-Android|02-12-2026|MIWI-Pixel-10|-|-|Hemma-PC|-|
-
+|-|mvt25mikwi_AndroidForWork|03-12-2026||-|-|BYOD-telefon|Min egen telefon|
 
 ## Innehållsförteckning
 
@@ -290,10 +290,11 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 |Namn|Medlemskap|Syfte|
 |:---|:---|:---|
 |MIWI-SG-USR-Pilot|Assigned|Gruppen används för uppdateringar och appar som ska testas på några få enheter innan de rullas ut till alla|
-|MIWI-SG-DEV-Pilot|Assigned||
+|MIWI-SG-DEV-Pilot|Assigned|Håller datorer för pilottester|
 |MIWI-SG-DEV-Windows|Dynamic|Gruppen håller datorer som börjar med Prefix: MIWI (Kan ändras till andra prefix) viktigt för att inte blanda ihop enheter på skolans Tenant|
 |MIWI-SG-DEV-Autopilot|Dynamic|Gruppen håller datorer som importerats med Autopilot enrolment.|
-|MIWI-SG-USR-Micke|Dynamic|Gruppen håller min användare som finns i Tenant: Folkuniversitet.| <br>
+|MIWI-SG-USR-Micke|Dynamic|Gruppen håller min användare som finns i Tenant: Folkuniversitet.| 
+|MIWI-SG-AMD-Helpdesk|Assigned|Håller användaren Miwi Helpdesk|
 
 <br>
 
