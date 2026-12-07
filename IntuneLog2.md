@@ -490,6 +490,9 @@ Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den ä
 ### Windows Feature Update Report
 <img width="2206" height="836" alt="image" src="https://github.com/user-attachments/assets/1a8155ed-ae65-415f-8f2b-e92acaf40594" />
 
+### Feature update‑policyn med tidsstämpel och målmaskiner
+<img width="1469" height="695" alt="image" src="https://github.com/user-attachments/assets/1690f803-0e85-4e8c-80a7-782aac654a15" />
+
 
 </details>
 
