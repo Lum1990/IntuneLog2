@@ -841,6 +841,10 @@ Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** 
 ### Felet jag får när jag försöker logga in, min VPN är inte problemet har testat att stänga av den
 <img width="385" height="821" alt="image" src="https://github.com/user-attachments/assets/abcc8f60-9e01-445c-b8f6-59144654b585" />
 
+### App protection
+<img width="631" height="949" alt="image" src="https://github.com/user-attachments/assets/6cbff232-baa4-4264-abf9-d9c3b3e14e4d" />
+
+
 </details>
 
 ### Övning 1 - App protection policies
@@ -849,6 +853,12 @@ Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** 
 
 **Android** har **Screen capture and Google Assistant** det saknar **iOS**.<br>
 **Android** använder lite andra namn tex: **Biometrics** medan **iOS** använder **Touch ID** eller **Face ID.**
+
+<br>
+
+Apparna som berörs av denna policy är: **Microsoft Edge, Microsoft Outlook och Microsoft Teams.**<br>
+Tilldelad grupp är: **MIWI-SG-USR-Micke**<br>
+Dataskydd och åtkomst se: Bilder LT 11
 
 ### Övning 2 - Test av dataskydd och selektiv rensning
 
@@ -901,6 +911,12 @@ Det verkar fungera nu, kan logga in i Edge med både privat och skolkonto, regle
 ### Dator redan krypterad
 <img width="1481" height="1086" alt="image" src="https://github.com/user-attachments/assets/45f5f1ea-7f51-4c89-ac88-24548b4d114d" />
 
+### Lyckas inte bryta kryptering på Autopiolot datorn, tog bort det på W11-Klient01 istället
+<img width="1036" height="874" alt="image" src="https://github.com/user-attachments/assets/f14a57a4-9701-4227-8d37-71334be7d61e" />
+
+### Compliance på mina datorer
+<img width="726" height="451" alt="image" src="https://github.com/user-attachments/assets/741af4be-7514-417d-a39d-45511f5c9150" />
+
 
 </details>
 
@@ -915,7 +931,10 @@ Har skapat:
 |**Notifications** |MIWI-Efterlevnad-Mejl |
 |**Compliance policy**|MIWI-Efterlevnad-Windows|
 
-Min dator MIWI-W11 verkar redan vara krypterad.
+Min dator MIWI-W11 verkar redan vara krypterad.<br>
+Lyckades inte ta bort kyptering på W11-Autopilot01, tog bort det på W11-Klient01 och fick önskat resultat, W11-Klient01 visas som **Noncompliant.**<br>
+Jag kan tänka mig att användare inte gillar att ha allt för komplicerade lösenord och om lösenorden måste bytas ofta kan vara iriterande.Lösenord är ändå något som används rätt ofta.<br>
+Det tog ganksa lång tid att dekryptera hårddisken även om den var tom, ca 1-2 min gissar jag på.
 
 ###  Övning 2 - Conditional Access
 
