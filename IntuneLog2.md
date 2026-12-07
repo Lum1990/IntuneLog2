@@ -588,7 +588,8 @@ Senare i uppgiften såg jag att vi skulle avinstallera ett program också, men n
 
 <details>
 <summary>Bilder</summary>
-  ### MIWI-W11 och MIWI-6509 har fått 7-Zip 24.09
+  
+### MIWI-W11 och MIWI-6509 har fått 7-Zip 24.09
 <img width="796" height="427" alt="image" src="https://github.com/user-attachments/assets/de88a20f-f860-4072-9277-b4399c7ecb2c" />
 
 ### MIWI-W11 har 7-Zip 25.
@@ -607,6 +608,21 @@ Senare i uppgiften såg jag att vi skulle avinstallera ett program också, men n
 "C:\ProgramData\Microsoft\IntuneManagementExtension\Logs\AppWorkload.log:163:<![LOG[[Win32App] Checked ProductCode {23170F69-40C1-2702-2501-000001000000}, Found
 it. sideCarProductCodeDetectionMetadata.ProductVersionOperator is 0 applicationDetected: True]LOG]!><time="14:31:15.2996180" date="11-24-2026"
 component="AppWorkload" context="" type="1" thread="4" file="">"
+
+<br>
+
+### Kompliterande urdrag frånAppWorkload.log
+```powershell
+<![LOG[[Win32App] Checked ProductCode {23170F69-40C1-2702-2409-000001000000}, Cannot find, applicationDetected: False]LOG]!><time="19:16:04.9910938" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+<![LOG[[Win32App DO] DO download and decryption is successfully done]LOG]!><time="19:16:15.7725458" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+<![LOG[[Win32App] Checked ProductCode {23170F69-40C1-2702-2409-000001000000}, Cannot find, applicationDetected: False]LOG]!><time="19:16:15.8222437" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+<![LOG[msiexec /i "7z2409-x64.msi" /qn ALLUSERS=1]LOG]!><time="19:16:15.8402692" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+<![LOG[[Win32App] lpExitCode 0]LOG]!><time="19:16:16.2703844" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+<![LOG[[Win32App] lpExitCode is defined as Success]LOG]!><time="19:16:16.2713838" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+<![LOG[[Win32App] Checked ProductCode {23170F69-40C1-2702-2409-000001000000}, Found it. sideCarProductCodeDetectionMetadata.ProductVersionOperator is 0 applicationDetected: True]LOG]!><time="19:16:31.2833106" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+<![LOG[[Win32App][ReportingManager] Detection state for app with id: 7281e6a3-4e6f-4c26-8140-9dea6103012c has been updated. Report delta: {"DetectionState":{"OldValue":"NotInstalled","NewValue":"Installed"}}]LOG]!><time="19:16:31.2833106" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+
+```
 
 ### Övning 2 | Uppdatering med supersedence
 
