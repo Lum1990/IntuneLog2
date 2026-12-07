@@ -408,6 +408,10 @@ Har skapat profilen **MIWI_Autopilot** med inställningarna:<br>
 Under Enrollment Status Page såg jag ingen skillnad, enda stället där jag kunde se något var under **Windows Autopilot deployments (preview)**, där visades en liten ikon som sa: **In Process**. Se bilder.<br>
 Allt som allt tog det 3 minuter och 44 sekunder.
 
+<br>
+
+**User-driven** autopilot används enligt uppgiftens instruktioner och för att underlätta enrollment av windows enheter i Intune eller annan MDM service. Enhetern blir kopplad till användaren som har registrerat enheten. 
+
 [↑ Back to top](#innehållsförteckning)
 
 ## LT 4
@@ -507,6 +511,7 @@ Feature updates når dessa datorer samma dag som Microsoft släpper dem 8 decemb
 Det beror på om datorn är i Sleep mode eller Hibernate. Är datorn i Hibernate mode, alltså avstängd, då sker inga uppdateringar, men om datorn har ACPI Time eller Alarm Device (TAD) kan den antingen ställa ett "larm" för att starta datorn en viss tidpunkt "Alarm Device TAD" eller använda ACPI Time för att fördröja att datorn går i Hibernate om det finns en uppdatering tillgänglig.<br>
 Är datorn i sleep mode, tex Sleep mode (S1 or S0 Low Power Idle or Modern Standby), tar den fortfarande emot uppdateringar.<br>
 Källa: https://learn.microsoft.com/en-us/windows/deployment/update/update-policies#device-activity-policies
+#### Ramp-tid
 
 ### Övning 2 - Funktionsuppdatering och uppdateringsplan
 
@@ -611,7 +616,7 @@ component="AppWorkload" context="" type="1" thread="4" file="">"
 
 <br>
 
-### Kompliterande urdrag frånAppWorkload.log
+### Kompliterande urdrag från AppWorkload.log
 ```powershell
 <![LOG[[Win32App] Checked ProductCode {23170F69-40C1-2702-2409-000001000000}, Cannot find, applicationDetected: False]LOG]!><time="19:16:04.9910938" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
 <![LOG[[Win32App DO] DO download and decryption is successfully done]LOG]!><time="19:16:15.7725458" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
@@ -642,6 +647,25 @@ Loggen visar inget, vet inte hur jag ska gå vidare. Skippar och frågar på nä
 <img width="2365" height="440" alt="image" src="https://github.com/user-attachments/assets/958e7248-1755-42e2-996f-bfdff84ce3fd" /> <br>
 <img width="615" height="458" alt="image" src="https://github.com/user-attachments/assets/d6efa152-5721-416f-b1e7-8c609cbdf1d8" />
 
+### Komliterande urdrag från AppWorkload.log
+```powershell
+<![LOG[[Win32App] Checked ProductCode {23170F69-40C1-2702-2501-000001000000}, Found it. sideCarProductCodeDetectionMetadata.ProductVersionOperator is 0 applicationDetected: True]LOG]!><time="19:05:21.4753296" date="12-7-2026" component="AppWorkload" context="" type="1" thread="4" file="">
+<![LOG[[Win32App] Checked ProductCode {23170F69-40C1-2702-2501-000001000000}, Found it. sideCarProductCodeDetectionMetadata.ProductVersionOperator is 0 applicationDetected: True]LOG]!><time="19:05:32.4991411" date="12-7-2026" component="AppWorkload" context="" type="1" thread="4" file="">
+<![LOG[[Win32App][ExecutionActionHandler] Handler invoked with execution type: Uninstall for policy with id: ab5ca26d-bedf-44f6-8150-4bd3691f25c2 and version: 1.]LOG]!><time="19:05:32.5021463" date="12-7-2026" component="AppWorkload" context="" type="1" thread="4" file="">
+<![LOG[[Win32App] lpExitCode 0]LOG]!><time="19:05:33.2631018" date="12-7-2026" component="AppWorkload" context="" type="1" thread="4" file="">
+<![LOG[[Win32App] lpExitCode is defined as Success]LOG]!><time="19:05:33.2631018" date="12-7-2026" component="AppWorkload" context="" type="1" thread="4" file="">
+<![LOG[[Win32App] lpExitCode 0]LOG]!><time="19:16:16.2703844" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+<![LOG[[Win32App] lpExitCode is defined as Success]LOG]!><time="19:16:16.2713838" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+<![LOG[[Win32App][ExecutionActionHandler] Handler invoked with execution type: Uninstall for policy with id: 7281e6a3-4e6f-4c26-8140-9dea6103012c and version: 1.]LOG]!><time="19:37:42.9102476" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+<![LOG[msiexec /x "{23170F69-40C1-2702-2409-000001000000}" /qn ALLUSERS=1]LOG]!><time="19:37:43.0523979" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+<![LOG[[Win32App] lpExitCode 0]LOG]!><time="19:37:43.5598658" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+<![LOG[[Win32App] lpExitCode is defined as Success]LOG]!><time="19:37:43.5598658" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+<![LOG[msiexec /i "7z2501-x64.msi" /qn ALLUSERS=1]LOG]!><time="19:37:58.7302152" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+<![LOG[[Win32App] lpExitCode 0]LOG]!><time="19:37:59.1351792" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+<![LOG[[Win32App] lpExitCode is defined as Success]LOG]!><time="19:37:59.1351792" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+<![LOG[[Win32App] Checked ProductCode {23170F69-40C1-2702-2501-000001000000}, Found it. sideCarProductCodeDetectionMetadata.ProductVersionOperator is 0 applicationDetected: True]LOG]!><time="19:38:14.1406148" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
+```
+**Notis:** Fick lov att avinstallera och installera igen för att få rätt loggar.
 
 <details>
 <summary>Bilder</summary>
