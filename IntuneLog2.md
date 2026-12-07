@@ -860,7 +860,7 @@ Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** 
 | **Kopiera text från Edge till en privat app** | Blockeras | Blockeras |
 | **Klistra in text från en privat app i Edge** | Tillåts | Tillåts |
 | **Skärmbild i Edge med skolkontot** | Blockeras | Blockeras |
-| **Skärmbild i Edge med privat konto** | Tillåts | - |
+| **Skärmbild i Edge med privat konto** | Tillåts | Tillåts |
 | **Arbetskontot finns kvar efter selektiv rensning** | Nej | |
 | **Privata data finns kvar efter selektiv rensning** | Ja | |
 
@@ -878,10 +878,15 @@ Jag vet inte vad som är fel, jag kan inte logga in med mitt skolkonto i Edge, j
 Kan logga in med skolkonto om jag går till: **https://myaccount.microsoft.com** men jag kommer inte längre sen, kan kopiera text från denna sida när jag är inloggad med skolkonto.<br>
 **office.com** leder mig bara till en nedladdningssida, kan inte öppna **office** via Edge verkar det som.<br>
 
+
 <br>
 
 Har jobbat med detta i två dagar nu och jag lyckas inte hitta en lösning. Testat 3 olika telefoner med emulator ingen startar **Edge**, andra webbläsare fungerar utan problem. Min personliga telefon fungerar **Edge** på, men jag kan inte logga in med skolkonto, privata konton fungerar utan problem.<br>
 Inväntar nästa lektion.
+
+### Test med helt ny fysisk telefen Pixel 10a
+
+Det verkar fungera nu, kan logga in i Edge med både privat och skolkonto, reglerna fungerar som förväntat. På sätt och vis kan jag ta en skärmbild när jag är inloggad med sklolkontot i Edge men bilden är helt svart, så det fyller sin funktion ändå.
 
 [↑ Back to top](#innehållsförteckning)
 
