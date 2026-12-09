@@ -994,9 +994,9 @@ Har skapat:
 |**Compliance policy**|MIWI-Efterlevnad-Windows|
 
 Min dator MIWI-W11 verkar redan vara krypterad.<br>
-Lyckades inte ta bort kyptering på W11-Autopilot01, tog bort det på W11-Klient01 och fick önskat resultat, W11-Klient01 visas som **Noncompliant.**<br>
-Jag kan tänka mig att användare inte gillar att ha allt för komplicerade lösenord och om lösenorden måste bytas ofta kan vara iriterande.Lösenord är ändå något som används rätt ofta.<br>
-Det tog ganksa lång tid att dekryptera hårddisken även om den var tom, ca 1-2 min gissar jag på.
+Lyckades inte ta bort kyptering på W11-Autopilot01, tog bort det på W11-Klient01 och fick önskat resultat, W11-Klient01 visas som **Noncompliant.** <br>
+Jag kan tänka mig att användare inte gillar att ha allt för komplicerade lösenord och om lösenorden måste bytas ofta kan vara iriterande. Lösenord är ändå något som används rätt ofta.<br>
+Det tog ganksa lång tid att dekryptera hårddisken även om den inte var mycket på den, ca 1-2 min gissar jag på.
 
 
 ###  Övning 2 - Conditional Access
@@ -1009,14 +1009,28 @@ Miwi Helpdesk loggas in automatiskt, båda mina datorer verkar vara krypterade. 
 
 ### Din egen princip - Fjällbo Bygg AB
 
+### Fjällbo Bygg AB datorer
 | Del | Ditt val |
 |:---|:---|
-| **Namn** | |
-| **Users och undantag** | |
-| **Target resources** | |
-| **Conditions** | |
-| **Grant** | |
-| **Hur du testar innan den slås på** | |
+| **Namn** | Fjällbo-Access-365|
+| **Users och undantag** | All users förutom nödkonto|
+| **Target resources** | Office 365|
+| **Conditions** | Any device förutom Android och iOS|
+| **Grant** | Grant access - enhet ska vara compliant tex company owned|
+| **Hur du testar innan den slås på** | Använda pilotgrupp med en compliant och noncompliant dator|
+
+### Privata mobiler
+| Del | Ditt val |
+|:---|:---|
+| **Namn** | Fjällbo-Access-Outlook-Priv-Mobile|
+| **Users och undantag** | All users förutom nödkonto|
+| **Target resources** | Office 365|
+| **Conditions** | Android och iOS|
+| **Grant** | Grant access - krav app protection policy|
+| **Hur du testar innan den slås på**  |Använda pilotgrupp med en compliant och noncompliant dator.|
+
+Tanken är att skapa två Conditional Access policis, en som träffar företags ägda datorer och en som träffar Android och iOS. Kravet för att få tillgång till Office 365 på datorer är att dom är markerade som Company Owned och ha en compliance pilicy för det.<br>
+Privata mobiltelefoner ska ha krav på App Protection Policy och den ska enbart ge tillgång till Outlook.
 
 
 [↑ Back to top](#innehållsförteckning)
