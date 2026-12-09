@@ -40,6 +40,7 @@
 |Android 14|MIWI-Android|02-12-2026|~~MIWI-Android~~|-|-|Hemma-PC|Microsoft Edge fungerade inte med denna, testar att göra en ny|
 |Android 17|MIWI-Android|02-12-2026|MIWI-Pixel-10|-|-|Hemma-PC|-|
 |-|mvt25mikwi_AndroidForWork|03-12-2026||-|-|BYOD-telefon|Min egen telefon|
+|Android 17|mvt25mikwi_AndroidForWork_12/7/2026_9:55 AM|07-12-2026||-|-|BYOD-telefon|Min egen telefon|
 
 ## Innehållsförteckning
 
@@ -457,7 +458,7 @@ Jag skapade en till Autopilot dator och la till den efter jag hade skapat vår B
 
 ### Övning 2 - Felsökning av profiler
 
-Har skapat en konflikt mellan två policys i Intune, MIWI-Konflikt och kopplat den till MIWI-SG-DEV-Windows precis som MIWI-Baskonfiguration. Dom gör samma sak skriver ut en titel,<br>
+Har skapat en konflikt mellan två policys i Intune, MIWI-Konflikt och kopplat den till MIWI-SG-DEV-Windows precis som MIWI-Baskonfiguration. De gör samma sak skriver ut en titel,<br>
 Min tanke var att eftersom det är två policys som gör samma sak, skriver ut en titel vid inloggning, trodde jag att efter datorerna gjort en Sync med Intune att inloggningsskärmen skulle visa ett av dessa alternativ slumpartat. Men så verkar det inte vara, har loggat in flera gånger och  får samma titel varje gång trots synkronisering. <br>
 **Min gissning:** Intune känner av att det är en konflikt mellan två policys och tillåter inte ändringen att gå igenom. 
 Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den är i konflikt med en annan policy som gör precis samma sak, finns ingen orsak till att ha två som gör samma.
@@ -1009,6 +1010,17 @@ Miwi Helpdesk loggas in automatiskt, båda mina datorer verkar vara krypterade. 
 
 ### Din egen princip - Fjällbo Bygg AB
 
+*Har tagit hjälp av AI för att komma fram till detta då vi inte har gjort egna Conditional Access Policies eller har behörighet för att skapa dem
+### Blockera privata datorer
+| Del | Ditt val |
+|:---|:---|
+| **Namn** | Fjällbo-Priv-Computer-Block|
+| **Users och undantag** | All users förutom nödkonto|
+| **Target resources** | Office 365|
+| **Conditions** | Any device förutom Android iOS. Undantag för företagsdatorer filter: device.deviceOwnership -eq "Company"|
+| **Grant** | Block access|
+| **Hur du testar innan den slås på** | Testa med privat och företagsägd dator, aktivera Report-only i Conditional Access Policies|
+
 ### Fjällbo Bygg AB datorer
 | Del | Ditt val |
 |:---|:---|
@@ -1016,8 +1028,8 @@ Miwi Helpdesk loggas in automatiskt, båda mina datorer verkar vara krypterade. 
 | **Users och undantag** | All users förutom nödkonto|
 | **Target resources** | Office 365|
 | **Conditions** | Any device förutom Android och iOS|
-| **Grant** | Grant access - enhet ska vara compliant tex company owned|
-| **Hur du testar innan den slås på** | Använda pilotgrupp med en compliant och noncompliant dator|
+| **Grant** | Grant access - enheten ska vara compliant|
+| **Hur du testar innan den slås på** | Använda pilotgrupp med en compliant och noncompliant dator, aktivera Report-only i Conditional Access Policies|
 
 ### Privata mobiler
 | Del | Ditt val |
@@ -1026,11 +1038,16 @@ Miwi Helpdesk loggas in automatiskt, båda mina datorer verkar vara krypterade. 
 | **Users och undantag** | All users förutom nödkonto|
 | **Target resources** | Office 365|
 | **Conditions** | Android och iOS|
-| **Grant** | Grant access - krav app protection policy|
-| **Hur du testar innan den slås på**  |Använda pilotgrupp med en compliant och noncompliant dator.|
+| **Grant** | Grant access - krav app protection policy som tillåter Outlook|
+| **Hur du testar innan den slås på**  | Testar med privat telefon att komma åt Outlook, med respektive utan App Protection, aktivera Report-only i Conditional Access Policies|
 
-Tanken är att skapa två Conditional Access policis, en som träffar företags ägda datorer och en som träffar Android och iOS. Kravet för att få tillgång till Office 365 på datorer är att dom är markerade som Company Owned och ha en compliance pilicy för det.<br>
-Privata mobiltelefoner ska ha krav på App Protection Policy och den ska enbart ge tillgång till Outlook.
+Tanken är att skapa tre Conditional Access policies, en som träffar företagsägda datorer, en som träffar Android / iOS och en som träffar privata datorer. Kravet för att få tillgång till Office 365 på datorer är att dom är markerade som Company Owned och ha en compliance policy för det.<br>
+Privata datorer blockeras men undantag för Android iOS, och företagsdatorer.<br>
+Privata mobiltelefoner ska ha krav på App Protection Policy och den ska enbart ge tillgång till Outlook.<br>
+
+<br>
+
+**Report-only** används för att testa en Conditional Access Policie innan den aktivera, den loggar resultatet utan att åtkomstkraven verkställs.
 
 
 [↑ Back to top](#innehållsförteckning)
