@@ -504,18 +504,22 @@ Det lättaste för just detta problem är bara att ta bort MIWI-Konflikt, den ä
 |Pilot|0|0|8 december|2|2|1|
 |Produktion|7|0|8 december|7|3|2|
 
-#### MIWI-Ring-Pilot
+### MIWI-Ring-Pilot
 Datorer som tillhör MIWI-Ring-Pilot får både Quality och Feature updates samma dag som Microsoft släpper dem alltså 8 december, sista uppdateringsdag för dessa datorer är 10 december. Potentiellt sista dag för omstart är 11 december beroende på när uppdatering sker.
 <br>
-#### MIWI-Ring-Produktion
+### MIWI-Ring-Produktion
 Datorer som tillhör denna update ring får quality updates 7 dagar efter att Microsoft släpper dem, alltså 15 december, sista dag för att uppdatera dessa uppdateringar är 18 december, och sista potentiella dag för omstart 20 december.<br>
 Feature updates når dessa datorer samma dag som Microsoft släpper dem 8 december, sista dag för att uppdatera Feature update är 15 december med potentiell sista omstartt den 17 december.
 <br>
-#### Uppdatering vid avstängd dator
+### Uppdatering vid avstängd dator
 Det beror på om datorn är i Sleep mode eller Hibernate. Är datorn i Hibernate mode, alltså avstängd, då sker inga uppdateringar, men om datorn har ACPI Time eller Alarm Device (TAD) kan den antingen ställa ett "larm" för att starta datorn en viss tidpunkt "Alarm Device TAD" eller använda ACPI Time för att fördröja att datorn går i Hibernate om det finns en uppdatering tillgänglig.<br>
 Är datorn i sleep mode, tex Sleep mode (S1 or S0 Low Power Idle or Modern Standby), tar den fortfarande emot uppdateringar.<br>
 Källa: https://learn.microsoft.com/en-us/windows/deployment/update/update-policies#device-activity-policies
-#### Ramp-tid
+
+### Ramp-tid
+För att minimera eventuella problem som en uppdatering kan orsaka rullas uppdateringar ut successivt, oftast till en så kallad pilotgrupp som får uppdateringar tidigare än övriga enheter. Detta gör man för att inte alla enheter ska påverkas samtidigt av samma uppdatering. Detta gör att man får möjlighet att hitta brister i en uppdatering som kan påverka verksamheten negativt innan alla enheter uppdateras. Om en uppdatering medför problem har man möjlighet att göra en **Uninstall** av senaste **Feature eller Quality update**, se bild.<br>
+<img width="577" height="320" alt="image" src="https://github.com/user-attachments/assets/69ee805e-1c53-47a9-a6ed-b5e92bfac7ef" />
+
 
 ### Övning 2 - Funktionsuppdatering och uppdateringsplan
 
@@ -643,7 +647,11 @@ Detta är en unik kod för 7-Zip 25.01. <br>
 
 
 ### Supersedence
-Vår Supersedence är satt till att uppdatera 7-Zip 24.09 till  7-Zip 25.01 och avinstallera 7-Zip 24.09.
+Supersedence används för att visa vilket program som ska uppdateras eller bytas ut. Målet var att avinstallera 7-Zip 24.09 och uppdatera till 7-Zip 25.01. Alla dessa möjligheter finns i **Supersedence**, det är ett bra val för att det ger möjligheten att hantera båda versionerna av apparna på samma ställe.
+### Requirements
+Här kan du ställa in vilka krav som ställs på enheten för att programmet ska kunna installeras, tex minimum krav på operativsystem, tillgängligt diskutrymme m.m
+### Dependencies
+Här kan du ställa krav på att child-program måste installeras innan du kan installera ditt parent-program, tex. Du skapar i Intune en **Win32-app** som ska installera appen **Min Nya TextApp**, denna app kräver att appen **Min Text Editor** är installerad, då kan man lägga till **Min Text Editor** som en **Dependency**
 
 ### Bryt identifiering med flit
 Jag lyckas inte med detta, har uppdaterat Detection Rules men inget händer, har väntat i timmar på att Intune ska uppdatera men det gör det inte.<br>
