@@ -679,16 +679,6 @@ Loggen visar inget, vet inte hur jag ska gå vidare. Skippar och frågar på nä
 ```
 **Notis:** Fick lov att avinstallera och installera igen för att få rätt loggar.
 
-<details>
-<summary>Bilder</summary>
-  
-### Virus and threat protection (osäker på denna bild, får vara kvar tills vidare)
-<img width="811" height="635" alt="image" src="https://github.com/user-attachments/assets/3afcabf6-d589-48b7-9b5b-fbb47be3a300" />
-
-</details>
-
-
-<br>
 
 [↑ Back to top](#innehållsförteckning)
 
@@ -896,6 +886,8 @@ Kan inte kopiera från **To Do List** men jag kan kopiera från min **privata** 
 ### App protection
 <img width="631" height="949" alt="image" src="https://github.com/user-attachments/assets/6cbff232-baa4-4264-abf9-d9c3b3e14e4d" />
 
+### Selective wipe
+<img width="2053" height="328" alt="image" src="https://github.com/user-attachments/assets/8ecd9c34-66a4-474b-aab9-fcffa285a07d" />
 
 </details>
 
@@ -923,13 +915,14 @@ Dataskydd och åtkomst se: Bilder LT 11
 | **Klistra in text från en privat app i Edge** | Tillåts | Tillåts |
 | **Skärmbild i Edge med skolkontot** | Blockeras | Blockeras |
 | **Skärmbild i Edge med privat konto** | Tillåts | Tillåts |
-| **Arbetskontot finns kvar efter selektiv rensning** | Nej | |
-| **Privata data finns kvar efter selektiv rensning** | Ja | |
+| **Arbetskontot finns kvar efter selektiv rensning** | Nej | Nej |
+| **Privata data finns kvar efter selektiv rensning** | Ja | Ja |
 
 **Problem: Microsoft Edge** startar inte, försökt installera om, **Microsoft Edge Beta,** inget fungerar, gör en ny telefon.<br>
 Jag lyckas inte få **Microsoft Edge** att fungera det startar inte, samma med **Outlook**. Har gjort samma tester med **Teams** istället.<br>
 **App selective wipe** tar mycket lång tid, vet inte om det är för att jag kör med emulator. Sitter fortfarande fast i **pending** två timmar senare, gör ett nytt försök imorgon med en riktig mobiltelefon.<br>
 Nästa morgon fortfarande **pending.**
+
 
 ### Test med personlig telefon
 
@@ -939,6 +932,15 @@ För att ta bort enhet för att påverka **Limit restriction** gå till **All us
 Jag vet inte vad som är fel, jag kan inte logga in med mitt skolkonto i Edge, jag får fel 328.<br>
 Kan logga in med skolkonto om jag går till: **https://myaccount.microsoft.com** men jag kommer inte längre sen, kan kopiera text från denna sida när jag är inloggad med skolkonto.<br>
 **office.com** leder mig bara till en nedladdningssida, kan inte öppna **office** via Edge verkar det som.<br>
+Felet **5objn** lyckas jag inte hitta mycket om, hittade ett svar från en Q&A på Microsoft Leran:
+```
+Thanks for posting your question to Microsoft Q&A Forum.
+
+The error code 5objn you are encountering appears to be caused on this specific device, especially after device migrations, app updates, or when cached credentials conflict with the authentication flow.
+
+The most likely solution is to clear the credentials cache that’s causing the conflict. I'd recommend you clear your device cache credentials first to ensure proper sign-in.
+```
+jag har testat detta men lyckas fortfarande inte.
 
 
 <br>
@@ -952,7 +954,8 @@ Inväntar nästa lektion.
 
 ### Test med helt ny fysisk telefen Pixel 10a
 
-Det verkar fungera nu, kan logga in i Edge med både privat och skolkonto, reglerna fungerar som förväntat. På sätt och vis kan jag ta en skärmbild när jag är inloggad med sklolkontot i Edge men bilden är helt svart, så det fyller sin funktion ändå.
+Det verkar fungera nu, kan logga in i Edge med både privat och skolkonto, reglerna fungerar som förväntat. På sätt och vis kan jag ta en skärmbild när jag är inloggad med sklolkontot i Edge men bilden är helt svart, så det fyller sin funktion ändå.<br>
+Efter många föröks och en ny telefon senare gick det att genomföra övningen, men jag får inte förväntat resultat till 100%. Jag får inget meddelande om att oragnisationen har tagit bort data i Edge efter selective wipe, men mitt skolkonto blir utloggat från Edge, däremot får jag **completed** i Intune, se bild.
 
 [↑ Back to top](#innehållsförteckning)
 
@@ -975,7 +978,6 @@ Det verkar fungera nu, kan logga in i Edge med både privat och skolkonto, regle
 
 ### Notis gällande organisationens krav på krypterad hårddisk
 <img width="1384" height="891" alt="image" src="https://github.com/user-attachments/assets/852cb14f-9fd1-4924-b997-f87c579ba3ee" />
-
 
 
 </details>
