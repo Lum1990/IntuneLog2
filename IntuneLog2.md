@@ -410,7 +410,8 @@ Allt som allt tog det 3 minuter och 44 sekunder.
 
 <br>
 
-**User-driven** autopilot används enligt uppgiftens instruktioner och för att underlätta enrollment av windows enheter i Intune eller annan MDM service. Enhetern blir kopplad till användaren som har registrerat enheten. 
+**User-driven** autopilot används enligt uppgiftens instruktioner och för att underlätta enrollment av windows enheter i Intune eller annan MDM service. Enhetern blir kopplad till användaren som har registrerat enheten. <br>
+**Self-Deploying** autopilot används när en dator ska användas av flera användare eller om den ska användas som en kiosk-dator. Detta läge krväer väldigt lite av användare. Har datorn Ethernet kopplat till sig behöver datorn bara startas, förutsatt att datorn är registrerad i Windows Autopilot Devices och har fått rätt Self-Deploying profil. Används Wi-Fi måste språk, plats och tangentbord väljas, även koppling till Wi-Fi måste upprättas. Selfe-Deploying fungerar **inte** med Hybrid-joined.
 
 [↑ Back to top](#innehållsförteckning)
 
@@ -638,7 +639,7 @@ component="AppWorkload" context="" type="1" thread="4" file="">"
 **Detection rules:** MSI {23170F69-40C1-2702-2501-000001000000}<br>
 Vi har valt att manuellt välja vad vår detection rule ska leta efter, den kollar efter vår apps MSI-kod (för 7-Zip 25.01 {23170F69-40C1-2702-2501-000001000000}). <br>
 Detta är en unik kod för 7-Zip 25.01. <br>
-**Exempel:** Intune upptäcker en ny dator i en Grupp och denna Grupp är tilldelad en app som är Required, Intune Management Extension hämtar installationsinstruktionerna från Intune, använder Detection Rule och kollar om tex. {23170F69-40C1-2702-2501-000001000000} finns installerad, gör den inte det installerar Intune Management Extension appen. 
+**Exempel:** När Intune upptäcker en ny dator i en Grupp och denna Grupp är tilldelad en app som är Required, Intune Management Extension hämtar installationsinstruktionerna från Intune, använder Detection Rule och kollar om tex. {23170F69-40C1-2702-2501-000001000000} finns installerad, gör den inte det installerar Intune Management Extension appen som är Required. 
 
 
 ### Supersedence
@@ -937,6 +938,10 @@ Kan logga in med skolkonto om jag går till: **https://myaccount.microsoft.com**
 Har jobbat med detta i två dagar nu och jag lyckas inte hitta en lösning. Testat 3 olika telefoner med emulator ingen startar **Edge**, andra webbläsare fungerar utan problem. Min personliga telefon fungerar **Edge** på, men jag kan inte logga in med skolkonto, privata konton fungerar utan problem.<br>
 Inväntar nästa lektion.
 
+<br>
+
+**03-12-2026** Kan inte utföra uppgiften, kan inte logga in med mitt skolkonto på mobilen, varken Outlook eller Edge. Inväntar nästa lektion, eller svar från Miguel Vega. 
+
 ### Test med helt ny fysisk telefen Pixel 10a
 
 Det verkar fungera nu, kan logga in i Edge med både privat och skolkonto, reglerna fungerar som förväntat. På sätt och vis kan jag ta en skärmbild när jag är inloggad med sklolkontot i Edge men bilden är helt svart, så det fyller sin funktion ändå.
@@ -960,6 +965,10 @@ Det verkar fungera nu, kan logga in i Edge med både privat och skolkonto, regle
 ### Compliance på mina datorer
 <img width="726" height="451" alt="image" src="https://github.com/user-attachments/assets/741af4be-7514-417d-a39d-45511f5c9150" />
 
+### Notis gällande organisationens krav på krypterad hårddisk
+<img width="1384" height="891" alt="image" src="https://github.com/user-attachments/assets/852cb14f-9fd1-4924-b997-f87c579ba3ee" />
+
+
 
 </details>
 
@@ -978,6 +987,7 @@ Min dator MIWI-W11 verkar redan vara krypterad.<br>
 Lyckades inte ta bort kyptering på W11-Autopilot01, tog bort det på W11-Klient01 och fick önskat resultat, W11-Klient01 visas som **Noncompliant.**<br>
 Jag kan tänka mig att användare inte gillar att ha allt för komplicerade lösenord och om lösenorden måste bytas ofta kan vara iriterande.Lösenord är ändå något som används rätt ofta.<br>
 Det tog ganksa lång tid att dekryptera hårddisken även om den var tom, ca 1-2 min gissar jag på.
+
 
 ###  Övning 2 - Conditional Access
 
@@ -998,7 +1008,6 @@ Miwi Helpdesk loggas in automatiskt, båda mina datorer verkar vara krypterade. 
 | **Grant** | |
 | **Hur du testar innan den slås på** | |
 
-**03-12-2026** Kan inte utföra uppgiften, kan inte logga in med mitt skolkonto på mobilen, varken Outlook eller Edge. Inväntar nästa lektion, eller svar från Miguel Vega. 
 
 [↑ Back to top](#innehållsförteckning)
 
