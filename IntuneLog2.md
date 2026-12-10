@@ -1052,4 +1052,15 @@ Privata mobiltelefoner ska ha krav på App Protection Policy och den ska enbart 
 
 [↑ Back to top](#innehållsförteckning)
 
+# Reflektioner och avslut
+
+### Mina reflektioner
+
+Det mesta under uppgifterna i denna kurs flöt på bra, det var några gånger som det krånglade till sig för mig och det kommer jag ta upp här.<br>
+Något som jag själv måste bli bättre på är tålamod, när jag trycker på en knapp vill jag helst att det ska stå **Done** sekunden jag trycker, men det verkar inte fungera så i molnet. <br>
+Många av de övningar vi gjorde tog tid innan de registrerades i Intune, det kan bli lite förvirrande efter som att vissa gånger kan en ändring i Intune registreras omedelbart och nästa gång du gör samma sak kan det ta flera minuter. <br>
+Något av det som jag kommer ta med mig mest från dessa uppgifter är något som hände untanför själva kursmaterialet. Jag använder min personliga mobil till sammans med **Microsoft Authenticator**, jag koppla den till mitt skolkonto för övningar och göra inloggning lättare.<br>
+Dock råkade jag tappa min mobil och den gick sönder, då tappade jag helt plötsligt den möjligheten och när jag skaffade en ny mobil kunde jag inte använda mobilen som autenticator
+
+
 
