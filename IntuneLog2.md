@@ -1100,5 +1100,6 @@ Redundans är ett ord som har varit som en röd tråd genom alla kurser och efte
 Att skapa någon form av redundans gällande verifiering av mig själv är något jag redan har börjat kolla på och måste lösa, har insett hur lätt det är att bli av med detta. Även att dokumentera detta på ett säkert sätt är något jag måste undersöka också, en lapp under musmattan håller nog inte så länge.<br>
 Att dokumentera på ett tydligt och säkert sätt är något jag kommer ta med mig, inte bara gällande egna konton och lösenord utan också tex grupper och användare i en organisation, här tror jag tydlighet är väldigt viktigt, tex grupper ska tydligt namnges och dokumenteras för syfte och funktion. Även noggranhet till tester innan man rullar ut nya funktioner och policies, tex med pilottester.
 
+[↑ Back to top](#innehållsförteckning)
 
 
