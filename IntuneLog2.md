@@ -32,7 +32,7 @@
 ### Enheter
 |OS|Enhetsnamn|Skapad|Hyper-Visor namn|Kontrollpunkter|Hyper-V Switch|Host-dator|Notis|
 |:---|:---|:---|:---|:---|:---|:---|:---|
-|Windows 10 Enterprise|MIWI-W11-01|20-11-2026|W11-Klient01|**Ren installation** - (20/11/2026 - 13:19:42)|Default Switch - **Före BitLocker** - (03/12/2026 - 11:53:27)|Hemma-PC|-|
+|Windows 10 Enterprise|MIWI-W11-01|20-11-2026|W11-Klient01|**Ren installation** - (20/11/2026 - 13:19:42) - **Före BitLocker** - (03/12/2026 - 11:53:27)|Default Switch |Hemma-PC|-|
 |Windows 10 Enterprise|MIWI-W11-02|20-11-2026 |W11-Klient02|**Ren Installation** - (11/20/2026 - 2:20:39 PM)|Default Switch|Skol-PC|-|
 |Windows 10 Enterprise|~~MIWI-6509~~|21-11-2026|W11-Autopilot01|**Ren installation** - (21/11/2026 - 11:00:06)<br>**Autopilot klar** - (21/11/2026 - 13:12:49)<br> **Före Office** - (24/11/2026 - 10:47:19)<br>**Före Autopilot Reset** - (25/11/2026 - 14:42:18)|Default Switch|Hemma-PC|Har genomfört **Autopilot reset**: 25/11/2026, 16:26:09 |
 |Windows 10 Enterprise|MIWI-9919|22-11-2026|W11-Autopilot02|-|Default Switch|Skol-PC|-|
@@ -310,7 +310,7 @@ Skapat två identiska datorer W11-Klient01 / 02 för att kunna arbeta med uppgif
 |MIWI-SG-DEV-Windows|Dynamic|Gruppen håller datorer som börjar med Prefix: MIWI (Kan ändras till andra prefix) viktigt för att inte blanda ihop enheter på skolans Tenant|
 |MIWI-SG-DEV-Autopilot|Dynamic|Gruppen håller datorer som importerats med Autopilot enrolment.|
 |MIWI-SG-USR-Micke|Dynamic|Gruppen håller min användare som finns i Tenant: Folkuniversitet.| 
-|MIWI-SG-AMD-Helpdesk|Assigned|Håller användaren Miwi Helpdesk|
+|MIWI-SG-ADM-Helpdesk|Assigned|Håller användaren Miwi Helpdesk|
 
 <br>
 
@@ -805,17 +805,17 @@ Jag har valt behörigheter efter uppgiftens krav.
 
 | Test | Förväntat | Resultat |
 |:---|:---|:---|
-| **Se BIJA-W11 och Autopilot-datorn** | Ja | Ja |
+| **Se MIWI-W11 och Autopilot-datorn** | Ja | Ja |
 | **Se någon annans dator** | Nej | Nej |
-| **Synka BIJA-W11** | Ja | Ja |
+| **Synka MIWI-W11** | Ja | Ja |
 | **Starta om Autopilot-datorn** | Ja | Ja |
-| **Collect diagnostics på BIJA-W11** | Ja | Ja |
+| **Collect diagnostics på MIWI-W11** | Ja | Ja |
 | **Wipe eller Retire** | Nej | Nej |
-| **Se BIJA-Baskonfiguration** | Ja | Ja |
-| **Ändra BIJA-Baskonfiguration** | Nej | Nej |
-| **Se en profil utan taggen BIJA** | Nej | Nej |
+| **Se MIWI-Baskonfiguration** | Ja | Ja |
+| **Ändra MIWI-Baskonfiguration** | Nej | Nej |
+| **Se en profil utan taggen MIWI** | Nej | Nej |
 | **Skapa en ny profil** | Nej | Nej |
-| **Se BIJA 7-Zip 25.01** | Ja | Nej / Ja |
+| **Se MIWI 7-Zip 25.01** | Ja | Nej / Ja |
 |**Set device name**|-|Nej / Ja|
 
 Kan trycka på **Create** för att göra en ny **Configuration** profil, men får inte slutföra. Kan inte skapa nya.
