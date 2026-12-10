@@ -1058,9 +1058,13 @@ Privata mobiltelefoner ska ha krav på App Protection Policy och den ska enbart 
 
 Det mesta under uppgifterna i denna kurs flöt på bra, det var några gånger som det krånglade till sig för mig och det kommer jag ta upp här.<br>
 Något som jag själv måste bli bättre på är tålamod, när jag trycker på en knapp vill jag helst att det ska stå **Done** sekunden jag trycker, men det verkar inte fungera så i molnet. <br>
-Många av de övningar vi gjorde tog tid innan de registrerades i Intune, det kan bli lite förvirrande efter som att vissa gånger kan en ändring i Intune registreras omedelbart och nästa gång du gör samma sak kan det ta flera minuter. <br>
-Något av det som jag kommer ta med mig mest från dessa uppgifter är något som hände untanför själva kursmaterialet. Jag använder min personliga mobil till sammans med **Microsoft Authenticator**, jag koppla den till mitt skolkonto för övningar och göra inloggning lättare.<br>
-Dock råkade jag tappa min mobil och den gick sönder, då tappade jag helt plötsligt den möjligheten och när jag skaffade en ny mobil kunde jag inte använda mobilen som autenticator
+Många av de övningar vi gjorde tog tid innan de registrerades i Intune, det kan bli lite förvirrande efter som att vissa gånger kan en ändring i Intune registreras omedelbart och nästa gång du gör samma sak kan det ta flera minuter. 
+Något av det som jag kommer ta med mig mest från dessa uppgifter är något som hände untanför själva kursmaterialet. Jag använder min personliga mobil till sammans med **Microsoft Authenticator**, jag koppla den till mitt skolkonto för övningar och göra inloggning lättare.
+Dock råkade jag tappa min mobil och den gick sönder, då förlorade jag helt plötsligt den möjligheten och när jag skaffade en ny mobil kunde jag inte använda mobilen som autenticator(den behövde verifieras). Jag fastnade i en lop av behovet av MFA för att verifiera min nya telefon
+och ända möjligheten jag hade till MFA var min trasiga telefon. Dock var det ganska lätt att lösa efter som att du(Emanuel) hade behörighet att tabort kravet på Authenticator. Hade det varit i en mer "realistisk" situation skulle det kunna vara mycket värre, speciellt om jag själv skulle vara den med behörigheterna hantera dessa ärdenden. Jag har tittat på lite lösningar till detta, tex skapa en passkey på min stationära dator eller skaffa en Yubico Security Key. Det verkar som att kvantresistent FIDO2-säkerhetsnyckar är under utvekling så det kanske är bättre 
+att vänta med att köpa så man får en uppdaterad version. Yubico Security Key saknar av säkerhetsskäll möjligheten att uppdateras. <br>
+Där jag stötte på mest problem var under LT 11 övning 1 och 2. Jag ville testa att setta upp en emulerad Android telefon, det var inga problem att koppla den till skolkontot eller liknande. Problemen började när jag skulle använda olika appar tex **Microsoft Edge** alla 3 telefoner jag testa på vägra starta **Edge**
+så jag kom inte vidare med övningen. Detta lyckades jag inte hitta någon lösning på, andra webbläsare fungerade felfritt bara **Edge** som krångla. Andra appar fungerade inte heller
 
 
 
