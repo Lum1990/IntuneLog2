@@ -91,13 +91,13 @@
   - [LT 7](#lt-7)
     - **[Övning 1 - Paketera och distribuera en Win32-app](#övning-1--paketera-och-distribuera-en-win32-app)**
     - [AppWorkload.log](#appworkloadlog)
-    - [Kompliterande urdrag från AppWorkload.log](#kompliterande-urdrag-från-appworkloadlog)
+    - [Kompletterande urdrag från AppWorkload.log](#kompletterande-urdrag-från-appworkloadlog)
     - **[Övning 2 - Uppdatering med supersedence](#övning-2--uppdatering-med-supersedence)**
     - [Supersedence](#supersedence)
     - [Requirements](#requirements)
     - [Dependencies](#dependencies)
     - [Bryt identifiering med flit](#bryt-identifiering-med-flit)
-    - [Komliterande urdrag från AppWorkload.log](#komliterande-urdrag-från-appworkloadlog)
+    - [Kompletterande urdrag från AppWorkload.log](#kompletterande-urdrag-från-appworkloadlog)
   - [LT 8](#lt-8)
     - **[Övning 1 - Inventarielista över labbmiljön](#övning-1----inventarielista-över-labbmiljön)**
     - **[Övning 2 - Enhetsåtgärder i praktiken](#övning-2---enhetsåtgärder-i-praktiken)**
@@ -128,7 +128,7 @@
     - **[Övning 2 - Test av dataskydd och selektiv rensning](#övning-2---test-av-dataskydd-och-selektiv-rensning)**
     - [Testprotokoll](#testprotokoll)
     - [Test med personlig telefon](#test-med-personlig-telefon)
-    - [Test med helt ny fysisk telefen Pixel 10a](#test-med-helt-ny-fysisk-telefen-pixel-10a)
+    - [Test med helt ny fysisk telefon Pixel 10a](#test-med-helt-ny-fysisk-telefon-pixel-10a)
   - [LT 12](#lt-12)
     - **[Övning 1 - Efterlevnadsprincip för Windows](#övning-1---efterlevnadsprincip-för-windows)**
     - [Configuration](#configuration)
@@ -640,7 +640,7 @@ component="AppWorkload" context="" type="1" thread="4" file="">"
 
 <br>
 
-### Kompliterande urdrag från AppWorkload.log
+### Kompletterande urdrag från AppWorkload.log
 ```powershell
 <![LOG[[Win32App] Checked ProductCode {23170F69-40C1-2702-2409-000001000000}, Cannot find, applicationDetected: False]LOG]!><time="19:16:04.9910938" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
 <![LOG[[Win32App DO] DO download and decryption is successfully done]LOG]!><time="19:16:15.7725458" date="12-7-2026" component="AppWorkload" context="" type="1" thread="32" file="">
@@ -675,7 +675,7 @@ Loggen visar inget, vet inte hur jag ska gå vidare. Skippar och frågar på nä
 <img width="2365" height="440" alt="image" src="https://github.com/user-attachments/assets/958e7248-1755-42e2-996f-bfdff84ce3fd" /> <br>
 <img width="615" height="458" alt="image" src="https://github.com/user-attachments/assets/d6efa152-5721-416f-b1e7-8c609cbdf1d8" />
 
-### Komliterande urdrag från AppWorkload.log
+### Kompletterande urdrag från AppWorkload.log
 ```powershell
 <![LOG[[Win32App] Checked ProductCode {23170F69-40C1-2702-2501-000001000000}, Found it. sideCarProductCodeDetectionMetadata.ProductVersionOperator is 0 applicationDetected: True]LOG]!><time="19:05:21.4753296" date="12-7-2026" component="AppWorkload" context="" type="1" thread="4" file="">
 <![LOG[[Win32App] Checked ProductCode {23170F69-40C1-2702-2501-000001000000}, Found it. sideCarProductCodeDetectionMetadata.ProductVersionOperator is 0 applicationDetected: True]LOG]!><time="19:05:32.4991411" date="12-7-2026" component="AppWorkload" context="" type="1" thread="4" file="">
@@ -968,7 +968,7 @@ Inväntar nästa lektion.
 
 **03-12-2026** Kan inte utföra uppgiften, kan inte logga in med mitt skolkonto på mobilen, varken Outlook eller Edge. Inväntar nästa lektion, eller svar från Miguel Vega. 
 
-### Test med helt ny fysisk telefen Pixel 10a
+### Test med helt ny fysisk telefon Pixel 10a
 
 Det verkar fungera nu, kan logga in i Edge med både privat och skolkonto, reglerna fungerar som förväntat. På sätt och vis kan jag ta en skärmbild när jag är inloggad med sklolkontot i Edge men bilden är helt svart, så det fyller sin funktion ändå.<br>
 Efter många föröks och en ny telefon senare gick det att genomföra övningen, men jag får inte förväntat resultat till 100%. Jag får inget meddelande om att oragnisationen har tagit bort data i Edge efter selective wipe, men mitt skolkonto blir utloggat från Edge, däremot får jag **completed** i Intune, se bild.
