@@ -71,6 +71,10 @@
   - [LT 5](#lt-5)
     - **[Övning 1 - Update rings för pilot och produktion](#övning-1---update-rings-för-pilot-och-produktion)**
     - [Uträkning för update rings](#uträkning-för-update-rings)
+    - [MIWI-Ring-Pilot](#miwi-ring-pilot)
+    - [MIWI-Ring-Produktion](#miwi-ring-produktion)
+    - [Uppdatering vid avstängd dator](#uppdatering-vid-avstängd-dator)
+    - [Ramp-tid](#ramp-tid)
     - **[Övning 2 - Funktionsuppdatering och uppdateringsplan](#övning-2---funktionsuppdatering-och-uppdateringsplan)**
     - [Update ring kontor](#update-ring-kontor)
     - [Uppdatering av datorer för byggarbetsplatser](#uppdatering-av-datorer-för-byggarbetsplatser)
@@ -87,9 +91,13 @@
   - [LT 7](#lt-7)
     - **[Övning 1 - Paketera och distribuera en Win32-app](#övning-1--paketera-och-distribuera-en-win32-app)**
     - [AppWorkload.log](#appworkloadlog)
+    - [Kompliterande urdrag från AppWorkload.log](#kompliterande-urdrag-från-appworkloadlog)
     - **[Övning 2 - Uppdatering med supersedence](#övning-2--uppdatering-med-supersedence)**
     - [Supersedence](#supersedence)
+    - [Requirements](#requirements)
+    - [Dependencies](#dependencies)
     - [Bryt identifiering med flit](#bryt-identifiering-med-flit)
+    - [Komliterande urdrag från AppWorkload.log](#komliterande-urdrag-från-appworkloadlog)
   - [LT 8](#lt-8)
     - **[Övning 1 - Inventarielista över labbmiljön](#övning-1----inventarielista-över-labbmiljön)**
     - **[Övning 2 - Enhetsåtgärder i praktiken](#övning-2---enhetsåtgärder-i-praktiken)**
@@ -120,12 +128,19 @@
     - **[Övning 2 - Test av dataskydd och selektiv rensning](#övning-2---test-av-dataskydd-och-selektiv-rensning)**
     - [Testprotokoll](#testprotokoll)
     - [Test med personlig telefon](#test-med-personlig-telefon)
+    - [Test med helt ny fysisk telefen Pixel 10a](#test-med-helt-ny-fysisk-telefen-pixel-10a)
   - [LT 12](#lt-12)
     - **[Övning 1 - Efterlevnadsprincip för Windows](#övning-1---efterlevnadsprincip-för-windows)**
     - [Configuration](#configuration)
     - **[Övning 2 - Conditional Access](#övning-2---conditional-access)**
     - [Test av efterlevnadsprincip](#test-av-efterlevnadsprincip)
     - [Din egen princip - Fjällbo Bygg AB](#din-egen-princip---fjällbo-bygg-ab)
+    - [Blockera privata datorer](#blockera-privata-datorer)
+    - [Fjällbo Bygg AB datorer](#fjällbo-bygg-ab-datorer)
+    - [Privata mobiler](#privata-mobiler)
+
+- [Reflektioner och avslut](#reflektioner-och-avslut)
+  - [Mina reflektioner](#mina-reflektioner)
 
 ---
 # Kursmoment 1
